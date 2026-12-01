@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T20:33:01.977Z",
+ "ranAt": "2026-12-01T20:34:51.220Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -239,6 +239,18 @@
     "type": "image/png",
     "allowOrigin": "*",
     "bytes": 29471
+   },
+   "mdSixInchImageServer": {
+    "status": 200,
+    "type": "image/jpeg",
+    "allowOrigin": "https://plat-twist.vercel.app",
+    "bytes": 77869
+   },
+   "mdSixInchMapServer": {
+    "status": 200,
+    "type": "image/jpeg",
+    "allowOrigin": "https://plat-twist.vercel.app",
+    "bytes": 118949
    }
   },
   "mdServices": {
