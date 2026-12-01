@@ -2,7 +2,7 @@ export type Link = { label: string; url: string };
 export type Terrain = {
   elevFt: number; heightAboveFt: number; slopePct: number; faces: string; dropFt: number; dropDir: string; gradePct: number; steepPct: number;
   openPct: number; sectors: number[]; sectorFarMi: number[]; protectedPct: number | null;
-  landmarks: { name: string; group: string; distMi: number; dir: string }[]; viewTypes: string[]; pipelineInView: string[];
+  landmarks: { name: string; group: string; distMi: number; dir: string; az?: number }[]; elevM?: number; viewAz?: number; dropAz?: number; horizon?: number[][]; viewTypes: string[]; pipelineInView: string[];
   score: number; scoreParts: Record<string, number | null>;
 };
 export type Group = 'market' | 'soon' | 'predicted' | 'soldout';

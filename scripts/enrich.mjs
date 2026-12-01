@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseCsv } from './lib/csv.mjs';
-import { TileDem, Mask, ringMetrics, slopeAt, viewshed, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
+import { TileDem, Mask, ringMetrics, slopeAt, viewshed, horizon, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -273,7 +273,7 @@ async function main() {
         if (d > (lm.maxKm || V.landmarkMaxKm) * 1000 || d < 200) continue;
         if (lineOfSight(dem, lat, lon, V.eyeHeightMeters, p.lat, p.lon, 0) && (!best || d < best.d)) best = { d, az: bearing(lat, lon, p.lat, p.lon) };
       }
-      if (best) seen.push({ name: lm.name, group: lm.group, distMi: round(best.d / 1609.34, 1), dir: dirName(best.az) });
+      if (best) seen.push({ name: lm.name, group: lm.group, distMi: round(best.d / 1609.34, 1), dir: dirName(best.az), az: Math.round(best.az) });
     }
     const pipelineInView = bigProjects.filter(l => {
       const o = out[l['Lead ID']]; if (o.id === rec.id || o.id === rec.leadId) return false;
@@ -302,6 +302,8 @@ async function main() {
       openPct: round(openPct, 1), sectors: vs.sectorShare.map(v => round(v, 3)), sectorFarMi: vs.sectorFarM.map(v => round(v / 1609.34, 1)),
       protectedPct: protShare == null ? null : round(protShare * 100), landmarks: seen, viewTypes: types, pipelineInView,
       score, scoreParts: parts,
+      elevM: round(ring.siteM, 1), viewAz: vs.sectorShare.indexOf(Math.max(...vs.sectorShare)) * 22.5, dropAz: ring.dropAz,
+      horizon: horizon(dem, lat, lon, V.eyeHeightMeters),
     };
   }
 

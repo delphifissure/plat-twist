@@ -108,6 +108,26 @@ export function viewshed(dem, lat, lon, eyeM, radiusM, onVisible) {
   };
 }
 
+// Skyline seen from the eye point, as the highest angle above level in each compass direction.
+// Returns one array per distance band (near, middle, far) so the drawing can show depth.
+export function horizon(dem, lat, lon, eyeM, bands = [1000, 5000, 25000], stepDeg = 2) {
+  const eye = dem.sample(lat, lon) + eyeM;
+  const out = bands.map(() => []);
+  for (let az = 0; az < 360; az += stepDeg) {
+    const maxes = bands.map(() => -90);
+    for (let d = 60; d <= bands[bands.length - 1]; d += d < 3000 ? 30 : 90) {
+      const e = dem.sample(...offset(lat, lon, az, d));
+      if (Number.isNaN(e)) break;
+      const curve = ((d * d) / (2 * R_EARTH)) * (1 - REFRACTION);
+      const ang = Math.atan2(e - curve - eye, d) / D2R;
+      const b = bands.findIndex(x => d <= x);
+      if (ang > maxes[b]) maxes[b] = ang;
+    }
+    maxes.forEach((m, i) => out[i].push(Math.round(m * 10) / 10));
+  }
+  return out;
+}
+
 // Is the target visible from the eye point? Samples the ground between them.
 export function lineOfSight(dem, lat, lon, eyeM, tLat, tLon, targetAboveGroundM = 0) {
   const d = distMeters(lat, lon, tLat, tLon);

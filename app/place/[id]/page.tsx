@@ -5,6 +5,7 @@ import { GROUP_LABEL, money, priceLine, windowLine, viewTypes } from '@/lib/form
 import ViewRose from '@/components/ViewRose';
 import Score from '@/components/Score';
 import SingleMap from '@/components/SingleMap';
+import LikelyView from '@/components/LikelyView';
 
 export function generateStaticParams() { return loadData().places.map(p => ({ id: p.id })); }
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
@@ -48,6 +49,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
       </div>
 
       <div className="detail-grid">
+        <LikelyView p={p} eyeM={settings.view.eyeHeightMeters} />
         <section className="panel">
           <h2>View</h2>
           {t ? (

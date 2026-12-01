@@ -105,3 +105,16 @@ h1, h2, h3 { margin: 0; line-height: 1.2; }
   .detail-grid { grid-template-columns: 1fr; } .detail-price { text-align: left; }
   .search { max-width: none; }
 }
+
+.panel.wide { grid-column: 1 / -1; }
+.t3d-map { height: 440px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: #dfe7ee; }
+.t3d-map.loading { display: grid; place-items: center; color: var(--muted); }
+.t3d-bar { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 4px; }
+.t3d-bar button { font: inherit; font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; color: var(--ink); }
+.t3d-bar button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+.t3d-bar .gap { flex: 1; }
+.pano { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; }
+.pano-dir { font-size: 13px; font-weight: 700; fill: #fff; }
+.pano-lm { font-size: 11px; fill: #1c2733; }
+.pano-note { font-size: 11px; fill: #dfe8e2; }
+@media (max-width: 820px) { .t3d-map { height: 320px; } }
