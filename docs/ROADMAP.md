@@ -58,4 +58,6 @@ Research the blank cost inputs in `data/settings.json`, with sources. Add distan
 
 ## 8. Fix approximate pins
 
+Partly done 2026-12-01. A street address is now looked up in the MD iMAP parcel records first, which moved ten pins onto their parcels. Still approximate: The Farm at McKaig, 0 Mountain Church Rd, Simmers property, Jesse Smith Rd, the Daysville Rd lot, 2721 Pavilion Ln and 3 Stroup Ct. These need a tax account number found by research.
+
 The Farm at McKaig, 0 Mountain Church Rd, Simmers property, Jesse Smith Rd and the listings placed on a street or community centre. Use parcel data where an account or address can be found.

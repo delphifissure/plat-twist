@@ -26,7 +26,8 @@ export default function About() {
       <ol>
         <li>The Frederick County Residential Development Pipeline map layer, matched by county file number or project name. The pin is the center of the project outline.</li>
         <li>MD iMAP Maryland Property Data parcel points from the Maryland Department of Planning, matched by tax account number.</li>
-        <li>The US Census geocoder for street addresses. This gives a position along the street, which can be a few hundred feet from the house site on a large lot.</li>
+        <li>MD iMAP Maryland Property Data again, matched by street address when exactly one parcel has that address.</li>
+        <li>The US Census geocoder for other street addresses. This gives a position along the street, which can be a few hundred feet from the house site on a large lot.</li>
         <li>OpenStreetMap Nominatim when only a street name is known. These pins have a dashed outline and are approximate.</li>
         <li>The town center when nothing else is found. These pins have a dashed outline and no view is measured.</li>
       </ol>

@@ -59,7 +59,7 @@ A scheduled Claude task named "Plat Twist daily update" runs `RUNBOOK.md` every 
 
 ## Known gaps
 
-- Nine pins are approximate. See `data/enrichment-report.json`.
+- Ten pins are approximate: places with no house number, a new street, or no address at all. See `summary.byPrecision` in `data/enrichment-report.json`.
 - Timing rules, view score weights and fit score weights are untested starting guesses.
 - Site development cost inputs in `data/settings.json` are blank.
 - Views are measured on bare ground. Trees and buildings are not in the elevation data.

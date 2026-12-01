@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T23:08:10.890Z",
+ "ranAt": "2026-12-01T23:10:48.406Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -374,9 +374,27 @@
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2508217033'%20AND%20JURSCODE%20%3D%20'FRED'",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1121425257'&outFields=*&returnGeometry=true&o",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2521425257'%20AND%20JURSCODE%20%3D%20'FRED'",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'1261%20NEW%2",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'1261%20NEW%",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'3130%20BIDLE",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3130%20BIDL",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10242%20DAYS",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10242%20DAY",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'7155%20METAC",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'7155%20META",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'2721%20PAVIL",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'2721%20PAVI",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10242%20DAYS",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10242%20DAY",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'3%20STROUP%2",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3%20STROUP%",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
   "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
-  "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
-  "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
+  "TypeError: fetch failed for https://lidar.geodata.md.gov/imap/rest/services?f=json",
+  "TypeError: fetch failed for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
  ],
  "locations": {
   "L-001": "Rosehaven: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
@@ -421,26 +439,26 @@
   "L-040": "The Farm at McKaig: Town center (approximate) via Exact site not found. Placed near the center of New Market.",
   "L-041": "Marks Manor: Street address via US Census geocoder (position along the street, not the house site): 1261 New Design Rd, Adamstown, MD 21710",
   "L-042": "Heritage Oak Estates: Street address via US Census geocoder (position along the street, not the house site): 3130 Bidle Rd, Middletown, MD 21769",
-  "L-043": "9702 Mount Tabor Rd, Lot 11: Street address via US Census geocoder (position along the street, not the house site): 9702 Mount Tabor Rd, Middletown, MD 21769",
-  "L-044": "12417 Pleasant Walk Rd: Street address via US Census geocoder (position along the street, not the house site): 12417 Pleasant Walk Rd, Myersville, MD 21773",
+  "L-043": "9702 Mount Tabor Rd, Lot 11: Parcel record via MD iMAP Maryland Property Data, parcel with the address 9702 MOUNT TABOR RD: 9702 Mount Tabor Rd, Middletown, MD 21769",
+  "L-044": "12417 Pleasant Walk Rd: Parcel record via MD iMAP Maryland Property Data, parcel with the address 12417 PLEASANT WALK RD: 12417 Pleasant Walk Rd, Myersville, MD 21773",
   "L-045": "0 Mountain Church Rd: Town center (approximate) via Exact site not found. Placed near the center of Middletown.",
   "L-046": "Jesse Smith Rd: Street (approximate) via OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
-  "L-047": "6113 Elaine Dr: Street address via US Census geocoder (position along the street, not the house site): 6113 Elaine Dr, Jefferson, MD 21755",
+  "L-047": "6113 Elaine Dr: Parcel record via MD iMAP Maryland Property Data, parcel with the address 6113 ELAINE DR: 6113 Elaine Dr, Jefferson, MD 21755",
   "L-053": "Daysville View Estates: Street address via US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
-  "FL-001": "8785 Helleber Spring Cir, Frederick, MD 21701: Street (approximate) via OpenStreetMap Nominatim: 8785 Helleber Spring Cir, Frederick, MD 21701",
-  "FL-002": "8788 Walnut Bottom Ln, Frederick, MD 21701: Street (approximate) via OpenStreetMap Nominatim: 8788 Walnut Bottom Ln, Frederick, MD 21701",
-  "FL-003": "1100 Reagans Rd, Frederick, MD 21702: Community location (lot not pinpointed) via Placed at its community: Tuscarora Creek East",
-  "FL-004": "8528 Rocky Springs Rd, Frederick, MD 21702: Street address via US Census geocoder (position along the street, not the house site): 8528 Rocky Springs Rd, Frederick, MD 21702",
+  "FL-001": "8785 Helleber Spring Cir, Frederick, MD 21701: Parcel record via MD iMAP Maryland Property Data, parcel with the address 8785 HELLEBER SPRING CIR: 8785 Helleber Spring Cir, Frederick, MD 21701",
+  "FL-002": "8788 Walnut Bottom Ln, Frederick, MD 21701: Parcel record via MD iMAP Maryland Property Data, parcel with the address 8788 WALNUT BOTTOM LN: 8788 Walnut Bottom Ln, Frederick, MD 21701",
+  "FL-003": "1100 Reagans Rd, Frederick, MD 21702: Parcel record via MD iMAP Maryland Property Data, parcel with the address 1100 REAGANS RD: 1100 Reagans Rd, Frederick, MD 21702",
+  "FL-004": "8528 Rocky Springs Rd, Frederick, MD 21702: Parcel record via MD iMAP Maryland Property Data, parcel with the address 8528 ROCKY SPRINGS RD: 8528 Rocky Springs Rd, Frederick, MD 21702",
   "FL-005": "7155 Metacomet Rd, Frederick, MD 21701: Street address via OpenStreetMap Nominatim: 7155 Metacomet Rd, Frederick, MD 21701",
   "FL-006": "2721 Pavilion Ln, Adamstown, MD 21710: Street (approximate) via OpenStreetMap Nominatim: 2721 Pavilion Ln, Adamstown, MD 21710",
   "FL-007": "10242 Daysville Rd, Walkersville, MD 21793: Street address via US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
   "FL-008": "Daysville Rd, Walkersville, MD 21793: Street (approximate) via OpenStreetMap Nominatim: Daysville Rd, Walkersville, MD 21793",
   "FL-009": "3 Stroup Ct, Myersville, MD 21773: Community location (lot not pinpointed) via Placed at its community: Meadowridge Knoll Section II",
-  "FL-010": "12417 Pleasant Walk Rd, Myersville, MD 21773: Street address via US Census geocoder (position along the street, not the house site): 12417 Pleasant Walk Rd, Myersville, MD 21773",
+  "FL-010": "12417 Pleasant Walk Rd, Myersville, MD 21773: Parcel record via MD iMAP Maryland Property Data, parcel with the address 12417 PLEASANT WALK RD: 12417 Pleasant Walk Rd, Myersville, MD 21773",
   "FL-011": "0 Mountain Church Rd, Middletown, MD 21769: Town center (approximate) via Placed at its community: 0 Mountain Church Rd",
   "FL-012": "Jesse Smith Rd, Frederick, MD: Street (approximate) via OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
-  "FL-013": "9702 Mount Tabor Rd, Middletown, MD 21769: Street address via US Census geocoder (position along the street, not the house site): 9702 Mount Tabor Rd, Middletown, MD 21769",
-  "FL-014": "6113 Elaine Dr, Jefferson, MD 21755: Street address via US Census geocoder (position along the street, not the house site): 6113 Elaine Dr, Jefferson, MD 21755",
+  "FL-013": "9702 Mount Tabor Rd, Middletown, MD 21769: Parcel record via MD iMAP Maryland Property Data, parcel with the address 9702 MOUNT TABOR RD: 9702 Mount Tabor Rd, Middletown, MD 21769",
+  "FL-014": "6113 Elaine Dr, Jefferson, MD 21755: Parcel record via MD iMAP Maryland Property Data, parcel with the address 6113 ELAINE DR: 6113 Elaine Dr, Jefferson, MD 21755",
   "FL-015": "10115 Pendry Place, New Market, MD 21774: Town center (approximate) via Placed at its community: The Farm at McKaig"
  },
  "pipelineMatches": {
@@ -1061,8 +1079,8 @@
   "leads": 53,
   "listings": 15,
   "located": 63,
-  "exact": 52,
-  "approximate": 11,
+  "exact": 54,
+  "approximate": 9,
   "notLocated": [
    "Grossnickle Construction",
    "Caruso Homes",
@@ -1070,18 +1088,18 @@
    "Admar Custom Homes",
    "Laine Street Homes"
   ],
-  "withTerrain": 52,
+  "withTerrain": 54,
   "withTiming": 29,
   "withPrice": 25,
   "withFit": 63,
   "byPrecision": {
    "County pipeline map": 32,
    "Town center (approximate)": 5,
-   "Parcel record": 6,
-   "Street address": 12,
-   "Street (approximate)": 6,
+   "Parcel record": 16,
+   "Street address": 5,
+   "Street (approximate)": 4,
    "No location (builder)": 5,
-   "Community location (lot not pinpointed)": 2
+   "Community location (lot not pinpointed)": 1
   }
  }
 }

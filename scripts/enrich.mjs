@@ -147,7 +147,26 @@ async function parcelByAccount(acct) {
   return null;
 }
 
-// ---------- 1c. Street addresses: US Census geocoder, then OpenStreetMap Nominatim ----------
+// A street address looked up in the same parcel records. This gives the parcel itself, not a spot along the road.
+const STREET_TYPE = { ROAD: 'RD', STREET: 'ST', LANE: 'LN', DRIVE: 'DR', COURT: 'CT', CIRCLE: 'CIR', PLACE: 'PL', AVENUE: 'AVE', PARKWAY: 'PKWY', TERRACE: 'TER', BOULEVARD: 'BLVD', HIGHWAY: 'HWY', TRAIL: 'TRL' };
+export function parcelAddressForms(q) {
+  const first = norm(String(q).split(',')[0]); if (!/^[1-9]\d*\s+\S/.test(first)) return null;
+  const words = first.split(' '); const exact = words.map((w, i) => (i === words.length - 1 && STREET_TYPE[w]) || w).join(' ');
+  return { exact, prefix: `${words[0]} ${words[1]}` };
+}
+async function parcelByAddress(q) {
+  const f = parcelAddressForms(q); if (!f) return null;
+  for (const url of PARCEL_URLS) for (const where of [`JURSCODE = 'FRED' AND ADDRESS = '${f.exact}'`, `JURSCODE = 'FRED' AND ADDRESS LIKE '${f.prefix} %'`]) {
+    const j = await getJson(url + '?' + qs({ where, outFields: 'ACCTID,ADDRESS,CITY,ACRES', returnGeometry: 'true', outSR: 4326, f: 'json' }), { tries: 2 });
+    if (!j || !j.features) continue;
+    if (j.features.length !== 1) continue; // none, or more than one parcel, is not a safe match
+    const c = centroid(j.features[0].geometry); if (!c) continue;
+    return { lat: c[0], lon: c[1], matched: j.features[0].attributes.ADDRESS };
+  }
+  return null;
+}
+
+// ---------- 1c. Street addresses: parcel record, then US Census geocoder, then OpenStreetMap Nominatim ----------
 async function censusGeocode(q) {
   const j = await getJson('https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?' + qs({ address: q, benchmark: 'Public_AR_Current', format: 'json' }), { tries: 2 });
   const m = j && j.result && j.result.addressMatches && j.result.addressMatches[0];
@@ -163,6 +182,7 @@ async function nominatim(q) {
 const inRegion = p => p && p.lat > REGION.minLat && p.lat < REGION.maxLat && p.lon > REGION.minLon && p.lon < REGION.maxLon;
 async function geocode(q) {
   const hasNumber = /^\d+\s/.test(q) && !/^0\s/.test(q);
+  if (hasNumber) { const p = await parcelByAddress(q); if (inRegion(p)) return { ...p, precision: 'Parcel record', via: `MD iMAP Maryland Property Data, parcel with the address ${p.matched}` }; }
   if (hasNumber) { const c = await censusGeocode(q); if (inRegion(c)) return { ...c, precision: 'Street address', via: 'US Census geocoder (position along the street, not the house site)' }; }
   const n = await nominatim(q.replace(/^0\s+/, ''));
   if (inRegion(n)) {
@@ -484,6 +504,7 @@ if (process.argv.includes('--selftest')) {
     lowGroundBlockedEast: lowV.sectorShare[4] < lowV.sectorShare[12],
     losOverHillBlocked: lineOfSight(hill, bl, bo, 5, ...offset(39.4, -77.4, 90, 1500), 0) === false,
     losOnFlat: lineOfSight(hill, bl, bo, 5, ...offset(bl, bo, 270, 2000), 0) === true,
+    addressForms: parcelAddressForms('9702 Mount Tabor Road, Middletown, MD 21769').exact === '9702 MOUNT TABOR RD' && parcelAddressForms('0 Mountain Church Rd') === null && parcelAddressForms('Jesse Smith Rd, Frederick') === null,
     maskFill: m.has(39.32, -77.48) && !m.has(39.4, -77.4) && !m.has(39.6, -77.4),
     slopeFacesEast: dirName(slopeAt(hill, ...offset(39.4, -77.4, 90, 300)).faces) === 'E',
   };
