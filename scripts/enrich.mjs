@@ -334,6 +334,20 @@ async function main() {
     };
   }
 
+  // Check that the browser-side tile servers the 3D view depends on answer and allow cross-site loading.
+  report.steps.tileServers = {};
+  for (const [name, url] of Object.entries({
+    usgsImagery: 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/14/6232/4661',
+    awsTerrain: 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/4661/6232.png',
+    openStreetMap: 'https://tile.openstreetmap.org/14/4661/6232.png',
+    openTopoMap: 'https://a.tile.opentopomap.org/14/4661/6232.png',
+  })) {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': UA, Origin: 'https://plat-twist.vercel.app', Referer: 'https://plat-twist.vercel.app/' }, signal: AbortSignal.timeout(30000) });
+      report.steps.tileServers[name] = { status: res.status, type: res.headers.get('content-type'), allowOrigin: res.headers.get('access-control-allow-origin'), bytes: (await res.arrayBuffer()).byteLength };
+    } catch (e) { report.steps.tileServers[name] = { error: String(e) }; }
+  }
+
   const recs = Object.values(out);
   report.summary = {
     leads: leads.length, listings: listings.length,
