@@ -21,3 +21,4 @@ export type Place = {
   water: string; sewer: string; schools: string; listingViewType: string; listingViewFeature: string;
 };
 export type Builder = { name: string; area: string; links: Link[]; contact: string; summary: string; nextStep: string };
+export type Plan = { builder: string; community: string; leadName: string; plan: string; type: string; beds: number | null; baths: number | null; garage: number | null; sqft: number | null; price: number | null; tour: boolean; source: Link | null };

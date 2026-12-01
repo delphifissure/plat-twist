@@ -348,6 +348,19 @@ async function main() {
     } catch (e) { report.steps.tileServers[name] = { error: String(e) }; }
   }
 
+  // List Maryland's public imagery and LiDAR services, to see what sharper free data the 3D view could use.
+  report.steps.mdServices = {};
+  for (const base of ['https://geodata.md.gov/imagery/rest/services', 'https://mdgeodata.md.gov/imagery/rest/services', 'https://lidar.geodata.md.gov/imap/rest/services', 'https://mdgeodata.md.gov/lidar/rest/services', 'https://lidar.geodata.md.gov/arcgis/rest/services']) {
+    const root = await getJson(base + '?f=json', { tries: 1, timeout: 20000 });
+    if (!root) { report.steps.mdServices[base] = 'no answer'; continue; }
+    const entry = { folders: root.folders, services: (root.services || []).map(s => s.name + ' ' + s.type) };
+    for (const f of (root.folders || []).filter(f => /six|frederick|statewide|naip|dsm|surface/i.test(f))) {
+      const sub = await getJson(`${base}/${f}?f=json`, { tries: 1, timeout: 20000 });
+      entry[f] = sub ? (sub.services || []).map(s => s.name + ' ' + s.type) : 'no answer';
+    }
+    report.steps.mdServices[base] = entry;
+  }
+
   const recs = Object.values(out);
   report.summary = {
     leads: leads.length, listings: listings.length,

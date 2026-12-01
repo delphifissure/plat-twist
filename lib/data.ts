@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import type { Place, Builder, Link, Group } from './types';
+import type { Place, Builder, Link, Group, Plan } from './types';
 
 function parseCsv(text: string): Record<string, string>[] {
   const rows: string[][] = []; let row: string[] = []; let cur = ''; let q = false;
@@ -23,7 +23,7 @@ const GROUP: Record<string, Group> = {
   'Selling': 'market', 'Lot listed': 'market', 'Coming soon': 'soon', 'Plat filed': 'soon', 'Site work started': 'soon', 'Sold out': 'soldout',
 };
 
-let cache: { places: Place[]; builders: Builder[]; generatedAt: string | null; settings: any } | null = null;
+let cache: { places: Place[]; builders: Builder[]; plans: Plan[]; generatedAt: string | null; settings: any } | null = null;
 
 export function loadData() {
   if (cache) return cache;
@@ -64,6 +64,27 @@ export function loadData() {
       acres: num(f['Lot acres']), water: f['Water'], sewer: f['Sewer'], schools: f['Schools (elementary, middle, high)'], listingViewType: f['View type'], listingViewFeature: f['View feature'],
     });
   }
-  cache = { places, builders, generatedAt: enriched.generatedAt ?? null, settings };
+  const plans: Plan[] = parseCsv(file('plans.csv')).map(r => ({ builder: r['Builder'], community: r['Community'], leadName: r['Lead name'], plan: r['Plan'], type: r['Home type'], beds: num(r['Beds']), baths: num(r['Baths']), garage: num(r['Garage']), sqft: num(r['Sq ft']), price: num(r['From price']), tour: r['3D tour listed'] === 'Yes', source: links(r['Source'])[0] ?? null }));
+  cache = { places, builders, plans, generatedAt: enriched.generatedAt ?? null, settings };
   return cache;
+}
+
+// Which sample home plans to show for a place, and why.
+export function plansFor(p: Place): { title: string; note: string; plans: Plan[] }[] {
+  const { places, plans } = loadData();
+  const leadName = p.kind === 'community' ? p.name : (places.find(x => x.id === p.leadId)?.name ?? p.leadName);
+  const own = plans.filter(pl => pl.leadName === leadName);
+  if (own.length) return [{ title: `Plans offered at ${leadName}`, note: 'Published plans with starting prices. Lot premiums and options are extra.', plans: own }];
+  const known = p.builder && !/^Not |^Your/.test(p.builder);
+  if (known) {
+    const same = plans.filter(pl => p.builder.includes(pl.builder));
+    if (same.length) return [{ title: `Plans ${same[0].builder} sells nearby`, note: `No plan list was found for this place. These are plans the same builder sells at ${[...new Set(same.map(s => s.community))].join(' and ')}. A builder often reuses its plans, so they are a fair guide to what could be built here.`, plans: same }];
+    return [];
+  }
+  if (p.kind !== 'community' || p.lat == null || p.lon == null) return [];
+  const withPlans = [...new Set(plans.map(pl => pl.leadName))].map(n => places.find(x => x.name === n)).filter((x): x is Place => !!x && x.lat != null && x.lon != null);
+  const d = (a: Place) => Math.hypot((a.lat! - p.lat!) * 69, (a.lon! - p.lon!) * 53.4);
+  return withPlans.sort((a, b) => d(a) - d(b)).slice(0, 2).map(c => ({
+    title: `${c.name}, ${d(c).toFixed(1)} mi away`, note: '', plans: plans.filter(pl => pl.leadName === c.name),
+  }));
 }

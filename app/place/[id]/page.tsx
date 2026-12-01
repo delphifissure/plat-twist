@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { loadData } from '@/lib/data';
+import { loadData, plansFor } from '@/lib/data';
 import { GROUP_LABEL, money, priceLine, windowLine, viewTypes } from '@/lib/format';
 import ViewRose from '@/components/ViewRose';
 import Score from '@/components/Score';
@@ -24,6 +24,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
   const p = places.find(x => x.id === id); if (!p) notFound();
   const t = p.terrain; const parent = p.leadId ? places.find(x => x.id === p.leadId) : null;
   const homes = places.filter(x => x.leadId === p.id);
+  const planGroups = plansFor(p); const guessed = planGroups.length > 0 && !planGroups[0].note;
   const missing = [
     !t && (p.lat == null ? 'Map location. Nothing on this page that depends on location is calculated.' : 'Exact location. The pin is approximate, so the view and terrain are not calculated.'),
     t && t.protectedPct == null && 'Protected land in view.',
@@ -113,9 +114,32 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           {homes.length > 0 && (<><h3>Homes listed here</h3><ul className="plain">{homes.map(h => <li key={h.id}><Link href={`/place/${h.id}`}>{h.name}</Link> {h.price ? money(h.price) : ''}</li>)}</ul></>)}
         </section>
 
+        {planGroups.length > 0 && (
+          <section className="panel wide">
+            <h2>{guessed ? 'Homes builders are selling nearby' : 'Sample homes'}</h2>
+            {guessed && <p className="muted">The builder here is not announced. These are the plans at the nearest communities with published plan lists. They show what new homes in this area look like and cost today. They are not a prediction of who will build here.</p>}
+            {planGroups.map(g => (
+              <div key={g.title}>
+                <h3>{g.title}</h3>
+                {g.note && <p className="muted">{g.note}</p>}
+                <div className="plans">{g.plans.map(pl => (
+                  <a key={pl.builder + pl.community + pl.plan} className="plan" href={pl.source?.url} target="_blank" rel="noreferrer">
+                    <b>{pl.plan}</b><span className="muted">{pl.builder}</span>
+                    <span>{[pl.beds && `${pl.beds} bed`, pl.baths && `${pl.baths} bath`, pl.garage && `${pl.garage}-car`].filter(Boolean).join(' · ')}</span>
+                    <span>{pl.sqft ? `${pl.sqft.toLocaleString()} sq ft` : ''}</span>
+                    <strong>{pl.price ? `From ${money(pl.price)}` : 'Price not published'}</strong>
+                    <span className="muted">{pl.tour ? 'Photos and 3D tour' : 'Photos and floor plan'} on {pl.source?.label}</span>
+                  </a>
+                ))}</div>
+              </div>
+            ))}
+          </section>
+        )}
+
         <section className="panel">
           <h2>Location</h2>
           {p.lat != null ? <SingleMap place={p} /> : <p className="muted">Not located yet.</p>}
+          {p.lat != null && <p className="links"><a href={`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`} target="_blank" rel="noreferrer">Driving directions in Google Maps</a></p>}
           <p className="muted">{p.precision}. {p.locatedBy}</p>
         </section>
 

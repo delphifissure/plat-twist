@@ -3,7 +3,8 @@ import { loadData } from '@/lib/data';
 export const metadata = { title: 'How it works | Plat Twist' };
 
 export default function About() {
-  const { places, builders, generatedAt, settings } = loadData();
+  const { places, builders, plans, generatedAt, settings } = loadData();
+  const byBuilder = [...new Set(plans.map(p => p.builder))].map(b => { const ps = plans.filter(p => p.builder === b && p.sqft && p.price); return { b, n: plans.filter(p => p.builder === b).length, sq: [Math.min(...ps.map(p => p.sqft!)), Math.max(...ps.map(p => p.sqft!))], pr: [Math.min(...ps.map(p => p.price!)), Math.max(...ps.map(p => p.price!))], where: [...new Set(plans.filter(p => p.builder === b).map(p => p.community))].join(', ') }; });
   const pinned = places.filter(p => p.lat != null).length, measured = places.filter(p => p.terrain).length;
   const lag = settings.timing.monthsToFirstSales as Record<string, [number, number]>;
   return (
@@ -48,6 +49,10 @@ export default function About() {
 
       <h2>How prices are estimated</h2>
       <p>A place with no published price gets the range of current new single-family prices at the {settings.price.compsToUse} nearest priced communities within {settings.price.compsMaxKm} km. The estimate is not adjusted for lot size, home size or future price changes. Site development cost is not calculated yet because the cost inputs are still blank.</p>
+
+      <h2>What each builder sells</h2>
+      <p>Plan names, sizes and starting prices come from listing sites and builder pages and are in <code>data/plans.csv</code>. Each place page shows the plans for its builder. Where the builder is not announced, it shows plans from the nearest communities as a guide. Photos and tours stay on the source sites and are linked.</p>
+      <table className="kv"><tbody>{byBuilder.map(x => <tr key={x.b}><th>{x.b}<br /><span className="muted">{x.where}</span></th><td>{x.n} plans, {x.sq[0].toLocaleString()} to {x.sq[1].toLocaleString()} sq ft, from ${x.pr[0].toLocaleString()} to ${x.pr[1].toLocaleString()}</td></tr>)}</tbody></table>
 
       <h2>Custom builders</h2>
       <p>These builders work on individual lots and have no pin on the map.</p>
