@@ -6,6 +6,8 @@ import type { Place, Group } from '@/lib/types';
 import { GROUP_LABEL, priceLine, windowLine, viewTypes } from '@/lib/format';
 import ViewRose from './ViewRose';
 import Score from './Score';
+import MarkButtons from './MarkButtons';
+import { useMarks } from '@/lib/marks';
 
 const MapView = dynamic(() => import('./MapView'), { ssr: false, loading: () => <div className="map loading">Loading map</div> });
 const GROUPS: Group[] = ['predicted', 'soon', 'market'];
@@ -21,13 +23,16 @@ export default function Explorer({ places }: { places: Place[] }) {
   const [selected, setSelected] = useState<string | null>(null);
   const [showMap, setShowMap] = useState(false);
   const [hideRuledOut, setHideRuledOut] = useState(true);
+  const [favOnly, setFavOnly] = useState(false);
+  const { marks } = useMarks();
+  const nFav = Object.values(marks).filter(v => v === 'fav').length, nOut = Object.values(marks).filter(v => v === 'out').length;
   const listRef = useRef<HTMLDivElement>(null);
 
   const allViews = useMemo(() => [...new Set(places.flatMap(viewTypes))].sort(), [places]);
   const shown = useMemo(() => {
     const text = q.trim().toLowerCase();
     const out = places.filter(p =>
-      groups.has(p.group) && (!hideRuledOut || p.myStatus !== 'Ruled out') &&
+      (favOnly ? marks[p.id] === 'fav' : groups.has(p.group)) && (!hideRuledOut || (p.myStatus !== 'Ruled out' && marks[p.id] !== 'out')) &&
       (kind === 'all' || (kind === 'community' ? p.kind === 'community' : p.kind !== 'community')) &&
       (!maxPrice || (p.price != null && p.price <= maxPrice)) &&
       (!minScore || (p.terrain?.score ?? -1) >= minScore) &&
@@ -40,7 +45,7 @@ export default function Explorer({ places }: { places: Place[] }) {
       soon: p => (p.group === 'market' ? 0 : p.timing ? Date.parse(p.timing.start) : Infinity),
     };
     return out.sort((a, b) => key[sort](a) - key[sort](b) || a.name.localeCompare(b.name));
-  }, [places, groups, kind, maxPrice, minScore, view, q, sort, hideRuledOut]);
+  }, [places, groups, kind, maxPrice, minScore, view, q, sort, hideRuledOut, favOnly, marks]);
 
   const onSelect = useCallback((id: string) => setSelected(id), []);
   useEffect(() => {
@@ -77,13 +82,14 @@ export default function Explorer({ places }: { places: Place[] }) {
         <select value={sort} onChange={e => setSort(e.target.value)} aria-label="Sort">
           <option value="fit">Sort: best fit</option><option value="score">Sort: best view score</option><option value="price">Sort: lowest price</option><option value="soon">Sort: soonest</option>
         </select>
-        {places.some(p => p.myStatus === 'Ruled out') && <label className="check"><input type="checkbox" checked={hideRuledOut} onChange={e => setHideRuledOut(e.target.checked)} /> Hide ruled out</label>}
+        <label className="check"><input type="checkbox" checked={favOnly} onChange={e => setFavOnly(e.target.checked)} /> Favorites only{nFav ? ` (${nFav})` : ''}</label>
+        {(nOut > 0 || places.some(p => p.myStatus === 'Ruled out')) && <label className="check"><input type="checkbox" checked={hideRuledOut} onChange={e => setHideRuledOut(e.target.checked)} /> Hide ruled out{nOut ? ` (${nOut})` : ''}</label>}
       </div>
       <div className={'split' + (showMap ? ' show-map' : '')}>
         <div className="list" ref={listRef}>
           <p className="count">{shown.length} of {places.length} places{unpinned ? `. ${unpinned} not on the map yet.` : '.'}</p>
           {shown.map(p => <Card key={p.id} p={p} on={p.id === selected} onHover={() => setSelected(p.id)} />)}
-          {!shown.length && <p className="empty">Nothing matches these filters.</p>}
+          {!shown.length && <p className="empty">{favOnly && !nFav ? 'No favorites yet. Press the star on a place to add one. Favorites are kept in this browser only.' : 'Nothing matches these filters.'}</p>}
         </div>
         <MapView places={shown} selected={selected} onSelect={onSelect} />
       </div>
@@ -111,6 +117,7 @@ function Card({ p, on, onHover }: { p: Place; on: boolean; onHover: () => void }
           <span className="price">{priceLine(p)}</span>
         </div>
         <h3>{p.name}{p.myStatus && <span className="mine">{p.myStatus}</span>}</h3>
+        <MarkButtons id={p.id} small />
         <p className="sub">{p.kind === 'community' ? p.area : p.leadName !== p.name.split(',')[0] ? p.leadName : p.area}{p.builder && !/^Not |^Your/.test(p.builder) ? ` · ${p.builder}` : ''}</p>
         <p className="facts">{[p.fit ? `Fit ${p.fit.score}` : '', windowLine(p), ...facts, ...viewTypes(p)].filter(Boolean).join(' · ')}</p>
       </div>

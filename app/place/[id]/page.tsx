@@ -6,6 +6,7 @@ import ViewRose from '@/components/ViewRose';
 import Score from '@/components/Score';
 import SingleMap from '@/components/SingleMap';
 import LikelyView from '@/components/LikelyView';
+import MarkButtons from '@/components/MarkButtons';
 
 export function generateStaticParams() { return loadData().places.map(p => ({ id: p.id })); }
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
@@ -41,6 +42,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
         <div>
           <span className={`tag ${p.group}`}>{GROUP_LABEL[p.group]}{p.kind === 'community' ? ` · ${p.stage}` : p.kind === 'lot' ? ' · Lot only' : ' · Home and lot'}</span>
           <h1>{p.name}</h1>
+          <MarkButtons id={p.id} />
           {(p.myStatus || p.myNotes) && <p className="mine-line">{p.myStatus && <span className="mine">{p.myStatus}</span>} {p.myNotes}</p>}
           <p className="sub">{[p.kind !== 'community' && p.leadName !== p.name.split(',')[0] ? p.leadName : '', p.lot, p.area].filter(Boolean).join(' · ')}</p>
         </div>

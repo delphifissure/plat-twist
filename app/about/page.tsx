@@ -88,6 +88,9 @@ export default function About() {
         <tr key={b.name}><th>{b.links[0] ? <a href={b.links[0].url} target="_blank" rel="noreferrer">{b.name}</a> : b.name}<br /><span className="muted">{b.area}</span></th><td>{b.summary} {b.contact}</td></tr>
       ))}</tbody></table>
 
+      <h2>Favorites</h2>
+      <p>The star marks a favorite and the cross rules a place out. Both are kept in your browser only, so they do not follow you to another phone or computer. Ruled-out places are hidden from the list until you untick "Hide ruled out".</p>
+
       <h2>Data and updates</h2>
       <p>The site reads <code>data/leads.csv</code> and <code>data/listings.csv</code>. When either file changes, a GitHub Action finds locations, measures terrain and rebuilds the estimates. Facts in the CSV files come from county planning documents, builder pages and listings, and each place page links its sources. Owner lookups on the Maryland SDAT site are done by hand because its terms do not allow automated collection.</p>
       <p className="muted">This is a personal research tool. Estimates are rough and can be wrong. Check everything with the county, the builder or an agent before acting on it.</p>

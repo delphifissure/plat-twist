@@ -133,3 +133,13 @@ h1, h2, h3 { margin: 0; line-height: 1.2; }
 .feed { list-style: none; padding: 0; margin: 0; }
 .feed li { padding: 10px 0; border-top: 1px solid var(--line); }
 .feed time { color: var(--muted); font-size: 13px; margin-right: 8px; }
+
+/* Favorite and rule-out buttons */
+.marks { display: inline-flex; gap: 6px; margin: 4px 0; }
+.marks button { border: 1px solid var(--line); background: #fff; color: var(--muted); border-radius: 999px; padding: 4px 11px; font: inherit; font-size: 13px; cursor: pointer; }
+.marks button.on.fav { background: #b8860b; border-color: #b8860b; color: #fff; }
+.marks button.on.out { background: var(--ink); border-color: var(--ink); color: #fff; }
+.marks.small { position: absolute; top: 6px; right: 8px; margin: 0; gap: 2px; opacity: 0.35; }
+.marks.small button { padding: 0 6px; font-size: 13px; line-height: 20px; border-color: transparent; background: transparent; }
+.card { position: relative; } .card:hover .marks.small, .marks.small:focus-within, .marks.small:has(.on) { opacity: 1; }
+.card .card-top { padding-right: 62px; }

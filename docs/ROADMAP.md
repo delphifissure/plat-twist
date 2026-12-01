@@ -41,6 +41,8 @@ Add a `criteria` block to `data/settings.json`: target price, ceiling, minimum v
 
 ## 5. Favorites on the site
 
+Done 2026-12-01, in the browser only. Still open, and a question for the owners: a small hosted database so favorites are shared between devices.
+
 Add favorite and rule-out buttons stored in the browser first. Move to a small hosted database only if the owners want them shared between devices. Ask before adding a hosted database.
 
 ## 6. Better views
