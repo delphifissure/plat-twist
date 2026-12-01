@@ -1,0 +1,23 @@
+export type Link = { label: string; url: string };
+export type Terrain = {
+  elevFt: number; heightAboveFt: number; slopePct: number; faces: string; dropFt: number; dropDir: string; gradePct: number; steepPct: number;
+  openPct: number; sectors: number[]; sectorFarMi: number[]; protectedPct: number | null;
+  landmarks: { name: string; group: string; distMi: number; dir: string }[]; viewTypes: string[]; pipelineInView: string[];
+  score: number; scoreParts: Record<string, number | null>;
+};
+export type Group = 'market' | 'soon' | 'predicted' | 'soldout';
+export type Place = {
+  id: string; kind: 'community' | 'home' | 'lot'; group: Group; name: string; area: string; stage: string; stageDate: string; milestone: string;
+  builder: string; builderBasis: string; links: Link[]; contact: string; summary: string; viewsText: string; nextStep: string; sources: Link[];
+  files: string; owner: string; lastChecked: string;
+  approved: number | null; built: number | null; sfLeft: number | null;
+  price: number | null; priceHigh: number | null; priceKind: 'listed' | 'projected' | null; priceCovers: string;
+  priceModel: { low: number; high: number; basis: string; comps: { name: string; low: number; high: number; miles: number }[] } | null;
+  timing: { start: string; end: string; overdue: boolean; basis: string } | null;
+  lat: number | null; lon: number | null; precision: string; locatedBy: string; approx: boolean;
+  terrain: Terrain | null; parcelAcres: number | null;
+  // home and lot details
+  leadId: string; leadName: string; lot: string; plan: string; sqft: number | null; planBase: number | null; acres: number | null;
+  water: string; sewer: string; schools: string; listingViewType: string; listingViewFeature: string;
+};
+export type Builder = { name: string; area: string; links: Link[]; contact: string; summary: string; nextStep: string };

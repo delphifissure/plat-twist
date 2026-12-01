@@ -1,0 +1,63 @@
+import { loadData } from '@/lib/data';
+
+export const metadata = { title: 'How it works | Plat Twist' };
+
+export default function About() {
+  const { places, builders, generatedAt, settings } = loadData();
+  const pinned = places.filter(p => p.lat != null).length, measured = places.filter(p => p.terrain).length;
+  const lag = settings.timing.monthsToFirstSales as Record<string, [number, number]>;
+  return (
+    <main className="prose">
+      <h1>How Plat Twist works</h1>
+      <p>Plat Twist is a map of homes near Frederick, Maryland that are not listed yet. A plat is the recorded map of a new subdivision. A new community shows up in county plans and land records years before its first home reaches Zillow or Redfin. This site tracks those early records and estimates what will be for sale, when, for how much, and with what view.</p>
+      <p>It shows {places.length} places. {pinned} are on the map and {measured} have a measured view. {generatedAt ? `The location and terrain data was last rebuilt on ${generatedAt.slice(0, 10)}.` : 'The location and terrain data has not been built yet.'}</p>
+
+      <h2>The three groups</h2>
+      <ul>
+        <li><b>Predicted.</b> Land that is proposed, rezoned, annexed or approved for homes. Nothing is for sale. The builder is often not announced.</li>
+        <li><b>Coming soon.</b> A final plat is filed, site work has started, or a builder has an interest list.</li>
+        <li><b>On the market.</b> New homes and lots that can be bought now. They are here for comparison and as price evidence.</li>
+      </ul>
+
+      <h2>Where the pins come from</h2>
+      <p>Each place page says how its pin was placed. In order of preference:</p>
+      <ol>
+        <li>The Frederick County Residential Development Pipeline map layer, matched by county file number or project name. The pin is the center of the project outline.</li>
+        <li>MD iMAP Maryland Property Data parcel points from the Maryland Department of Planning, matched by tax account number.</li>
+        <li>The US Census geocoder for street addresses. This gives a position along the street, which can be a few hundred feet from the house site on a large lot.</li>
+        <li>OpenStreetMap Nominatim when only a street name is known. These pins have a dashed outline and are approximate.</li>
+        <li>The town center when nothing else is found. These pins have a dashed outline and no view is measured.</li>
+      </ol>
+
+      <h2>How the view is measured</h2>
+      <p>Elevation comes from AWS Terrain Tiles, which are built from USGS 3DEP data, at about 30 meters per pixel. From each exact pin the site measures:</p>
+      <ul>
+        <li>How high the site sits above the ground {settings.view.ringMeters} meters away.</li>
+        <li>The biggest drop within {settings.view.ringMeters} meters and the grade in that direction. A steep drop makes it less likely that something is built in front of the view.</li>
+        <li>How much ground within {settings.view.viewshedRadiusKm} km is in line of sight from {settings.view.eyeHeightMeters} meters above the ground, about a second-floor window.</li>
+        <li>Whether Sugarloaf Mountain, South Mountain, Catoctin Mountain or Lake Linganore is in line of sight.</li>
+        <li>How much of the visible ground is protected land in the MD iMAP Maryland Protected Lands layers. These include farm preservation easements, forest conservation easements, parks and federal land.</li>
+        <li>Which other tracked projects with at least 10 homes still to build are in line of sight within {settings.view.pipelineInViewRadiusKm} km.</li>
+      </ul>
+      <p>The view longevity score starts at {settings.score.base}. It adds up to {settings.score.dropOff} points for the drop-off, {settings.score.downslopeGrade} for the grade, {settings.score.protectedInView} for protected land in view and {settings.score.unbuildableForeground} for steep ground nearby. It subtracts {-settings.score.perPipelineProjectInView} points for each planned project in view, up to {settings.score.maxPipelineProjectsCounted}. Every weight is a starting guess and lives in <code>data/settings.json</code>.</p>
+      <p><b>Limits.</b> The elevation data is bare ground. Trees and buildings are not in it, so a wooded lot can score well and still have no view. Large communities are measured at one point near the center, and individual lots will differ. Floodplain, wetlands, water table, zoning and tree cover are not included yet.</p>
+
+      <h2>How timing is estimated</h2>
+      <p>Each stage has a rule of thumb for the months until first home sales, counted from the stage date. These are starting guesses and have not been checked against how long past Frederick County projects took.</p>
+      <table className="kv"><tbody>{Object.entries(lag).map(([k, v]) => <tr key={k}><th>{k}</th><td>{v[0]} to {v[1]} months</td></tr>)}</tbody></table>
+
+      <h2>How prices are estimated</h2>
+      <p>A place with no published price gets the range of current new single-family prices at the {settings.price.compsToUse} nearest priced communities within {settings.price.compsMaxKm} km. The estimate is not adjusted for lot size, home size or future price changes. Site development cost is not calculated yet because the cost inputs are still blank.</p>
+
+      <h2>Custom builders</h2>
+      <p>These builders work on individual lots and have no pin on the map.</p>
+      <table className="kv"><tbody>{builders.map(b => (
+        <tr key={b.name}><th>{b.links[0] ? <a href={b.links[0].url} target="_blank" rel="noreferrer">{b.name}</a> : b.name}<br /><span className="muted">{b.area}</span></th><td>{b.summary} {b.contact}</td></tr>
+      ))}</tbody></table>
+
+      <h2>Data and updates</h2>
+      <p>The site reads <code>data/leads.csv</code> and <code>data/listings.csv</code>. When either file changes, a GitHub Action finds locations, measures terrain and rebuilds the estimates. Facts in the CSV files come from county planning documents, builder pages and listings, and each place page links its sources. Owner lookups on the Maryland SDAT site are done by hand because its terms do not allow automated collection.</p>
+      <p className="muted">This is a personal research tool. Estimates are rough and can be wrong. Check everything with the county, the builder or an agent before acting on it.</p>
+    </main>
+  );
+}

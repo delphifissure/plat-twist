@@ -97,7 +97,7 @@ function matchPipeline(lead, feats) {
   const hayOf = f => Object.values(f.attrs).map(norm);
   const ids = tokens.filter(isIdToken).map(norm), names = tokens.filter(t => !isIdToken(t)).map(norm);
   const squash = s => s.replace(/ /g, '');
-  let hits = withGeo.filter(f => hayOf(f).some(v => ids.some(id => squash(v) === squash(id))));
+  let hits = withGeo.filter(f => hayOf(f).some(v => ids.some(id => squash(v) === squash(id) || squash(v) === 'MUN' + squash(id))));
   let how = 'file number';
   if (!hits.length && names.length) {
     hits = withGeo.filter(f => hayOf(f).some(v => names.some(n => (' ' + v + ' ').includes(' ' + n + ' '))));
@@ -151,7 +151,7 @@ async function nominatim(q) {
 const inRegion = p => p && p.lat > REGION.minLat && p.lat < REGION.maxLat && p.lon > REGION.minLon && p.lon < REGION.maxLon;
 async function geocode(q) {
   const hasNumber = /^\d+\s/.test(q) && !/^0\s/.test(q);
-  if (hasNumber) { const c = await censusGeocode(q); if (inRegion(c)) return { ...c, precision: 'Street address', via: 'US Census geocoder' }; }
+  if (hasNumber) { const c = await censusGeocode(q); if (inRegion(c)) return { ...c, precision: 'Street address', via: 'US Census geocoder (position along the street, not the house site)' }; }
   const n = await nominatim(q.replace(/^0\s+/, ''));
   if (inRegion(n)) {
     const exact = hasNumber && /house|building|place|residential/.test(n.kind || '') && /^\d/.test(n.matched || '');
@@ -282,7 +282,7 @@ async function main() {
     }).map(l => l['Name']);
     const openPct = vs.openShare * 100;
     const types = [];
-    if (seen.some(s => s.group === 'Mountains')) types.push('Mountains');
+    if (seen.some(s => s.group === 'Mountains' && s.distMi <= V.mountainViewMaxMi)) types.push('Mountains');
     if (seen.some(s => s.group === 'Lake')) types.push('Lake');
     if (openPct >= V.longViewOpenPct && ring.heightAboveM > 3) types.push('Long valley view');
     if (!types.length) types.push(openPct < V.enclosedOpenPct ? 'Enclosed' : 'Rolling hills');

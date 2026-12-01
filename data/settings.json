@@ -9,7 +9,8 @@
     "pipelineInViewRadiusKm": 5,
     "landmarkMaxKm": 30,
     "longViewOpenPct": 12,
-    "enclosedOpenPct": 3
+    "enclosedOpenPct": 3,
+    "mountainViewMaxMi": 8
   },
   "score": {
     "base": 50,
@@ -24,14 +25,38 @@
   "timing": {
     "note": "Months from the stage date to first home sales, low and high. Starting guesses, not measured from Frederick County history yet.",
     "monthsToFirstSales": {
-      "Proposed": [36, 72],
-      "Rezoned or annexed": [30, 60],
-      "Preliminary plan filed": [24, 48],
-      "Preliminary plan approved": [18, 36],
-      "Approved, stage unknown": [12, 48],
-      "Plat filed": [6, 18],
-      "Site work started": [4, 12],
-      "Coming soon": [0, 6]
+      "Proposed": [
+        36,
+        72
+      ],
+      "Rezoned or annexed": [
+        30,
+        60
+      ],
+      "Preliminary plan filed": [
+        24,
+        48
+      ],
+      "Preliminary plan approved": [
+        18,
+        36
+      ],
+      "Approved, stage unknown": [
+        12,
+        48
+      ],
+      "Plat filed": [
+        6,
+        18
+      ],
+      "Site work started": [
+        4,
+        12
+      ],
+      "Coming soon": [
+        0,
+        6
+      ]
     }
   },
   "price": {
