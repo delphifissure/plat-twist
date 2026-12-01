@@ -92,6 +92,8 @@ Use `node scripts/data.mjs`. See the top of that file for every command.
 
 ### Step 6. Bring the sheet in line
 
+The sheet is a read-only export for convenience. If this session cannot reach it, skip this step and say so. The data files and the website are what matter.
+
 1. Run `node scripts/sheet-plan.mjs`. It prints the exact cell writes needed, as edits for the sheet.
 2. If `notes` is not empty, stop and report what it says.
 3. Send the edits to the sheet with `applyEdits`, at most 60 edits per update, each update using the revision the last one returned. Copy the values exactly. Do not retype or reword them.

@@ -1,0 +1,51 @@
+# Roadmap
+
+The goal is a service that runs itself. Each item below moves a routine decision out of the runbook and into code with a test. Do them in order. Each one should end with `npx next build` passing and a line in this file marked done.
+
+## 1. Rules engine for routine decisions
+
+Create `scripts/rules/` with one small module per decision and a test file for each, run by `npm test`.
+
+| Decision | Rule to implement |
+| --- | --- |
+| Is this new or already tracked? | Match by county file number, then tax account, then normalized address, then similar name within 300 m |
+| Should it be tracked? | Creates at least one single-family lot in Frederick County, not age-restricted, not townhome-only |
+| Which source wins? | County record, then builder page, then listing site, then news. Newest wins within a tier. Keep the losing value in a conflicts column |
+| What stage is it in? | Each stage requires a named piece of evidence. Stages only move forward unless a record shows expiry or withdrawal |
+| Is it still alive? | A listing missing on two runs in a row goes off the market. Built equals approved means built out. No new evidence for 24 months means stalled |
+| Is the new data believable? | Hold back a price change over 25%, a pin move over 1 km, or a drop in row counts. Keep the old value and write an alert |
+| How often to check it? | Close to selling daily, approved weekly, early proposals monthly. Add a "Next check" date per row |
+| Is it worth an alert? | Fit score above a threshold, and an event of type sales open, builder named, price drop, or new place with a high view score |
+
+Add `scripts/apply.mjs`, which takes a JSON file of findings from the research step and applies them through these rules. After that, the research step only gathers findings and never decides.
+
+## 2. Ownership and builder inference from bulk data
+
+Download owner and last-sale fields for tracked tax accounts from the MD iMAP Maryland Property Data service in `scripts/enrich.mjs`. Keep company names only. Flag a sale to a known builder or developer company. Build `data/builder-entities.csv` mapping company names to builders. Use it to set "Likely builder" with a stated basis and confidence.
+
+## 3. Calibrate timing
+
+Use the county Residential Development Pipeline editions over several years to measure months from each stage to first permits. Replace the guesses in `data/settings.json` under `timing`.
+
+## 4. Fit score and criteria
+
+Add a `criteria` block to `data/settings.json`: target price, ceiling, minimum view score, areas. Compute a fit score per place. Sort the site by it by default.
+
+## 5. Favorites on the site
+
+Add favorite and rule-out buttons stored in the browser first. Move to a small hosted database only if the owners want them shared between devices. Ask before adding a hosted database.
+
+## 6. Better views
+
+- Check the 3D view on the live site and fix the camera.
+- Use the Maryland 1 m LiDAR bare-earth elevation for the ring measurements.
+- Tree cover from a public canopy layer, so a wooded lot does not score as an open view.
+- Google Photorealistic 3D Tiles is the only route to true 3D with trees and buildings. It needs a billing account. Do not add it without asking.
+
+## 7. Site development cost
+
+Research the blank cost inputs in `data/settings.json`, with sources. Add distance to the nearest road and public water and sewer status. Compute the estimate and show its basis.
+
+## 8. Fix approximate pins
+
+The Farm at McKaig, 0 Mountain Church Rd, Simmers property, Jesse Smith Rd and the listings placed on a street or community centre. Use parcel data where an account or address can be found.
