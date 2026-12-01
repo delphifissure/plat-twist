@@ -61,5 +61,5 @@ A scheduled Claude task named "Plat Twist daily update" runs `RUNBOOK.md` every 
 
 - Ten pins are approximate: places with no house number, a new street, or no address at all. See `summary.byPrecision` in `data/enrichment-report.json`.
 - Timing rules, view score weights and fit score weights are untested starting guesses.
-- Site development cost inputs in `data/settings.json` are blank.
+- Five site development cost inputs in `data/settings.json` are still blank: well, septic, driveway, power line and clearing. Do not fill them without a source.
 - The wider view is measured on bare ground. Tree cover near the site comes from a 2011 to 2013 layer at 30 m. Buildings are not included.

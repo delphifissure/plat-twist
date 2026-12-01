@@ -54,6 +54,8 @@ Add favorite and rule-out buttons stored in the browser first. Move to a small h
 
 ## 7. Site development cost
 
+Partly done 2026-12-01. County impact fee and public water and sewer connection fees are filled in with sources. Each place has its water and sewer category and distance to the nearest road from Frederick County GIS, and `scripts/rules/cost.mjs` adds up what is known. Still open: well, septic, driveway, power line, clearing and forest fee inputs. They need local quotes or a reliable published source.
+
 Research the blank cost inputs in `data/settings.json`, with sources. Add distance to the nearest road and public water and sewer status. Compute the estimate and show its basis.
 
 ## 8. Fix approximate pins

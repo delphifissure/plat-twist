@@ -57,4 +57,5 @@ Owner lookups on the Maryland SDAT Real Property site are done by hand. Its term
 - Large communities are measured at one point near the center. Individual lots will differ.
 - Timing rules and score weights are starting guesses and have not been checked against past projects.
 - Price estimates are the range of nearby new-home prices today, with no adjustment.
-- Site development cost, floodplain, wetlands, water table, zoning and tree cover are not included yet.
+- Site development cost counts county fees only. Well, septic, driveway, power and clearing costs have no source yet.
+- Floodplain, wetlands, water table and zoning are not included yet. Tree cover is from 2011 to 2013.

@@ -31,7 +31,8 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
     !t && (p.lat == null ? 'Map location. Nothing on this page that depends on location is calculated.' : 'Exact location. The pin is approximate, so the view and terrain are not calculated.'),
     t && t.protectedPct == null && 'Protected land in view.',
     'Buildable land in view. This needs county zoning data.',
-    'Site development cost. The cost inputs are still blank.',
+    !p.site && 'Site development cost. It needs an exact location.',
+    p.site && !p.site.cost.complete && `Part of the site development cost: ${p.site.cost.missing.map(m => m.replace(/\.$/, '').toLowerCase()).join(', ')}. No reliable price source has been found for these yet.`,
     t && t.canopyViewPct != null ? 'Trees today. Tree cover is from 2011 to 2013, and the wider view is still measured on bare ground. Buildings are not included.' : 'Trees and buildings. Views are measured on bare ground.',
     p.kind === 'community' && t && 'Individual lots. Terrain is measured at one point near the center of the site.',
   ].filter(Boolean) as string[];
@@ -135,6 +136,19 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           {p.nextStep && <p><b>Next step:</b> {p.nextStep}</p>}
           {homes.length > 0 && (<><h3>Homes listed here</h3><ul className="plain">{homes.map(h => <li key={h.id}><Link href={`/place/${h.id}`}>{h.name}</Link> {h.price ? money(h.price) : ''}</li>)}</ul></>)}
         </section>
+
+        {p.site && (
+          <section className="panel">
+            <h2>Site development cost</h2>
+            <p><b>{money(p.site.cost.total)}</b> {p.site.cost.complete ? 'estimated.' : 'in costs that are known. Some costs are not included yet.'}</p>
+            <table className="kv"><tbody>
+              {p.site.cost.items.map(i => <tr key={i.label}><th>{i.label}<br /><span className="muted">{i.basis}</span></th><td>{money(i.amount)}</td></tr>)}
+              {p.site.cost.missing.map(m => <tr key={m}><th>{m}</th><td>Not included</td></tr>)}
+            </tbody></table>
+            <p className="muted">These are costs on top of the land and the house. {p.group === 'market' && p.kind !== 'lot' ? 'A builder\'s listed price normally already includes them. ' : ''}Fees are from Frederick County's published schedules. The water and sewer category is from the county Water and Sewerage Plan map at the pin{p.kind === 'community' ? ', which is one point near the center of the site' : ''}.</p>
+            <p className="links">{Object.values(settings.cost.sources as Record<string, string>).filter(s => !s.startsWith('Left blank')).map(s => { const i = s.lastIndexOf('|'); return [s.slice(0, i).split('.')[0].split(',')[1]?.trim() || s.slice(0, i), s.slice(i + 1)]; }).filter((x, i, a) => a.findIndex(y => y[1] === x[1]) === i).map(([label, url]) => <a key={url} href={url} target="_blank" rel="noreferrer">{label}</a>)}</p>
+          </section>
+        )}
 
         {planGroups.length > 0 && (
           <section className="panel wide">

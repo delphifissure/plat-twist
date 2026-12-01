@@ -67,16 +67,23 @@
     "compsMaxKm": 15
   },
   "cost": {
-    "note": "Blank until researched. The site shows site development cost as not yet calculated while these are blank.",
+    "note": "A blank value means no reliable source has been found yet. The site shows that cost as not included. It is never guessed.",
     "drivewayPerFt": null,
     "well": null,
     "septic": null,
-    "publicWaterTap": null,
-    "publicSewerTap": null,
+    "publicWaterTap": 7489,
+    "publicSewerTap": 9755,
     "powerExtensionPerFt": null,
     "clearingPerWoodedAcre": null,
     "forestFeeInLieuPerSqFt": null,
-    "countyImpactFeeSingleFamily": null
+    "countyImpactFeeSingleFamily": 20111,
+    "sources": {
+      "countyImpactFeeSingleFamily": "Frederick County, Current Impact Fees effective July 1, 2026. Schools $19,109 plus libraries $1,002|https://www.frederickcountymd.gov/DocumentCenter/View/373101/Current-Impact-Fee-FY27",
+      "publicWaterTap": "Frederick County Division of Water and Sewer Utilities, Capacity Fees as of 7/1/26. Water capacity $6,989 plus $500 meter|https://www.frederickcountymd.gov/DocumentCenter/View/1477/Capacity-Fees",
+      "publicSewerTap": "Frederick County Division of Water and Sewer Utilities, Capacity Fees as of 7/1/26|https://www.frederickcountymd.gov/DocumentCenter/View/1477/Capacity-Fees",
+      "waterSewerCategories": "Frederick County Water and Sewerage Plan|https://www.frederickcountymd.gov/DocumentCenter/View/331948",
+      "forestFeeInLieuPerSqFt": "Left blank. An undated county sheet gives $0.43 per sq ft inside a priority funding area and $0.54 outside, but the rate is now set by resolution and the current one was not found|https://www.frederickcountymd.gov/DocumentCenter/View/333765"
+    }
   },
   "rules": {
     "note": "Fixed rules the service uses to make routine decisions. See scripts/rules/.",

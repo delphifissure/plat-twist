@@ -69,6 +69,10 @@ export default function About() {
         <li><b>Alerts.</b> Raised when the fit score is at least {settings.alerts.minFit} and sales open, a builder is named or a price drops. A new place also needs a view score of at least {settings.alerts.highViewScore}.</li>
       </ul>
 
+      <h2>Site development cost</h2>
+      <p>Each place page adds up the costs of making a site ready for a house, on top of the land and the house. Only costs with a published source are counted. Today that is the county impact fee of {money(settings.cost.countyImpactFeeSingleFamily)} for a single-family home and, where public service exists or is due within 3 years, the county water connection fee of {money(settings.cost.publicWaterTap)} and sewer connection fee of {money(settings.cost.publicSewerTap)}. The water and sewer category comes from the Frederick County Water and Sewerage Plan map. The distance to the nearest road comes from the county road centerlines.</p>
+      <p>Well, septic, driveway, power line and tree clearing costs are listed as not included. No reliable local price source has been found for them yet, and they are not guessed.</p>
+
       <h2>Who owns the land</h2>
       <p>For places with a tax account number, the service reads the parcel record in the MD iMAP Maryland Property Data. That public data has no owner name. It has the last sale date and price and the owner's mailing address. The mailing address is used only to recognise companies, from a short sourced list in <code>data/builder-entities.csv</code> or from a "care of" company on the record. Names and addresses of private people are never kept.</p>
       <p>When the land belongs to a builder, that builder is shown as the likely builder with high confidence. When it belongs to a developer, the likely builders are the ones selling at that developer's other tracked places, with medium confidence. The place page states the basis each time.</p>

@@ -15,6 +15,7 @@ import { fitScore } from './rules/fit.mjs';
 import { worthAlert } from './rules/alert.mjs';
 import { pinMove } from './rules/believable.mjs';
 import { recordPipeline } from './rules/timing.mjs';
+import { siteCost } from './rules/cost.mjs';
 import { mailKey, careOfCompany, findEntity } from './rules/builder.mjs';
 import { recordPoints, replayDem } from './lib/terrain.mjs';
 import { TileDem, Mask, ringMetrics, slopeAt, viewshed, horizon, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
@@ -289,6 +290,37 @@ async function fineGround(lat, lon, V) {
   return out;
 }
 
+// ---------- Site facts from Frederick County GIS: water and sewer category, and distance to the nearest road ----------
+const FC = 'https://fcgis.frederickcountymd.gov/server_pub/rest/services';
+const atPoint = (lat, lon, extra = {}) => qs({ geometry: `${lon},${lat}`, geometryType: 'esriGeometryPoint', inSR: 4326, spatialRel: 'esriSpatialRelIntersects', outFields: '*', f: 'json', ...extra });
+async function serviceType(lat, lon, layers) {
+  for (const id of layers) {
+    const j = await getJson(`${FC}/PlanningAndPermitting/WaterSewerServiceAreas/MapServer/${id}/query?` + atPoint(lat, lon, { returnGeometry: 'false' }), { tries: 2 });
+    if (!j) return undefined; // the server did not answer, which is different from no service area
+    const a = j.features?.[0]?.attributes; const k = a && Object.keys(a).find(x => /^[WS]P_?Type$|service.?type/i.test(x));
+    if (k && a[k]) return String(a[k]);
+  }
+  return null;
+}
+function distToPath(lat, lon, path) {
+  const kx = 111320 * Math.cos(lat * Math.PI / 180), ky = 111320; let best = Infinity;
+  for (let i = 1; i < path.length; i++) {
+    const ax = (path[i - 1][0] - lon) * kx, ay = (path[i - 1][1] - lat) * ky, bx = (path[i][0] - lon) * kx, by = (path[i][1] - lat) * ky;
+    const dx = bx - ax, dy = by - ay, t = Math.max(0, Math.min(1, dx || dy ? -(ax * dx + ay * dy) / (dx * dx + dy * dy) : 0));
+    best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy));
+  }
+  return best;
+}
+async function nearestRoadFt(lat, lon) {
+  for (const meters of [150, 1500]) {
+    const j = await getJson(`${FC}/Basemap/Centerlines/MapServer/0/query?` + atPoint(lat, lon, { distance: meters, units: 'esriSRUnit_Meter', outFields: 'OBJECTID', returnGeometry: 'true', outSR: 4326 }), { tries: 2 });
+    if (!j) return null;
+    const d = Math.min(...(j.features || []).flatMap(f => (f.geometry?.paths || []).map(p => distToPath(lat, lon, p))));
+    if (Number.isFinite(d)) return Math.round(d * M2FT);
+  }
+  return null;
+}
+
 function monthsAdd(dateStr, months) { const d = new Date(dateStr + 'T00:00:00Z'); d.setUTCMonth(d.getUTCMonth() + months); return d.toISOString().slice(0, 10); }
 
 async function main() {
@@ -459,6 +491,17 @@ async function main() {
       horizon: horizon(dem, lat, lon, V.eyeHeightMeters),
     };
   }
+
+  // ----- site facts and site development cost -----
+  let siteDown = 0;
+  for (const rec of Object.values(out)) {
+    if (!exact(rec) || siteDown >= 3) continue;
+    const waterType = await serviceType(rec.lat, rec.lon, [0, 1]), sewerType = await serviceType(rec.lat, rec.lon, [2, 3]);
+    if (waterType === undefined || sewerType === undefined) { siteDown++; if (previous[rec.id]?.site) rec.site = previous[rec.id].site; continue; }
+    const roadFt = await nearestRoadFt(rec.lat, rec.lon);
+    rec.site = { waterType, sewerType, roadFt, cost: siteCost({ waterType, sewerType, roadFt, canopyPct: rec.terrain?.canopyPct ?? null, acres: rec.parcel?.acres ?? null }, settings.cost) };
+  }
+  report.steps.site = { withSiteFacts: Object.values(out).filter(r => r.site).length };
 
   // ----- release window (leads that are not selling yet) -----
   for (const lead of leads) {
