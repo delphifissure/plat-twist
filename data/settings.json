@@ -1,0 +1,53 @@
+{
+  "note": "Every value here is a starting guess to tune. The site and the enrichment script both read this file.",
+  "view": {
+    "ringMeters": 300,
+    "dropThresholdMeters": 15,
+    "viewshedRadiusKm": 10,
+    "eyeHeightMeters": 5,
+    "steepSlopePct": 25,
+    "pipelineInViewRadiusKm": 5,
+    "landmarkMaxKm": 30,
+    "longViewOpenPct": 12,
+    "enclosedOpenPct": 3
+  },
+  "score": {
+    "base": 50,
+    "dropOff": 15,
+    "downslopeGrade": 10,
+    "protectedInView": 20,
+    "unbuildableForeground": 15,
+    "buildableInView": -25,
+    "perPipelineProjectInView": -10,
+    "maxPipelineProjectsCounted": 3
+  },
+  "timing": {
+    "note": "Months from the stage date to first home sales, low and high. Starting guesses, not measured from Frederick County history yet.",
+    "monthsToFirstSales": {
+      "Proposed": [36, 72],
+      "Rezoned or annexed": [30, 60],
+      "Preliminary plan filed": [24, 48],
+      "Preliminary plan approved": [18, 36],
+      "Approved, stage unknown": [12, 48],
+      "Plat filed": [6, 18],
+      "Site work started": [4, 12],
+      "Coming soon": [0, 6]
+    }
+  },
+  "price": {
+    "compsToUse": 3,
+    "compsMaxKm": 15
+  },
+  "cost": {
+    "note": "Blank until researched. The site shows site development cost as not yet calculated while these are blank.",
+    "drivewayPerFt": null,
+    "well": null,
+    "septic": null,
+    "publicWaterTap": null,
+    "publicSewerTap": null,
+    "powerExtensionPerFt": null,
+    "clearingPerWoodedAcre": null,
+    "forestFeeInLieuPerSqFt": null,
+    "countyImpactFeeSingleFamily": null
+  }
+}
