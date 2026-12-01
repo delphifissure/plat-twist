@@ -42,6 +42,8 @@ Rules for who writes what:
 
 ### Step 1. Take in what people entered
 
+Nobody is expected to enter anything. Read these cells once and move on if they are empty or unchanged.
+
 - Read columns A to C of **Leads** and **Future listings** (My status, My notes, ID). Save any status other than "To look into" and any note with `node scripts/data.mjs human '{"L-012":{"status":"Visited","notes":"..."}}'`.
 - Read **Requests**. For each row with nothing in Done, do what it asks if it is within these rules, then fill Done with the date and Result with one line. If it is unclear or outside the rules, write why in Result and leave Done blank.
 - Read **Model settings** columns B, C and G. Where a Value differs from `data/settings.json`, apply it with `node scripts/data.mjs setting <key> <value>`.
@@ -53,6 +55,8 @@ Read `data/alerts.json`. The GitHub Action fills it when the county pipeline map
 ### Step 3. Check sources
 
 Do the daily checks every run. Do the weekly checks on Mondays and the monthly checks on the first run of each month. An update on request does all three.
+
+Keep the daily run light. Use at most 15 web searches on a normal day, 30 on a Monday and 45 on a monthly run. If a check finds nothing new, record nothing and move on. Do not re-research facts that have not changed.
 
 **Daily**
 - Each row of Future listings with Status "Listed" or "Pending": is it still for sale, and at what price? Search by address. Update Status and Listed price.
