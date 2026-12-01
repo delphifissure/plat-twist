@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:19:22.037Z",
+ "generatedAt": "2026-12-01T23:30:08.367Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -639,6 +639,36 @@
       0
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 69,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 69 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 63,
@@ -1295,6 +1325,36 @@
       1.6
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 286,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 286 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 71,
@@ -1972,6 +2032,29 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "PS",
+    "sewerType": "PS",
+    "roadFt": 85,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 85 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 62,
     "parts": {
@@ -2630,6 +2713,37 @@
       0.5
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 425,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 425 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2026-12-01",
@@ -3292,6 +3406,36 @@
       2
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3",
+    "roadFt": 400,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 400 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2026-12-01",
@@ -3956,6 +4100,36 @@
       1.9
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 138,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 138 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "price": {
     "low": 629990,
@@ -4642,6 +4816,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 21,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 21 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 58,
     "parts": {
@@ -5302,6 +5506,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 213,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 213 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 0,
     "parts": {},
@@ -5950,6 +6184,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-3 DEV",
+    "roadFt": 55,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 55 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 68,
     "parts": {
@@ -6591,6 +6855,36 @@
       1.5
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 477,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 477 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 57,
@@ -7249,6 +7543,29 @@
       0.4
      ]
     ]
+   },
+   "site": {
+    "waterType": "PS",
+    "sewerType": "PS",
+    "roadFt": 786,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 786 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2026-12-01",
@@ -7933,6 +8250,37 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 1453,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 1453 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2026-12-01",
     "end": "2027-06-01",
@@ -8604,6 +8952,36 @@
       0.1
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 806,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 806 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2029-05-12",
@@ -9289,6 +9667,36 @@
       -0.1
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 122,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 122 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2027-11-12",
@@ -9983,6 +10391,29 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-4 DEV",
+    "sewerType": "S-4 DEV",
+    "roadFt": 42,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 42 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2028-03-05",
     "end": "2030-03-05",
@@ -10674,6 +11105,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 728,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 728 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-03-05",
     "end": "2029-09-05",
@@ -11357,6 +11810,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 774,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 774 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-03-05",
     "end": "2029-09-05",
@@ -12031,6 +12506,36 @@
       0.1
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 254,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 254 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2026-12-01",
@@ -12714,6 +13219,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 140,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 140 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -13388,6 +13923,28 @@
       0.1
      ]
     ]
+   },
+   "site": {
+    "waterType": "PS",
+    "sewerType": "PS",
+    "roadFt": 870,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 870 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2029-05-12",
@@ -14082,6 +14639,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 323,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 323 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -14773,6 +15360,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 139,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 139 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -15461,6 +16078,36 @@
       2
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 70,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 70 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2027-11-12",
@@ -16154,6 +16801,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 30,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 30 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "price": {
     "low": 629990,
     "high": 912000,
@@ -16823,6 +17500,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "PS",
+    "sewerType": "PS",
+    "roadFt": 330,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 330 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -17472,6 +18171,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 691,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 691 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -18120,6 +18849,36 @@
       2
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 337,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 337 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2027-11-12",
@@ -18798,6 +19557,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 85,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 85 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -19474,6 +20263,37 @@
       0.2
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 71,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 71 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2028-05-13",
@@ -20167,6 +20987,32 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-5 DEV",
+    "sewerType": "S-1",
+    "roadFt": 232,
+    "cost": {
+     "total": 29866,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Driveway, 232 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2028-06-26",
     "end": "2030-06-26",
@@ -20839,6 +21685,36 @@
       -0.2
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 632,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 632 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2026-12-01",
@@ -21518,6 +22394,29 @@
       1.5
      ]
     ]
+   },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 619,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 619 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2027-05-12",
@@ -22217,6 +23116,29 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 407,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 407 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2026-12-01",
     "end": "2027-09-12",
@@ -22908,6 +23830,29 @@
       0.4
      ]
     ]
+   },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 1207,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 1207 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2027-05-12",
@@ -23607,6 +24552,29 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 233,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 233 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2027-05-12",
     "end": "2028-05-12",
@@ -24283,6 +25251,29 @@
       -0.2
      ]
     ]
+   },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 448,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 448 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
    },
    "timing": {
     "start": "2028-11-12",
@@ -24967,6 +25958,29 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 1498,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 1498 ft to the nearest road",
+      "Power line from the road",
+      "Clearing trees for a one-acre house site"
+     ],
+     "complete": false
+    }
+   },
    "timing": {
     "start": "2028-06-09",
     "end": "2030-06-09",
@@ -25643,6 +26657,36 @@
       1.6
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 14,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 14 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 65,
@@ -26324,6 +27368,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 19,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 19 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 65,
     "parts": {
@@ -26972,6 +28038,28 @@
       1
      ]
     ]
+   },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 22,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 22 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "price": {
     "low": 629990,
@@ -27648,6 +28736,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 1018,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 1018 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 64,
     "parts": {
@@ -28288,6 +29398,28 @@
       1.4
      ]
     ]
+   },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 130,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 130 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 74,
@@ -28993,6 +30125,32 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": null,
+    "roadFt": 174,
+    "cost": {
+     "total": 27600,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Septic system",
+      "Driveway, 174 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 73,
     "parts": {
@@ -29667,6 +30825,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 25,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 25 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 80,
     "parts": {
@@ -30327,6 +31507,36 @@
       0
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 82,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 82 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 63,
@@ -30990,6 +32200,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 70,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 70 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 65,
     "parts": {
@@ -31649,6 +32889,36 @@
       0.9
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-1",
+    "roadFt": 60,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 60 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 55,
@@ -32313,6 +33583,36 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": "S-1",
+    "roadFt": 105,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Driveway, 105 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 40,
     "parts": {
@@ -32963,6 +34263,36 @@
       -0.1
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-3 DEV",
+    "sewerType": "S-3 DEV",
+    "roadFt": 84,
+    "cost": {
+     "total": 37355,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is planned within 3 years (category 3)."
+      },
+      {
+       "label": "Public sewer connection",
+       "amount": 9755,
+       "basis": "Public sewer is planned within 3 years (category 3)."
+      }
+     ],
+     "missing": [
+      "Driveway, 84 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 68,
@@ -33638,6 +34968,28 @@
       0.3
      ]
     ]
+   },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 25,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 25 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 68,
@@ -34321,6 +35673,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": "W-4 DEV",
+    "sewerType": "S-4 DEV",
+    "roadFt": 320,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 320 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 57,
     "parts": {
@@ -34962,6 +36336,28 @@
       1.4
      ]
     ]
+   },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 130,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 130 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 74,
@@ -35664,6 +37060,28 @@
      ]
     ]
    },
+   "site": {
+    "waterType": null,
+    "sewerType": null,
+    "roadFt": 1018,
+    "cost": {
+     "total": 20111,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      }
+     ],
+     "missing": [
+      "Well",
+      "Septic system",
+      "Driveway, 1018 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
+   },
    "fit": {
     "score": 64,
     "parts": {
@@ -36320,6 +37738,32 @@
       0.8
      ]
     ]
+   },
+   "site": {
+    "waterType": "W-1",
+    "sewerType": null,
+    "roadFt": 174,
+    "cost": {
+     "total": 27600,
+     "items": [
+      {
+       "label": "County impact fee for a single-family home",
+       "amount": 20111,
+       "basis": "Schools and libraries. Owed for every new home."
+      },
+      {
+       "label": "Public water connection",
+       "amount": 7489,
+       "basis": "Public water is connected now (category 1)."
+      }
+     ],
+     "missing": [
+      "Septic system",
+      "Driveway, 174 ft to the nearest road",
+      "Power line from the road"
+     ],
+     "complete": false
+    }
    },
    "fit": {
     "score": 81,

@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T23:19:22.037Z",
+ "ranAt": "2026-12-01T23:30:08.367Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -222,6 +222,9 @@
     }
    ],
    "shareOfRegion": 0.26
+  },
+  "site": {
+   "withSiteFacts": 54
   },
   "tileServers": {
    "usgsImagery": {
