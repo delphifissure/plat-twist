@@ -17,12 +17,13 @@ export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Pro
 
   const look = (m: any, bearing: number, how: 'eye' | 'above') => {
     try {
-      // "eye" stands at the site a little above a second-floor window. "above" backs up and rises for context.
-      const from = how === 'eye' ? ahead(lat, lon, bearing + 180, 40) : ahead(lat, lon, bearing + 180, 700);
-      const alt = how === 'eye' ? elevM + eyeM + 12 : elevM + 320;
-      const to = ahead(lat, lon, bearing, how === 'eye' ? 2500 : 600);
-      const cam = m.calculateCameraOptionsFromTo({ lng: from[0], lat: from[1] }, alt, { lng: to[0], lat: to[1] }, how === 'eye' ? elevM - 15 : elevM);
-      m.easeTo({ ...cam, duration: 900 });
+      // "eye" stands at the site a little above a second-floor window and looks almost level. "above" backs up and rises for context.
+      // The look-at point is kept close and only a little lower than the camera. A far, low target makes the map tilt past its limit and lift the camera.
+      const camAlt = how === 'eye' ? elevM + eyeM + 12 : elevM + 320;
+      const from = how === 'eye' ? ahead(lat, lon, bearing + 180, 15) : ahead(lat, lon, bearing + 180, 700);
+      const to = ahead(lat, lon, bearing, how === 'eye' ? 1200 : 600);
+      const cam = m.calculateCameraOptionsFromTo({ lng: from[0], lat: from[1] }, camAlt, { lng: to[0], lat: to[1] }, how === 'eye' ? camAlt - 45 : elevM);
+      m.jumpTo(cam); // jumpTo, because easeTo ignores the look-at height
     } catch { m.easeTo({ center: [lon, lat], zoom: 14.5, pitch: 75, bearing, duration: 900 }); }
   };
 
@@ -33,16 +34,16 @@ export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Pro
         const maplibregl = (await import('maplibre-gl')).default;
         if (cancelled || !el.current) return;
         m = new maplibregl.Map({
-          container: el.current, center: [lon, lat], zoom: 14, pitch: 70, bearing: viewAz, maxPitch: 85, attributionControl: { compact: true },
+          container: el.current, center: [lon, lat], zoom: 14, pitch: 70, bearing: viewAz, maxPitch: 89, centerClampedToGround: false, attributionControl: { compact: true },
           style: {
             version: 8,
             sources: {
               imagery: { type: 'raster', tiles: ['https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}'], tileSize: 256, maxzoom: 16, attribution: 'Imagery: USGS The National Map. Terrain: AWS Terrain Tiles (USGS 3DEP).' },
-              // Maryland's six-inch aerial photos, much sharper than the national imagery. Drawn on top once zoomed in.
-              sharp: { type: 'raster', tiles: ['https://mdgeodata.md.gov/imagery/rest/services/SixInch/SixInchImagery/ImageServer/exportImage?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=512,512&format=jpg&f=image'], tileSize: 512, minzoom: 14, maxzoom: 20, attribution: 'Six-inch imagery: Maryland iMAP.' },
+              // Maryland's six-inch aerial photos, much sharper than the national imagery. Drawn on top of it.
+              sharp: { type: 'raster', tiles: ['https://mdgeodata.md.gov/imagery/rest/services/SixInch/SixInchImagery/ImageServer/exportImage?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=512,512&format=jpg&f=image'], tileSize: 512, minzoom: 11, maxzoom: 20, attribution: 'Six-inch imagery: Maryland iMAP.' },
               dem: { type: 'raster-dem', tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'], encoding: 'terrarium', tileSize: 256, maxzoom: 15 },
             },
-            layers: [{ id: 'imagery', type: 'raster', source: 'imagery' }, { id: 'sharp', type: 'raster', source: 'sharp', minzoom: 14 }],
+            layers: [{ id: 'imagery', type: 'raster', source: 'imagery' }, { id: 'sharp', type: 'raster', source: 'sharp', minzoom: 11 }],
             terrain: { source: 'dem', exaggeration: 1 },
             sky: { 'sky-color': '#a9c9e8', 'horizon-color': '#e6eef5', 'fog-color': '#e6eef5', 'fog-ground-blend': 0.6, 'horizon-fog-blend': 0.6, 'sky-horizon-blend': 0.7, 'atmosphere-blend': 0.6 },
           } as any,

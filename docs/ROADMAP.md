@@ -37,7 +37,7 @@ Add favorite and rule-out buttons stored in the browser first. Move to a small h
 
 ## 6. Better views
 
-- Check the 3D view on the live site and fix the camera.
+- Done 2026-12-01. Checked the 3D view in a browser. "From the site" was about 200 m in the air. It now stands 17 m above the ground at the pin. The Maryland six-inch imagery loads and now covers the whole view.
 - Use the Maryland 1 m LiDAR bare-earth elevation for the ring measurements.
 - Tree cover from a public canopy layer, so a wooded lot does not score as an open view.
 - Google Photorealistic 3D Tiles is the only route to true 3D with trees and buildings. It needs a billing account. Do not add it without asking.

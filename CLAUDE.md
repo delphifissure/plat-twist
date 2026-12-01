@@ -50,7 +50,6 @@ A scheduled Claude task named "Plat Twist daily update" runs `RUNBOOK.md` every 
 
 ## Known gaps
 
-- The 3D view and the six-inch imagery layer were built without being seen in a browser. Check them on the live site and adjust the camera in `components/Terrain3D.tsx`.
 - Nine pins are approximate. See `data/enrichment-report.json`.
 - Timing rules and view score weights are untested starting guesses.
 - Site development cost inputs in `data/settings.json` are blank.
