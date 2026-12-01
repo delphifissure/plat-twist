@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T23:14:07.994Z",
+ "ranAt": "2026-12-01T23:19:22.037Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -1089,6 +1089,8 @@
    "Laine Street Homes"
   ],
   "withTerrain": 54,
+  "withLidar": 54,
+  "withCanopy": 54,
   "withTiming": 29,
   "withPrice": 25,
   "withFit": 63,

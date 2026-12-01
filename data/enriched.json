@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:14:07.994Z",
+ "generatedAt": "2026-12-01T23:19:22.037Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -12,14 +12,14 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-1145;Rosehaven||8774 Rosehaven Ln, Frederick, MD 21701|Frederick",
    "terrain": {
-    "elevFt": 380,
-    "heightAboveFt": 22,
-    "slopePct": 17.4,
+    "elevFt": 390,
+    "heightAboveFt": 31,
+    "slopePct": 14.4,
     "faces": "E",
-    "dropFt": 73,
+    "dropFt": 87,
     "dropDir": "NNE",
-    "gradePct": 0.3,
-    "steepPct": 3,
+    "gradePct": 0.6,
+    "steepPct": 7,
     "openPct": 6.6,
     "sectors": [
      0.137,
@@ -68,22 +68,27 @@
      }
     ],
     "viewTypes": [
-     "Rolling hills"
+     "Rolling hills",
+     "Wooded"
     ],
     "pipelineInView": [
      "Lake Linganore Westridge",
      "The Ridges at Long Branch"
     ],
-    "score": 47,
+    "score": 30,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 0.1,
+     "downslopeGrade": 0.2,
      "protectedInView": 1.6,
-     "steepForeground": 0.5,
-     "pipelineInView": -20
+     "steepForeground": 1,
+     "pipelineInView": -20,
+     "treeCover": -17.5
     },
-    "elevM": 115.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 67,
+    "canopyViewPct": 87,
+    "elevM": 119,
     "viewAz": 315,
     "dropAz": 22.5,
     "horizon": [
@@ -636,16 +641,16 @@
     ]
    },
    "fit": {
-    "score": 67,
+    "score": 63,
     "parts": {
      "price": 40,
-     "view": 9,
+     "view": 5,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $780K to $1.03M includes homes near the $1M target.",
-     "View score 47 is under the minimum of 55.",
+     "View score 30 is under the minimum of 55.",
      "Selling, with 67 of 103 homes built or permitted.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -662,7 +667,7 @@
    "terrain": {
     "elevFt": 424,
     "heightAboveFt": -18,
-    "slopePct": 1.4,
+    "slopePct": 1.2,
     "faces": "E",
     "dropFt": 14,
     "dropDir": "E",
@@ -733,9 +738,13 @@
      "downslopeGrade": 0.6,
      "protectedInView": 4.2,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -0.2
     },
-    "elevM": 129.1,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 26,
+    "canopyViewPct": 1,
+    "elevM": 129.2,
     "viewAz": 337.5,
     "dropAz": 90,
     "horizon": [
@@ -1327,14 +1336,14 @@
     "basis": "the owner's mailing address on the parcel record is the office of Elm Street Communities Inc"
    },
    "terrain": {
-    "elevFt": 487,
-    "heightAboveFt": 46,
-    "slopePct": 5,
+    "elevFt": 486,
+    "heightAboveFt": 45,
+    "slopePct": 7.5,
     "faces": "SE",
-    "dropFt": 91,
+    "dropFt": 90,
     "dropDir": "E",
-    "gradePct": 9.3,
-    "steepPct": 0,
+    "gradePct": 9.2,
+    "steepPct": 2,
     "openPct": 18.8,
     "sectors": [
      0.342,
@@ -1390,23 +1399,28 @@
      }
     ],
     "viewTypes": [
-     "Long valley view"
+     "Long valley view",
+     "Wooded"
     ],
     "pipelineInView": [
      "Rosehaven",
      "Lake Linganore Alpine",
      "The Ridges at Long Branch"
     ],
-    "score": 41,
+    "score": 24,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 3.7,
      "protectedInView": 2.5,
-     "steepForeground": 0,
-     "pipelineInView": -30
+     "steepForeground": 0.2,
+     "pipelineInView": -30,
+     "treeCover": -17.8
     },
-    "elevM": 148.4,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 87,
+    "canopyViewPct": 89,
+    "elevM": 148.1,
     "viewAz": 292.5,
     "dropAz": 90,
     "horizon": [
@@ -1959,16 +1973,16 @@
     ]
    },
    "fit": {
-    "score": 65,
+    "score": 62,
     "parts": {
      "price": 40,
-     "view": 7,
+     "view": 4,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $820K to $860K includes homes near the $1M target.",
-     "View score 41 is under the minimum of 55.",
+     "View score 24 is under the minimum of 55.",
      "Selling, with 186 of 400 homes built or permitted.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -1998,14 +2012,14 @@
     "basis": "the owner's mailing address on the parcel record is the office of Elm Street Communities Inc"
    },
    "terrain": {
-    "elevFt": 417,
-    "heightAboveFt": -35,
+    "elevFt": 415,
+    "heightAboveFt": -36,
     "slopePct": 9.5,
     "faces": "S",
-    "dropFt": 43,
+    "dropFt": 46,
     "dropDir": "SW",
-    "gradePct": 3.5,
-    "steepPct": 2,
+    "gradePct": 3.8,
+    "steepPct": 4,
     "openPct": 0.5,
     "sectors": [
      0,
@@ -2046,21 +2060,26 @@
     "protectedPct": 10,
     "landmarks": [],
     "viewTypes": [
-     "Enclosed"
+     "Enclosed",
+     "Wooded"
     ],
     "pipelineInView": [
      "Lake Linganore Alpine"
     ],
-    "score": 57,
+    "score": 40,
     "scoreParts": {
      "base": 50,
-     "dropOff": 13,
-     "downslopeGrade": 1.4,
+     "dropOff": 14.1,
+     "downslopeGrade": 1.5,
      "protectedInView": 2,
-     "steepForeground": 0.3,
-     "pipelineInView": -10
+     "steepForeground": 0.6,
+     "pipelineInView": -10,
+     "treeCover": -17.8
     },
-    "elevM": 127,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 63,
+    "canopyViewPct": 89,
+    "elevM": 126.6,
     "viewAz": 247.5,
     "dropAz": 225,
     "horizon": [
@@ -2619,16 +2638,16 @@
     "basis": "Stage \"Plat filed\" dated 2025-11-06. Rule of thumb: 6 to 18 months from this stage to first sales."
    },
    "fit": {
-    "score": 82,
+    "score": 77,
     "parts": {
      "price": 40,
-     "view": 12,
+     "view": 7,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The price range $850K to $850K includes homes near the $1M target.",
-     "View score 57, measured on bare ground.",
+     "View score 40 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -2643,14 +2662,14 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||MY3;Quail Run|||Myersville",
    "terrain": {
-    "elevFt": 650,
-    "heightAboveFt": 26,
-    "slopePct": 11.6,
+    "elevFt": 651,
+    "heightAboveFt": 27,
+    "slopePct": 11.7,
     "faces": "ENE",
-    "dropFt": 86,
+    "dropFt": 85,
     "dropDir": "E",
-    "gradePct": 8.7,
-    "steepPct": 1,
+    "gradePct": 8.6,
+    "steepPct": 3,
     "openPct": 7.2,
     "sectors": [
      0.072,
@@ -2709,16 +2728,20 @@
      "Mountains"
     ],
     "pipelineInView": [],
-    "score": 74,
+    "score": 69,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3.5,
+     "downslopeGrade": 3.4,
      "protectedInView": 5.6,
-     "steepForeground": 0.1,
-     "pipelineInView": 0
+     "steepForeground": 0.4,
+     "pipelineInView": 0,
+     "treeCover": -5.9
     },
-    "elevM": 198.2,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 27,
+    "canopyViewPct": 30,
+    "elevM": 198.4,
     "viewAz": 67.5,
     "dropAz": 90,
     "horizon": [
@@ -3277,16 +3300,16 @@
     "basis": "Stage \"Coming soon\" with no stage date, so counted from 2026-11-12. Rule of thumb: 0 to 6 months from this stage to first sales."
    },
    "fit": {
-    "score": 95,
+    "score": 91,
     "parts": {
      "price": 40,
-     "view": 25,
+     "view": 21,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The price range $790K to $790K includes homes near the $1M target.",
-     "View score 74, measured on bare ground.",
+     "View score 69, measured on bare ground.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -3301,14 +3324,14 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||FR30;Summers Farm||1566 Bentstalk Dr, Frederick, MD 21702|Frederick",
    "terrain": {
-    "elevFt": 429,
-    "heightAboveFt": -25,
-    "slopePct": 7.4,
+    "elevFt": 433,
+    "heightAboveFt": -20,
+    "slopePct": 10.1,
     "faces": "NNW",
-    "dropFt": 31,
+    "dropFt": 35,
     "dropDir": "NE",
-    "gradePct": 3.1,
-    "steepPct": 0,
+    "gradePct": 3.6,
+    "steepPct": 1,
     "openPct": 3.5,
     "sectors": [
      0.079,
@@ -3369,16 +3392,20 @@
     "pipelineInView": [
      "Sycamore Springs"
     ],
-    "score": 52,
+    "score": 54,
     "scoreParts": {
      "base": 50,
-     "dropOff": 9.4,
-     "downslopeGrade": 1.3,
+     "dropOff": 10.8,
+     "downslopeGrade": 1.4,
      "protectedInView": 1.6,
-     "steepForeground": 0,
-     "pipelineInView": -10
+     "steepForeground": 0.2,
+     "pipelineInView": -10,
+     "treeCover": 0
     },
-    "elevM": 130.8,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 14,
+    "canopyViewPct": 0,
+    "elevM": 132.1,
     "viewAz": 67.5,
     "dropAz": 45,
     "horizon": [
@@ -3956,16 +3983,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 73,
+    "score": 74,
     "parts": {
      "price": 40,
-     "view": 9,
+     "view": 10,
      "kind": 14,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 52 is under the minimum of 55.",
+     "View score 54 is under the minimum of 55.",
      "Selling, with 63 of 296 homes built or permitted. Early lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -3985,7 +4012,7 @@
     "slopePct": 3.6,
     "faces": "SSE",
     "dropFt": 33,
-    "dropDir": "SE",
+    "dropDir": "ESE",
     "gradePct": 3.4,
     "steepPct": 0,
     "openPct": 7.8,
@@ -4050,18 +4077,22 @@
      "Rock Hill",
      "Birdseye"
     ],
-    "score": 34,
+    "score": 23,
     "scoreParts": {
      "base": 50,
      "dropOff": 10.1,
-     "downslopeGrade": 1.3,
+     "downslopeGrade": 1.4,
      "protectedInView": 2.2,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": -10.6
     },
-    "elevM": 117,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 24,
+    "canopyViewPct": 53,
+    "elevM": 116.9,
     "viewAz": 135,
-    "dropAz": 135,
+    "dropAz": 112.5,
     "horizon": [
      [
       1,
@@ -4612,16 +4643,16 @@
     ]
    },
    "fit": {
-    "score": 60,
+    "score": 58,
     "parts": {
      "price": 30,
-     "view": 6,
+     "view": 4,
      "kind": 14,
      "area": 10
     },
     "basis": [
      "The price tops out at $630K, well under the $1M target.",
-     "View score 34 is under the minimum of 55.",
+     "View score 23 is under the minimum of 55.",
      "Selling, with 15 of 274 homes built or permitted. Early lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -4636,13 +4667,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||FR36;Tuscarora Creek||1100 Reagans Rd, Frederick, MD 21702|Frederick",
    "terrain": {
-    "elevFt": 383,
-    "heightAboveFt": 4,
-    "slopePct": 4.9,
+    "elevFt": 382,
+    "heightAboveFt": 2,
+    "slopePct": 4.5,
     "faces": "SW",
-    "dropFt": 43,
+    "dropFt": 38,
     "dropDir": "ESE",
-    "gradePct": 4.4,
+    "gradePct": 3.9,
     "steepPct": 0,
     "openPct": 11.4,
     "sectors": [
@@ -4706,16 +4737,20 @@
      "Homewood",
      "Enclave at Clover Hill Phase 2"
     ],
-    "score": 40,
+    "score": 38,
     "scoreParts": {
      "base": 50,
-     "dropOff": 13.2,
-     "downslopeGrade": 1.8,
+     "dropOff": 11.6,
+     "downslopeGrade": 1.5,
      "protectedInView": 4.6,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": 0
     },
-    "elevM": 116.7,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 11,
+    "canopyViewPct": 0,
+    "elevM": 116.5,
     "viewAz": 112.5,
     "dropAz": 112.5,
     "horizon": [
@@ -5285,10 +5320,10 @@
    "locKey": "||S-1153;Carrollton Manor||5548 Carnival Ln, Adamstown, MD 21710|Adamstown",
    "terrain": {
     "elevFt": 302,
-    "heightAboveFt": 1,
+    "heightAboveFt": 0,
     "slopePct": 1.7,
-    "faces": "SW",
-    "dropFt": 11,
+    "faces": "SSW",
+    "dropFt": 12,
     "dropDir": "S",
     "gradePct": 1.2,
     "steepPct": 0,
@@ -5350,15 +5385,19 @@
      "Mountains"
     ],
     "pipelineInView": [],
-    "score": 60,
+    "score": 54,
     "scoreParts": {
      "base": 50,
      "dropOff": 3.5,
      "downslopeGrade": 0.5,
      "protectedInView": 5.5,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -5.2
     },
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 19,
+    "canopyViewPct": 26,
     "elevM": 92,
     "viewAz": 337.5,
     "dropAz": 180,
@@ -5912,16 +5951,16 @@
     ]
    },
    "fit": {
-    "score": 72,
+    "score": 68,
     "parts": {
      "price": 40,
-     "view": 14,
+     "view": 10,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $639K to $770K includes homes near the $1M target.",
-     "View score 60, measured on bare ground.",
+     "View score 54 is under the minimum of 55.",
      "Selling, with 25 of 39 homes built or permitted.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -5936,14 +5975,14 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||BR1;Brunswick Crossing||1020 Shenandoah View Pkwy, Brunswick, MD 21716|Brunswick",
    "terrain": {
-    "elevFt": 388,
-    "heightAboveFt": -49,
-    "slopePct": 13.8,
-    "faces": "ENE",
-    "dropFt": 30,
+    "elevFt": 382,
+    "heightAboveFt": -56,
+    "slopePct": 10.5,
+    "faces": "E",
+    "dropFt": 34,
     "dropDir": "SE",
-    "gradePct": 1.8,
-    "steepPct": 7,
+    "gradePct": 0.8,
+    "steepPct": 15,
     "openPct": 0.1,
     "sectors": [
      0.001,
@@ -5984,19 +6023,24 @@
     "protectedPct": 23,
     "landmarks": [],
     "viewTypes": [
-     "Enclosed"
+     "Enclosed",
+     "Wooded"
     ],
     "pipelineInView": [],
-    "score": 66,
+    "score": 50,
     "scoreParts": {
      "base": 50,
-     "dropOff": 9.1,
-     "downslopeGrade": 0.7,
+     "dropOff": 10.4,
+     "downslopeGrade": 0.3,
      "protectedInView": 4.6,
-     "steepForeground": 1.1,
-     "pipelineInView": 0
+     "steepForeground": 2.2,
+     "pipelineInView": 0,
+     "treeCover": -17.6
     },
-    "elevM": 118.3,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 38,
+    "canopyViewPct": 88,
+    "elevM": 116.5,
     "viewAz": 135,
     "dropAz": 135,
     "horizon": [
@@ -6549,16 +6593,16 @@
     ]
    },
    "fit": {
-    "score": 67,
+    "score": 57,
     "parts": {
      "price": 30,
-     "view": 19,
+     "view": 9,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price tops out at $735K, well under the $1M target.",
-     "View score 66, measured on bare ground.",
+     "View score 50 is under the minimum of 55.",
      "Selling, with 1347 of 1423 homes built or permitted.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -6588,14 +6632,14 @@
     "basis": "the parcel record is addressed in care of Elm Street Communities Inc"
    },
    "terrain": {
-    "elevFt": 406,
-    "heightAboveFt": -22,
-    "slopePct": 7.7,
-    "faces": "NNW",
+    "elevFt": 405,
+    "heightAboveFt": -23,
+    "slopePct": 7,
+    "faces": "N",
     "dropFt": 46,
     "dropDir": "SW",
-    "gradePct": 4.6,
-    "steepPct": 4,
+    "gradePct": 4.7,
+    "steepPct": 6,
     "openPct": 0.4,
     "sectors": [
      0,
@@ -6641,16 +6685,20 @@
     "pipelineInView": [
      "Gordon Mill (Blentlinger PUD)"
     ],
-    "score": 57,
+    "score": 47,
     "scoreParts": {
      "base": 50,
-     "dropOff": 13.9,
+     "dropOff": 14,
      "downslopeGrade": 1.9,
      "protectedInView": 0.8,
-     "steepForeground": 0.6,
-     "pipelineInView": -10
+     "steepForeground": 0.9,
+     "pipelineInView": -10,
+     "treeCover": -10.6
     },
-    "elevM": 123.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 41,
+    "canopyViewPct": 53,
+    "elevM": 123.3,
     "viewAz": 270,
     "dropAz": 225,
     "horizon": [
@@ -7234,16 +7282,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 82,
+    "score": 79,
     "parts": {
      "price": 40,
-     "view": 12,
+     "view": 9,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $780K to $1.03M includes homes near the $1M target.",
-     "View score 57, measured on bare ground.",
+     "View score 47 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -7270,13 +7318,13 @@
    },
    "terrain": {
     "elevFt": 442,
-    "heightAboveFt": 5,
-    "slopePct": 7.8,
+    "heightAboveFt": 4,
+    "slopePct": 8.4,
     "faces": "N",
-    "dropFt": 86,
+    "dropFt": 97,
     "dropDir": "NE",
-    "gradePct": 8.7,
-    "steepPct": 2,
+    "gradePct": 9.8,
+    "steepPct": 3,
     "openPct": 1.4,
     "sectors": [
      0.057,
@@ -7320,15 +7368,19 @@
      "Enclosed"
     ],
     "pipelineInView": [],
-    "score": 70,
+    "score": 61,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3.5,
+     "downslopeGrade": 3.9,
      "protectedInView": 1.5,
-     "steepForeground": 0.3,
-     "pipelineInView": 0
+     "steepForeground": 0.4,
+     "pipelineInView": 0,
+     "treeCover": -10
     },
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 34,
+    "canopyViewPct": 50,
     "elevM": 134.8,
     "viewAz": 0,
     "dropAz": 45,
@@ -7913,16 +7965,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 92,
+    "score": 85,
     "parts": {
      "price": 40,
-     "view": 22,
+     "view": 15,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $780K to $1.03M includes homes near the $1M target.",
-     "View score 70, measured on bare ground.",
+     "View score 61, measured on bare ground.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -7939,11 +7991,11 @@
    "terrain": {
     "elevFt": 511,
     "heightAboveFt": 2,
-    "slopePct": 3.4,
+    "slopePct": 3.8,
     "faces": "ESE",
-    "dropFt": 53,
-    "dropDir": "SE",
-    "gradePct": 5.4,
+    "dropFt": 48,
+    "dropDir": "ESE",
+    "gradePct": 4.9,
     "steepPct": 0,
     "openPct": 2.2,
     "sectors": [
@@ -7991,15 +8043,19 @@
     "score": 68,
     "scoreParts": {
      "base": 50,
-     "dropOff": 15,
-     "downslopeGrade": 2.2,
+     "dropOff": 14.7,
+     "downslopeGrade": 2,
      "protectedInView": 1,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -0.1
     },
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 2,
+    "canopyViewPct": 1,
     "elevM": 155.9,
     "viewAz": 90,
-    "dropAz": 135,
+    "dropAz": 112.5,
     "horizon": [
      [
       0.2,
@@ -8605,14 +8661,14 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-829I;Alpine|||Lake Linganore",
    "terrain": {
-    "elevFt": 572,
-    "heightAboveFt": 123,
-    "slopePct": 18.2,
+    "elevFt": 574,
+    "heightAboveFt": 124,
+    "slopePct": 18.8,
     "faces": "NE",
-    "dropFt": 270,
+    "dropFt": 267,
     "dropDir": "N",
-    "gradePct": 27.5,
-    "steepPct": 37,
+    "gradePct": 27.2,
+    "steepPct": 40,
     "openPct": 9.9,
     "sectors": [
      0.03,
@@ -8661,23 +8717,28 @@
      }
     ],
     "viewTypes": [
-     "Rolling hills"
+     "Rolling hills",
+     "Wooded"
     ],
     "pipelineInView": [
      "Lake Linganore Westridge",
      "Lake Linganore Creekside (Hamptons East)",
      "Calumet"
     ],
-    "score": 53,
+    "score": 34,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 10,
      "protectedInView": 2,
-     "steepForeground": 5.5,
-     "pipelineInView": -30
+     "steepForeground": 6,
+     "pipelineInView": -30,
+     "treeCover": -19.3
     },
-    "elevM": 174.2,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 91,
+    "canopyViewPct": 96,
+    "elevM": 175,
     "viewAz": 292.5,
     "dropAz": 0,
     "horizon": [
@@ -9261,16 +9322,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 80,
+    "score": 76,
     "parts": {
      "price": 40,
-     "view": 10,
+     "view": 6,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $780K to $1.03M includes homes near the $1M target.",
-     "View score 53 is under the minimum of 55.",
+     "View score 34 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -9296,14 +9357,14 @@
     "dataDate": "2026AUG"
    },
    "terrain": {
-    "elevFt": 427,
-    "heightAboveFt": 9,
-    "slopePct": 11.8,
-    "faces": "ESE",
-    "dropFt": 78,
-    "dropDir": "SW",
-    "gradePct": 7.4,
-    "steepPct": 0,
+    "elevFt": 429,
+    "heightAboveFt": 10,
+    "slopePct": 6.1,
+    "faces": "ENE",
+    "dropFt": 79,
+    "dropDir": "S",
+    "gradePct": 5.8,
+    "steepPct": 2,
     "openPct": 1.8,
     "sectors": [
      0.001,
@@ -9357,18 +9418,22 @@
     "pipelineInView": [
      "Rosehaven"
     ],
-    "score": 60,
+    "score": 58,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3,
+     "downslopeGrade": 2.3,
      "protectedInView": 2.1,
-     "steepForeground": 0,
-     "pipelineInView": -10
+     "steepForeground": 0.3,
+     "pipelineInView": -10,
+     "treeCover": -2
     },
-    "elevM": 130.2,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 40,
+    "canopyViewPct": 10,
+    "elevM": 130.7,
     "viewAz": 270,
-    "dropAz": 225,
+    "dropAz": 180,
     "horizon": [
      [
       0.7,
@@ -9950,16 +10015,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 84,
+    "score": 82,
     "parts": {
      "price": 40,
-     "view": 14,
+     "view": 12,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $780K to $1.03M includes homes near the $1M target.",
-     "View score 60, measured on bare ground.",
+     "View score 58, measured on bare ground.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -9976,8 +10041,8 @@
    "terrain": {
     "elevFt": 444,
     "heightAboveFt": -9,
-    "slopePct": 2.6,
-    "faces": "SE",
+    "slopePct": 3.3,
+    "faces": "S",
     "dropFt": 23,
     "dropDir": "E",
     "gradePct": 2.3,
@@ -10044,16 +10109,20 @@
      "Homewood",
      "Enclave at Clover Hill Phase 2"
     ],
-    "score": 32,
+    "score": 22,
     "scoreParts": {
      "base": 50,
-     "dropOff": 6.9,
+     "dropOff": 7,
      "downslopeGrade": 0.9,
      "protectedInView": 4.4,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": -10
     },
-    "elevM": 135.3,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 19,
+    "canopyViewPct": 50,
+    "elevM": 135.5,
     "viewAz": 112.5,
     "dropAz": 90,
     "horizon": [
@@ -10637,16 +10706,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 76,
+    "score": 74,
     "parts": {
      "price": 40,
-     "view": 6,
+     "view": 4,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 32 is under the minimum of 55.",
+     "View score 22 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -10661,9 +10730,9 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||FR14;Christoff||Opossumtown Pike and Bloomfield Rd, Frederick, MD|Frederick",
    "terrain": {
-    "elevFt": 357,
-    "heightAboveFt": 8,
-    "slopePct": 11.2,
+    "elevFt": 355,
+    "heightAboveFt": 7,
+    "slopePct": 11.4,
     "faces": "N",
     "dropFt": 45,
     "dropDir": "NE",
@@ -10723,16 +10792,20 @@
      "Winpenny Tell annexation",
      "Homewood"
     ],
-    "score": 50,
+    "score": 42,
     "scoreParts": {
      "base": 50,
      "dropOff": 13.7,
      "downslopeGrade": 1.8,
      "protectedInView": 4.5,
      "steepForeground": 0,
-     "pipelineInView": -20
+     "pipelineInView": -20,
+     "treeCover": -8.4
     },
-    "elevM": 108.7,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 28,
+    "canopyViewPct": 42,
+    "elevM": 108.2,
     "viewAz": 112.5,
     "dropAz": 45,
     "horizon": [
@@ -11316,16 +11389,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 79,
+    "score": 78,
     "parts": {
      "price": 40,
-     "view": 9,
+     "view": 8,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 50 is under the minimum of 55.",
+     "View score 42 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -11340,13 +11413,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-1157;Mayne;Upland Woods|08-217033||Walkersville",
    "terrain": {
-    "elevFt": 533,
-    "heightAboveFt": -30,
-    "slopePct": 5.8,
+    "elevFt": 527,
+    "heightAboveFt": -35,
+    "slopePct": 4.1,
     "faces": "SSW",
-    "dropFt": 27,
+    "dropFt": 23,
     "dropDir": "SSE",
-    "gradePct": 2.7,
+    "gradePct": 2.4,
     "steepPct": 0,
     "openPct": 1,
     "sectors": [
@@ -11388,21 +11461,26 @@
     "protectedPct": 28,
     "landmarks": [],
     "viewTypes": [
-     "Enclosed"
+     "Enclosed",
+     "Wooded"
     ],
     "pipelineInView": [
      "Mill Creek"
     ],
-    "score": 55,
+    "score": 38,
     "scoreParts": {
      "base": 50,
-     "dropOff": 8.2,
-     "downslopeGrade": 1.1,
+     "dropOff": 7.2,
+     "downslopeGrade": 1,
      "protectedInView": 5.5,
      "steepForeground": 0,
-     "pipelineInView": -10
+     "pipelineInView": -10,
+     "treeCover": -15.5
     },
-    "elevM": 162.4,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 34,
+    "canopyViewPct": 77,
+    "elevM": 160.7,
     "viewAz": 135,
     "dropAz": 157.5,
     "horizon": [
@@ -11986,16 +12064,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 80,
+    "score": 77,
     "parts": {
      "price": 40,
-     "view": 10,
+     "view": 7,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $820K to $1.25M includes homes near the $1M target.",
-     "View score 55, measured on bare ground.",
+     "View score 38 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -12010,13 +12088,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-1123;Mill Creek|||Walkersville",
    "terrain": {
-    "elevFt": 514,
-    "heightAboveFt": 24,
-    "slopePct": 17.6,
-    "faces": "E",
-    "dropFt": 54,
+    "elevFt": 512,
+    "heightAboveFt": 21,
+    "slopePct": 24.4,
+    "faces": "ESE",
+    "dropFt": 52,
     "dropDir": "SE",
-    "gradePct": 5.4,
+    "gradePct": 5.2,
     "steepPct": 0,
     "openPct": 2.3,
     "sectors": [
@@ -12071,16 +12149,20 @@
     "pipelineInView": [
      "Mayne Property"
     ],
-    "score": 62,
+    "score": 54,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.2,
+     "downslopeGrade": 2.1,
      "protectedInView": 4.5,
      "steepForeground": 0,
-     "pipelineInView": -10
+     "pipelineInView": -10,
+     "treeCover": -7.8
     },
-    "elevM": 156.8,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 33,
+    "canopyViewPct": 39,
+    "elevM": 156,
     "viewAz": 112.5,
     "dropAz": 135,
     "horizon": [
@@ -12664,16 +12746,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 86,
+    "score": 80,
     "parts": {
      "price": 40,
-     "view": 16,
+     "view": 10,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $820K to $1.25M includes homes near the $1M target.",
-     "View score 62, measured on bare ground.",
+     "View score 54 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -12688,10 +12770,10 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||R-14-04;R1404;Daysville Glen|||Walkersville",
    "terrain": {
-    "elevFt": 528,
-    "heightAboveFt": -15,
-    "slopePct": 10.5,
-    "faces": "SSW",
+    "elevFt": 526,
+    "heightAboveFt": -16,
+    "slopePct": 9.9,
+    "faces": "SW",
     "dropFt": 46,
     "dropDir": "S",
     "gradePct": 4.7,
@@ -12736,21 +12818,26 @@
     "protectedPct": 21,
     "landmarks": [],
     "viewTypes": [
-     "Enclosed"
+     "Enclosed",
+     "Wooded"
     ],
     "pipelineInView": [
      "Mill Creek"
     ],
-    "score": 60,
+    "score": 42,
     "scoreParts": {
      "base": 50,
      "dropOff": 14.1,
      "downslopeGrade": 1.9,
      "protectedInView": 4.3,
      "steepForeground": 0,
-     "pipelineInView": -10
+     "pipelineInView": -10,
+     "treeCover": -18.7
     },
-    "elevM": 161,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 71,
+    "canopyViewPct": 94,
+    "elevM": 160.4,
     "viewAz": 157.5,
     "dropAz": 180,
     "horizon": [
@@ -13334,16 +13421,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 84,
+    "score": 78,
     "parts": {
      "price": 40,
-     "view": 14,
+     "view": 8,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $820K to $1.25M includes homes near the $1M target.",
-     "View score 60, measured on bare ground.",
+     "View score 42 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -13358,9 +13445,9 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||FR29;Rock Hill|||Frederick",
    "terrain": {
-    "elevFt": 428,
-    "heightAboveFt": 14,
-    "slopePct": 6.4,
+    "elevFt": 427,
+    "heightAboveFt": 13,
+    "slopePct": 7.9,
     "faces": "WNW",
     "dropFt": 57,
     "dropDir": "E",
@@ -13422,23 +13509,28 @@
     ],
     "viewTypes": [
      "Mountains",
-     "Long valley view"
+     "Long valley view",
+     "Wooded"
     ],
     "pipelineInView": [
      "Sycamore Springs",
      "Birdseye",
      "Bowers"
     ],
-    "score": 40,
+    "score": 24,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 2.3,
      "protectedInView": 2.2,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": -15.8
     },
-    "elevM": 130.5,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 44,
+    "canopyViewPct": 79,
+    "elevM": 130.2,
     "viewAz": 337.5,
     "dropAz": 90,
     "horizon": [
@@ -14022,16 +14114,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 77,
+    "score": 74,
     "parts": {
      "price": 40,
-     "view": 7,
+     "view": 4,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 40 is under the minimum of 55.",
+     "View score 24 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -14046,13 +14138,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||FR8;Birdseye|||Frederick",
    "terrain": {
-    "elevFt": 536,
+    "elevFt": 535,
     "heightAboveFt": 20,
-    "slopePct": 7.6,
+    "slopePct": 7.9,
     "faces": "SE",
-    "dropFt": 77,
-    "dropDir": "S",
-    "gradePct": 7.8,
+    "dropFt": 78,
+    "dropDir": "SSE",
+    "gradePct": 7.9,
     "steepPct": 0,
     "openPct": 11.8,
     "sectors": [
@@ -14116,18 +14208,22 @@
      "Sycamore Springs",
      "Rock Hill"
     ],
-    "score": 41,
+    "score": 31,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3.1,
+     "downslopeGrade": 3.2,
      "protectedInView": 2.7,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": -9.9
     },
-    "elevM": 163.5,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 38,
+    "canopyViewPct": 49,
+    "elevM": 163.1,
     "viewAz": 90,
-    "dropAz": 180,
+    "dropAz": 157.5,
     "horizon": [
      [
       0.8,
@@ -14709,16 +14805,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 77,
+    "score": 76,
     "parts": {
      "price": 40,
-     "view": 7,
+     "view": 6,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 41 is under the minimum of 55.",
+     "View score 31 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -14735,12 +14831,12 @@
    "terrain": {
     "elevFt": 491,
     "heightAboveFt": -6,
-    "slopePct": 7.2,
+    "slopePct": 5.4,
     "faces": "SSE",
-    "dropFt": 57,
-    "dropDir": "SE",
-    "gradePct": 5.7,
-    "steepPct": 0,
+    "dropFt": 61,
+    "dropDir": "SSE",
+    "gradePct": 6.2,
+    "steepPct": 1,
     "openPct": 6.3,
     "sectors": [
      0,
@@ -14801,18 +14897,22 @@
     "pipelineInView": [
      "Rock Hill"
     ],
-    "score": 59,
+    "score": 48,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.3,
+     "downslopeGrade": 2.5,
      "protectedInView": 1.5,
-     "steepForeground": 0,
-     "pipelineInView": -10
+     "steepForeground": 0.2,
+     "pipelineInView": -10,
+     "treeCover": -11.4
     },
-    "elevM": 149.8,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 44,
+    "canopyViewPct": 57,
+    "elevM": 149.5,
     "viewAz": 90,
-    "dropAz": 135,
+    "dropAz": 157.5,
     "horizon": [
      [
       3,
@@ -15394,16 +15494,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 83,
+    "score": 79,
     "parts": {
      "price": 40,
-     "view": 13,
+     "view": 9,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 59, measured on bare ground.",
+     "View score 48 is under the minimum of 55.",
      "A small subdivision of 18 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -15418,13 +15518,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||FR22;Homewood|||Frederick",
    "terrain": {
-    "elevFt": 334,
-    "heightAboveFt": 22,
-    "slopePct": 3.7,
-    "faces": "WSW",
-    "dropFt": 45,
+    "elevFt": 320,
+    "heightAboveFt": 5,
+    "slopePct": 2.7,
+    "faces": "W",
+    "dropFt": 32,
     "dropDir": "SW",
-    "gradePct": 4.6,
+    "gradePct": 3.3,
     "steepPct": 0,
     "openPct": 19.5,
     "sectors": [
@@ -15481,8 +15581,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains",
-     "Long valley view"
+     "Mountains"
     ],
     "pipelineInView": [
      "Kellerton Estates and Neo-Traditional",
@@ -15490,16 +15589,20 @@
      "Christoff annexation",
      "Enclave at Clover Hill Phase 2"
     ],
-    "score": 39,
+    "score": 35,
     "scoreParts": {
      "base": 50,
-     "dropOff": 13.7,
-     "downslopeGrade": 1.8,
+     "dropOff": 9.9,
+     "downslopeGrade": 1.3,
      "protectedInView": 3.8,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": 0
     },
-    "elevM": 101.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 4,
+    "canopyViewPct": 0,
+    "elevM": 97.4,
     "viewAz": 270,
     "dropAz": 225,
     "horizon": [
@@ -16077,16 +16180,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 65,
+    "score": 64,
     "parts": {
      "price": 40,
-     "view": 7,
+     "view": 6,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 39 is under the minimum of 55.",
+     "View score 35 is under the minimum of 55.",
      "Selling, with 254 of 306 homes built or permitted.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -16103,11 +16206,11 @@
    "terrain": {
     "elevFt": 474,
     "heightAboveFt": -8,
-    "slopePct": 4.5,
+    "slopePct": 4.6,
     "faces": "N",
     "dropFt": 37,
     "dropDir": "NE",
-    "gradePct": 3.7,
+    "gradePct": 3.8,
     "steepPct": 0,
     "openPct": 8.3,
     "sectors": [
@@ -16155,16 +16258,20 @@
      "Mechanicstown",
      "Mountain Brooke"
     ],
-    "score": 50,
+    "score": 43,
     "scoreParts": {
      "base": 50,
-     "dropOff": 11.2,
+     "dropOff": 11.3,
      "downslopeGrade": 1.5,
      "protectedInView": 7.3,
      "steepForeground": 0,
-     "pipelineInView": -20
+     "pipelineInView": -20,
+     "treeCover": -7.3
     },
-    "elevM": 144.5,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 21,
+    "canopyViewPct": 36,
+    "elevM": 144.3,
     "viewAz": 22.5,
     "dropAz": 45,
     "horizon": [
@@ -16723,16 +16830,16 @@
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
    },
    "fit": {
-    "score": 59,
+    "score": 58,
     "parts": {
      "price": 20,
-     "view": 9,
+     "view": 8,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "Price is not known. Scored as neutral.",
-     "View score 50 is under the minimum of 55.",
+     "View score 43 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -16747,9 +16854,9 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||TH2;Mechanicstown|||Thurmont",
    "terrain": {
-    "elevFt": 543,
-    "heightAboveFt": 2,
-    "slopePct": 2.4,
+    "elevFt": 542,
+    "heightAboveFt": 1,
+    "slopePct": 3,
     "faces": "SSE",
     "dropFt": 18,
     "dropDir": "SSE",
@@ -16800,16 +16907,20 @@
     "pipelineInView": [
      "The Meadows"
     ],
-    "score": 54,
+    "score": 49,
     "scoreParts": {
      "base": 50,
-     "dropOff": 5.5,
+     "dropOff": 5.4,
      "downslopeGrade": 0.7,
      "protectedInView": 7.4,
      "steepForeground": 0,
-     "pipelineInView": -10
+     "pipelineInView": -10,
+     "treeCover": -4.5
     },
-    "elevM": 165.4,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 23,
+    "canopyViewPct": 22,
+    "elevM": 165.3,
     "viewAz": 202.5,
     "dropAz": 157.5,
     "horizon": [
@@ -17368,16 +17479,16 @@
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
    },
    "fit": {
-    "score": 60,
+    "score": 59,
     "parts": {
      "price": 20,
-     "view": 10,
+     "view": 9,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "Price is not known. Scored as neutral.",
-     "View score 54 is under the minimum of 55.",
+     "View score 49 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -17393,10 +17504,10 @@
    "locKey": "||TH4;Mountain Brooke|||Thurmont",
    "terrain": {
     "elevFt": 541,
-    "heightAboveFt": 4,
+    "heightAboveFt": 5,
     "slopePct": 3.3,
     "faces": "SE",
-    "dropFt": 19,
+    "dropFt": 20,
     "dropDir": "SE",
     "gradePct": 2,
     "steepPct": 0,
@@ -17445,15 +17556,19 @@
     "pipelineInView": [
      "The Meadows"
     ],
-    "score": 54,
+    "score": 46,
     "scoreParts": {
      "base": 50,
-     "dropOff": 5.9,
+     "dropOff": 6.1,
      "downslopeGrade": 0.8,
      "protectedInView": 7.3,
      "steepForeground": 0,
-     "pipelineInView": -10
+     "pipelineInView": -10,
+     "treeCover": -8.3
     },
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 31,
+    "canopyViewPct": 42,
     "elevM": 164.9,
     "viewAz": 202.5,
     "dropAz": 135,
@@ -18013,16 +18128,16 @@
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
    },
    "fit": {
-    "score": 60,
+    "score": 58,
     "parts": {
      "price": 20,
-     "view": 10,
+     "view": 8,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "Price is not known. Scored as neutral.",
-     "View score 54 is under the minimum of 55.",
+     "View score 46 is under the minimum of 55.",
      "A small subdivision of 11 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -18067,10 +18182,10 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||EM3;Emmit Ridge|||Emmitsburg",
    "terrain": {
-    "elevFt": 429,
-    "heightAboveFt": -11,
-    "slopePct": 7.6,
-    "faces": "SSE",
+    "elevFt": 428,
+    "heightAboveFt": -12,
+    "slopePct": 7.7,
+    "faces": "SE",
     "dropFt": 31,
     "dropDir": "ESE",
     "gradePct": 3.1,
@@ -18118,16 +18233,20 @@
      "Rolling hills"
     ],
     "pipelineInView": [],
-    "score": 66,
+    "score": 65,
     "scoreParts": {
      "base": 50,
-     "dropOff": 9.3,
-     "downslopeGrade": 1.2,
+     "dropOff": 9.4,
+     "downslopeGrade": 1.3,
      "protectedInView": 5.2,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -0.7
     },
-    "elevM": 130.7,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 16,
+    "canopyViewPct": 3,
+    "elevM": 130.6,
     "viewAz": 247.5,
     "dropAz": 112.5,
     "horizon": [
@@ -18686,16 +18805,16 @@
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
    },
    "fit": {
-    "score": 69,
+    "score": 68,
     "parts": {
      "price": 20,
-     "view": 19,
+     "view": 18,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "Price is not known. Scored as neutral.",
-     "View score 66, measured on bare ground.",
+     "View score 65, measured on bare ground.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -18721,13 +18840,13 @@
     "dataDate": "2026AUG"
    },
    "terrain": {
-    "elevFt": 505,
-    "heightAboveFt": 18,
-    "slopePct": 5.6,
+    "elevFt": 511,
+    "heightAboveFt": 24,
+    "slopePct": 5.8,
     "faces": "NNW",
-    "dropFt": 60,
+    "dropFt": 66,
     "dropDir": "W",
-    "gradePct": 6.1,
+    "gradePct": 6.7,
     "steepPct": 0,
     "openPct": 4.1,
     "sectors": [
@@ -18795,12 +18914,16 @@
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.4,
+     "downslopeGrade": 2.7,
      "protectedInView": 1.3,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": 0
     },
-    "elevM": 153.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 10,
+    "canopyViewPct": 0,
+    "elevM": 155.8,
     "viewAz": 112.5,
     "dropAz": 270,
     "horizon": [
@@ -19408,13 +19531,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
    "locKey": "||PP278955;Clover Hill|21-425257|8132 Runnymeade Rd, Frederick, MD 21702|Frederick",
    "terrain": {
-    "elevFt": 382,
-    "heightAboveFt": 16,
-    "slopePct": 9,
+    "elevFt": 381,
+    "heightAboveFt": 15,
+    "slopePct": 11.9,
     "faces": "ESE",
-    "dropFt": 37,
+    "dropFt": 38,
     "dropDir": "NE",
-    "gradePct": 3.7,
+    "gradePct": 3.9,
     "steepPct": 0,
     "openPct": 21,
     "sectors": [
@@ -19479,16 +19602,20 @@
      "Winpenny Tell annexation",
      "Homewood"
     ],
-    "score": 36,
+    "score": 30,
     "scoreParts": {
      "base": 50,
-     "dropOff": 11.2,
+     "dropOff": 11.6,
      "downslopeGrade": 1.5,
      "protectedInView": 3,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": -6.3
     },
-    "elevM": 116.3,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 39,
+    "canopyViewPct": 31,
+    "elevM": 116.2,
     "viewAz": 90,
     "dropAz": 45,
     "horizon": [
@@ -20072,16 +20199,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 77,
+    "score": 75,
     "parts": {
      "price": 40,
-     "view": 7,
+     "view": 5,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $630K to $912K includes homes near the $1M target.",
-     "View score 36 is under the minimum of 55.",
+     "View score 30 is under the minimum of 55.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -20096,13 +20223,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||M-3282;Daisey|||New Market",
    "terrain": {
-    "elevFt": 779,
-    "heightAboveFt": -6,
-    "slopePct": 5.9,
+    "elevFt": 781,
+    "heightAboveFt": -4,
+    "slopePct": 7.4,
     "faces": "WNW",
-    "dropFt": 64,
+    "dropFt": 63,
     "dropDir": "NNE",
-    "gradePct": 6.5,
+    "gradePct": 6.4,
     "steepPct": 0,
     "openPct": 0.6,
     "sectors": [
@@ -20144,19 +20271,24 @@
     "protectedPct": 7,
     "landmarks": [],
     "viewTypes": [
-     "Enclosed"
+     "Enclosed",
+     "Wooded"
     ],
     "pipelineInView": [],
-    "score": 69,
+    "score": 57,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 2.6,
      "protectedInView": 1.5,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -12.5
     },
-    "elevM": 237.5,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 31,
+    "canopyViewPct": 63,
+    "elevM": 237.9,
     "viewAz": 22.5,
     "dropAz": 22.5,
     "horizon": [
@@ -20728,16 +20860,16 @@
     "basis": "Range of today's new single-family prices at the 1 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 91,
+    "score": 82,
     "parts": {
      "price": 40,
-     "view": 21,
+     "view": 12,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $850K to $850K includes homes near the $1M target.",
-     "View score 69, measured on bare ground.",
+     "View score 57, measured on bare ground.",
      "A small subdivision of 5 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -20767,7 +20899,7 @@
     "heightAboveFt": -38,
     "slopePct": 3.8,
     "faces": "E",
-    "dropFt": 39,
+    "dropFt": 40,
     "dropDir": "E",
     "gradePct": 4,
     "steepPct": 0,
@@ -20822,16 +20954,20 @@
      "Mountains"
     ],
     "pipelineInView": [],
-    "score": 67,
+    "score": 60,
     "scoreParts": {
      "base": 50,
-     "dropOff": 11.9,
+     "dropOff": 12.1,
      "downslopeGrade": 1.6,
      "protectedInView": 3.3,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -7.5
     },
-    "elevM": 290,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 55,
+    "canopyViewPct": 37,
+    "elevM": 289.7,
     "viewAz": 112.5,
     "dropAz": 90,
     "horizon": [
@@ -21415,16 +21551,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 90,
+    "score": 84,
     "parts": {
      "price": 40,
-     "view": 20,
+     "view": 14,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $700K to $1.2M includes homes near the $1M target.",
-     "View score 67, measured on bare ground.",
+     "View score 60, measured on bare ground.",
      "A small subdivision of 4 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -21450,14 +21586,14 @@
     "dataDate": "2026AUG"
    },
    "terrain": {
-    "elevFt": 1077,
-    "heightAboveFt": 20,
-    "slopePct": 18.1,
+    "elevFt": 1076,
+    "heightAboveFt": 19,
+    "slopePct": 17.6,
     "faces": "ESE",
     "dropFt": 159,
     "dropDir": "E",
     "gradePct": 16.2,
-    "steepPct": 4,
+    "steepPct": 5,
     "openPct": 10.6,
     "sectors": [
      0,
@@ -21516,16 +21652,20 @@
      "Mountains"
     ],
     "pipelineInView": [],
-    "score": 77,
+    "score": 76,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 6.5,
      "protectedInView": 5.3,
-     "steepForeground": 0.6,
-     "pipelineInView": 0
+     "steepForeground": 0.8,
+     "pipelineInView": 0,
+     "treeCover": -1.8
     },
-    "elevM": 328.2,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 21,
+    "canopyViewPct": 9,
+    "elevM": 328,
     "viewAz": 202.5,
     "dropAz": 90,
     "horizon": [
@@ -22109,16 +22249,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 98,
+    "score": 97,
     "parts": {
      "price": 40,
-     "view": 28,
+     "view": 27,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $700K to $1.2M includes homes near the $1M target.",
-     "View score 77, measured on bare ground.",
+     "View score 76, measured on bare ground.",
      "A small subdivision of 4 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -22144,14 +22284,14 @@
     "dataDate": "2026AUG"
    },
    "terrain": {
-    "elevFt": 462,
-    "heightAboveFt": 39,
-    "slopePct": 6.7,
-    "faces": "WSW",
-    "dropFt": 136,
-    "dropDir": "SE",
+    "elevFt": 463,
+    "heightAboveFt": 40,
+    "slopePct": 7.4,
+    "faces": "W",
+    "dropFt": 137,
+    "dropDir": "ESE",
     "gradePct": 13.9,
-    "steepPct": 16,
+    "steepPct": 21,
     "openPct": 1,
     "sectors": [
      0.006,
@@ -22200,21 +22340,26 @@
      }
     ],
     "viewTypes": [
-     "Enclosed"
+     "Enclosed",
+     "Wooded"
     ],
     "pipelineInView": [],
-    "score": 74,
+    "score": 55,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 5.5,
+     "downslopeGrade": 5.6,
      "protectedInView": 0.7,
-     "steepForeground": 2.4,
-     "pipelineInView": 0
+     "steepForeground": 3.1,
+     "pipelineInView": 0,
+     "treeCover": -19.4
     },
-    "elevM": 140.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 68,
+    "canopyViewPct": 97,
+    "elevM": 141.1,
     "viewAz": 202.5,
-    "dropAz": 135,
+    "dropAz": 112.5,
     "horizon": [
      [
       1.1,
@@ -22796,16 +22941,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 95,
+    "score": 80,
     "parts": {
      "price": 40,
-     "view": 25,
+     "view": 10,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $820K to $1.25M includes homes near the $1M target.",
-     "View score 74, measured on bare ground.",
+     "View score 55, measured on bare ground.",
      "A small subdivision of 3 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -22831,9 +22976,9 @@
     "dataDate": "2026AUG"
    },
    "terrain": {
-    "elevFt": 595,
-    "heightAboveFt": -2,
-    "slopePct": 5.2,
+    "elevFt": 594,
+    "heightAboveFt": -3,
+    "slopePct": 5.1,
     "faces": "S",
     "dropFt": 29,
     "dropDir": "SSW",
@@ -22904,9 +23049,13 @@
      "downslopeGrade": 1.2,
      "protectedInView": 9.1,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -0.3
     },
-    "elevM": 181.4,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 18,
+    "canopyViewPct": 2,
+    "elevM": 181.1,
     "viewAz": 0,
     "dropAz": 202.5,
     "horizon": [
@@ -23519,14 +23668,14 @@
     "dataDate": "2026AUG"
    },
    "terrain": {
-    "elevFt": 615,
-    "heightAboveFt": 12,
+    "elevFt": 618,
+    "heightAboveFt": 14,
     "slopePct": 13.8,
     "faces": "ESE",
-    "dropFt": 80,
+    "dropFt": 84,
     "dropDir": "NNW",
-    "gradePct": 7.8,
-    "steepPct": 0,
+    "gradePct": 8,
+    "steepPct": 1,
     "openPct": 2.1,
     "sectors": [
      0.072,
@@ -23570,16 +23719,20 @@
      "Enclosed"
     ],
     "pipelineInView": [],
-    "score": 72,
+    "score": 64,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3.1,
+     "downslopeGrade": 3.2,
      "protectedInView": 3.9,
-     "steepForeground": 0,
-     "pipelineInView": 0
+     "steepForeground": 0.1,
+     "pipelineInView": 0,
+     "treeCover": -8
     },
-    "elevM": 187.4,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 38,
+    "canopyViewPct": 40,
+    "elevM": 188.3,
     "viewAz": 337.5,
     "dropAz": 337.5,
     "horizon": [
@@ -24163,16 +24316,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 94,
+    "score": 87,
     "parts": {
      "price": 40,
-     "view": 24,
+     "view": 17,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $820K to $1.25M includes homes near the $1M target.",
-     "View score 72, measured on bare ground.",
+     "View score 64, measured on bare ground.",
      "A small subdivision of 5 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -24200,9 +24353,9 @@
    "terrain": {
     "elevFt": 552,
     "heightAboveFt": -23,
-    "slopePct": 2,
+    "slopePct": 1.8,
     "faces": "SE",
-    "dropFt": 5,
+    "dropFt": 6,
     "dropDir": "ENE",
     "gradePct": 0.5,
     "steepPct": 0,
@@ -24249,16 +24402,20 @@
      "Enclosed"
     ],
     "pipelineInView": [],
-    "score": 58,
+    "score": 54,
     "scoreParts": {
      "base": 50,
-     "dropOff": 1.7,
+     "dropOff": 1.8,
      "downslopeGrade": 0.2,
      "protectedInView": 6.2,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -4.3
     },
-    "elevM": 168.1,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 10,
+    "canopyViewPct": 22,
+    "elevM": 168.2,
     "viewAz": 45,
     "dropAz": 67.5,
     "horizon": [
@@ -24830,16 +24987,16 @@
     "basis": "Range of today's new single-family prices at the 1 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 82,
+    "score": 80,
     "parts": {
      "price": 40,
-     "view": 12,
+     "view": 10,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The estimated price range $850K to $850K includes homes near the $1M target.",
-     "View score 58, measured on bare ground.",
+     "View score 54 is under the minimum of 55.",
      "A small subdivision of 7 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -24854,13 +25011,13 @@
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||MY2;Meadowridge||3 Stroup Ct, Myersville, MD 21773|Myersville",
    "terrain": {
-    "elevFt": 654,
-    "heightAboveFt": -3,
-    "slopePct": 8.7,
-    "faces": "WSW",
-    "dropFt": 59,
+    "elevFt": 658,
+    "heightAboveFt": 1,
+    "slopePct": 3.5,
+    "faces": "NE",
+    "dropFt": 68,
     "dropDir": "SSW",
-    "gradePct": 6,
+    "gradePct": 7,
     "steepPct": 5,
     "openPct": 7.2,
     "sectors": [
@@ -24922,16 +25079,20 @@
     "pipelineInView": [
      "Quail Run"
     ],
-    "score": 65,
+    "score": 57,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.4,
+     "downslopeGrade": 2.8,
      "protectedInView": 6.6,
-     "steepForeground": 0.7,
-     "pipelineInView": -10
+     "steepForeground": 0.8,
+     "pipelineInView": -10,
+     "treeCover": -7.8
     },
-    "elevM": 199.3,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 38,
+    "canopyViewPct": 39,
+    "elevM": 200.6,
     "viewAz": 67.5,
     "dropAz": 202.5,
     "horizon": [
@@ -25484,16 +25645,16 @@
     ]
    },
    "fit": {
-    "score": 71,
+    "score": 65,
     "parts": {
      "price": 23,
-     "view": 18,
+     "view": 12,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The price starts at $1.2M, between the $1M target and the $1.3M ceiling.",
-     "View score 65, measured on bare ground.",
+     "View score 57, measured on bare ground.",
      "A small subdivision of 5 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -25532,13 +25693,13 @@
    "locatedBy": "US Census geocoder (position along the street, not the house site): 1261 New Design Rd, Adamstown, MD 21710",
    "locKey": "||||1261 New Design Rd, Adamstown, MD 21710|Adamstown",
    "terrain": {
-    "elevFt": 300,
-    "heightAboveFt": 7,
-    "slopePct": 1,
+    "elevFt": 299,
+    "heightAboveFt": 5,
+    "slopePct": 1.8,
     "faces": "NW",
-    "dropFt": 26,
-    "dropDir": "W",
-    "gradePct": 2.6,
+    "dropFt": 25,
+    "dropDir": "NW",
+    "gradePct": 2.5,
     "steepPct": 0,
     "openPct": 8.4,
     "sectors": [
@@ -25598,18 +25759,22 @@
      "Mountains"
     ],
     "pipelineInView": [],
-    "score": 65,
+    "score": 64,
     "scoreParts": {
      "base": 50,
-     "dropOff": 7.9,
-     "downslopeGrade": 1.1,
+     "dropOff": 7.5,
+     "downslopeGrade": 1,
      "protectedInView": 5.6,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": 0
     },
-    "elevM": 91.5,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 0,
+    "canopyViewPct": 0,
+    "elevM": 91.1,
     "viewAz": 337.5,
-    "dropAz": 270,
+    "dropAz": 315,
     "horizon": [
      [
       -0.2,
@@ -26160,16 +26325,16 @@
     ]
    },
    "fit": {
-    "score": 66,
+    "score": 65,
     "parts": {
      "price": 18,
-     "view": 18,
+     "view": 17,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The price starts at $1.26M, between the $1M target and the $1.3M ceiling.",
-     "View score 65, measured on bare ground.",
+     "View score 64, measured on bare ground.",
      "A small subdivision of 3 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -26185,13 +26350,13 @@
    "locKey": "||||3130 Bidle Rd, Middletown, MD 21769|Middletown",
    "terrain": {
     "elevFt": 522,
-    "heightAboveFt": 41,
-    "slopePct": 8.3,
+    "heightAboveFt": 40,
+    "slopePct": 7.4,
     "faces": "NE",
-    "dropFt": 108,
+    "dropFt": 106,
     "dropDir": "E",
-    "gradePct": 10.9,
-    "steepPct": 8,
+    "gradePct": 10.8,
+    "steepPct": 9,
     "openPct": 9.5,
     "sectors": [
      0.103,
@@ -26247,12 +26412,16 @@
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 4.4,
+     "downslopeGrade": 4.3,
      "protectedInView": 5.5,
-     "steepForeground": 1.2,
-     "pipelineInView": 0
+     "steepForeground": 1.3,
+     "pipelineInView": 0,
+     "treeCover": -0.4
     },
-    "elevM": 159.1,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 11,
+    "canopyViewPct": 2,
+    "elevM": 159,
     "viewAz": 45,
     "dropAz": 90,
     "horizon": [
@@ -26854,14 +27023,14 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 9702 MOUNT TABOR RD: 9702 Mount Tabor Rd, Middletown, MD 21769",
    "locKey": "||||9702 Mount Tabor Rd, Middletown, MD 21769|Middletown",
    "terrain": {
-    "elevFt": 701,
-    "heightAboveFt": -53,
-    "slopePct": 12.4,
+    "elevFt": 707,
+    "heightAboveFt": -46,
+    "slopePct": 12.3,
     "faces": "SE",
-    "dropFt": 58,
+    "dropFt": 67,
     "dropDir": "SE",
-    "gradePct": 5.9,
-    "steepPct": 2,
+    "gradePct": 6.8,
+    "steepPct": 3,
     "openPct": 5,
     "sectors": [
      0.002,
@@ -26910,19 +27079,24 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Mountains",
+     "Wooded"
     ],
     "pipelineInView": [],
-    "score": 72,
+    "score": 60,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.3,
+     "downslopeGrade": 2.7,
      "protectedInView": 4.2,
-     "steepForeground": 0.2,
-     "pipelineInView": 0
+     "steepForeground": 0.5,
+     "pipelineInView": 0,
+     "treeCover": -12.3
     },
-    "elevM": 213.8,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 50,
+    "canopyViewPct": 61,
+    "elevM": 215.5,
     "viewAz": 112.5,
     "dropAz": 135,
     "horizon": [
@@ -27475,16 +27649,16 @@
     ]
    },
    "fit": {
-    "score": 74,
+    "score": 64,
     "parts": {
      "price": 20,
-     "view": 24,
+     "view": 14,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "Price is not known. Scored as neutral.",
-     "View score 72, measured on bare ground.",
+     "View score 60, measured on bare ground.",
      "A lot to build on.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -27501,11 +27675,11 @@
    "terrain": {
     "elevFt": 1073,
     "heightAboveFt": -13,
-    "slopePct": 4.4,
+    "slopePct": 4.3,
     "faces": "NNW",
-    "dropFt": 37,
+    "dropFt": 39,
     "dropDir": "NE",
-    "gradePct": 3.8,
+    "gradePct": 3.9,
     "steepPct": 0,
     "openPct": 4.6,
     "sectors": [
@@ -27550,16 +27724,20 @@
      "Rolling hills"
     ],
     "pipelineInView": [],
-    "score": 68,
+    "score": 62,
     "scoreParts": {
      "base": 50,
-     "dropOff": 11.4,
-     "downslopeGrade": 1.5,
+     "dropOff": 11.8,
+     "downslopeGrade": 1.6,
      "protectedInView": 5.4,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -7.1
     },
-    "elevM": 327.2,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 14,
+    "canopyViewPct": 36,
+    "elevM": 327.1,
     "viewAz": 337.5,
     "dropAz": 45,
     "horizon": [
@@ -28112,16 +28290,16 @@
     ]
    },
    "fit": {
-    "score": 78,
+    "score": 74,
     "parts": {
      "price": 40,
-     "view": 20,
+     "view": 16,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $900K to $900K includes homes near the $1M target.",
-     "View score 68, measured on bare ground.",
+     "View score 62, measured on bare ground.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -28184,13 +28362,13 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 6113 ELAINE DR: 6113 Elaine Dr, Jefferson, MD 21755",
    "locKey": "||||6113 Elaine Dr, Jefferson, MD 21755|Jefferson",
    "terrain": {
-    "elevFt": 707,
-    "heightAboveFt": -29,
-    "slopePct": 12.7,
+    "elevFt": 705,
+    "heightAboveFt": -32,
+    "slopePct": 11,
     "faces": "WNW",
-    "dropFt": 69,
-    "dropDir": "WNW",
-    "gradePct": 7,
+    "dropFt": 67,
+    "dropDir": "NW",
+    "gradePct": 6.8,
     "steepPct": 1,
     "openPct": 11.3,
     "sectors": [
@@ -28250,18 +28428,22 @@
      "Mountains"
     ],
     "pipelineInView": [],
-    "score": 76,
+    "score": 71,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.8,
+     "downslopeGrade": 2.7,
      "protectedInView": 7.7,
      "steepForeground": 0.1,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -4.6
     },
-    "elevM": 215.6,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 33,
+    "canopyViewPct": 23,
+    "elevM": 214.9,
     "viewAz": 292.5,
-    "dropAz": 292.5,
+    "dropAz": 315,
     "horizon": [
      [
       0.3,
@@ -28812,16 +28994,16 @@
     ]
    },
    "fit": {
-    "score": 77,
+    "score": 73,
     "parts": {
      "price": 20,
-     "view": 27,
+     "view": 23,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "Price is not known. Scored as neutral.",
-     "View score 76, measured on bare ground.",
+     "View score 71, measured on bare ground.",
      "A lot to build on.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -28861,14 +29043,14 @@
    "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "locKey": "||||10242 Daysville Rd, Walkersville, MD 21793|Walkersville",
    "terrain": {
-    "elevFt": 332,
-    "heightAboveFt": -30,
-    "slopePct": 3.5,
+    "elevFt": 334,
+    "heightAboveFt": -28,
+    "slopePct": 5,
     "faces": "WSW",
-    "dropFt": 19,
-    "dropDir": "W",
-    "gradePct": 1.9,
-    "steepPct": 3,
+    "dropFt": 22,
+    "dropDir": "WNW",
+    "gradePct": 2.2,
+    "steepPct": 8,
     "openPct": 0.3,
     "sectors": [
      0.005,
@@ -28920,18 +29102,22 @@
      "Enclosed"
     ],
     "pipelineInView": [],
-    "score": 57,
+    "score": 55,
     "scoreParts": {
      "base": 50,
-     "dropOff": 5.8,
-     "downslopeGrade": 0.8,
+     "dropOff": 6.6,
+     "downslopeGrade": 0.9,
      "protectedInView": 0,
-     "steepForeground": 0.4,
-     "pipelineInView": 0
+     "steepForeground": 1.1,
+     "pipelineInView": 0,
+     "treeCover": -3.6
     },
-    "elevM": 101.1,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 22,
+    "canopyViewPct": 18,
+    "elevM": 101.9,
     "viewAz": 270,
-    "dropAz": 270,
+    "dropAz": 292.5,
     "horizon": [
      [
       0.7,
@@ -29482,16 +29668,16 @@
     ]
    },
    "fit": {
-    "score": 82,
+    "score": 80,
     "parts": {
      "price": 40,
-     "view": 12,
+     "view": 10,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The price range $870K to $1.25M includes homes near the $1M target.",
-     "View score 57, measured on bare ground.",
+     "View score 55, measured on bare ground.",
      "A small subdivision of 3 lots.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -29507,14 +29693,14 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 8785 HELLEBER SPRING CIR: 8785 Helleber Spring Cir, Frederick, MD 21701",
    "locKey": "||8785 Helleber Spring Cir, Frederick, MD 21701|Rosehaven",
    "terrain": {
-    "elevFt": 397,
-    "heightAboveFt": 24,
-    "slopePct": 6.5,
+    "elevFt": 394,
+    "heightAboveFt": 22,
+    "slopePct": 2.7,
     "faces": "W",
-    "dropFt": 78,
+    "dropFt": 76,
     "dropDir": "ENE",
-    "gradePct": 7.9,
-    "steepPct": 0,
+    "gradePct": 7.7,
+    "steepPct": 1,
     "openPct": 14.4,
     "sectors": [
      0.203,
@@ -29577,16 +29763,20 @@
      "Lake Linganore Westridge",
      "The Ridges at Long Branch"
     ],
-    "score": 50,
+    "score": 40,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3.2,
+     "downslopeGrade": 3.1,
      "protectedInView": 1.6,
-     "steepForeground": 0,
-     "pipelineInView": -20
+     "steepForeground": 0.1,
+     "pipelineInView": -20,
+     "treeCover": -10.2
     },
-    "elevM": 120.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 60,
+    "canopyViewPct": 51,
+    "elevM": 120.1,
     "viewAz": 292.5,
     "dropAz": 67.5,
     "horizon": [
@@ -30139,16 +30329,16 @@
     ]
    },
    "fit": {
-    "score": 65,
+    "score": 63,
     "parts": {
      "price": 38,
-     "view": 9,
+     "view": 7,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price starts at $1.03M, between the $1M target and the $1.3M ceiling.",
-     "View score 50 is under the minimum of 55.",
+     "View score 40 is under the minimum of 55.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -30164,14 +30354,14 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 8788 WALNUT BOTTOM LN: 8788 Walnut Bottom Ln, Frederick, MD 21701",
    "locKey": "||8788 Walnut Bottom Ln, Frederick, MD 21701|Rosehaven",
    "terrain": {
-    "elevFt": 397,
-    "heightAboveFt": 50,
-    "slopePct": 4.5,
-    "faces": "NW",
-    "dropFt": 102,
-    "dropDir": "WNW",
-    "gradePct": 10.3,
-    "steepPct": 7,
+    "elevFt": 391,
+    "heightAboveFt": 44,
+    "slopePct": 6.7,
+    "faces": "NNW",
+    "dropFt": 91,
+    "dropDir": "NE",
+    "gradePct": 4.1,
+    "steepPct": 10,
     "openPct": 15.4,
     "sectors": [
      0.209,
@@ -30228,24 +30418,29 @@
     ],
     "viewTypes": [
      "Mountains",
-     "Long valley view"
+     "Long valley view",
+     "Wooded"
     ],
     "pipelineInView": [
      "Lake Linganore Westridge",
      "The Ridges at Long Branch"
     ],
-    "score": 52,
+    "score": 37,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 4.1,
+     "downslopeGrade": 1.7,
      "protectedInView": 1.6,
-     "steepForeground": 1,
-     "pipelineInView": -20
+     "steepForeground": 1.5,
+     "pipelineInView": -20,
+     "treeCover": -12.9
     },
-    "elevM": 120.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 68,
+    "canopyViewPct": 64,
+    "elevM": 119.1,
     "viewAz": 292.5,
-    "dropAz": 292.5,
+    "dropAz": 45,
     "horizon": [
      [
       -2,
@@ -30796,16 +30991,16 @@
     ]
    },
    "fit": {
-    "score": 67,
+    "score": 65,
     "parts": {
      "price": 40,
-     "view": 9,
+     "view": 7,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $1000K to $1000K includes homes near the $1M target.",
-     "View score 52 is under the minimum of 55.",
+     "View score 37 is under the minimum of 55.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -30821,13 +31016,13 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 1100 REAGANS RD: 1100 Reagans Rd, Frederick, MD 21702",
    "locKey": "||1100 Reagans Rd, Frederick, MD 21702|Tuscarora Creek East",
    "terrain": {
-    "elevFt": 350,
-    "heightAboveFt": -9,
-    "slopePct": 3.3,
-    "faces": "WNW",
-    "dropFt": 21,
+    "elevFt": 351,
+    "heightAboveFt": -8,
+    "slopePct": 1.2,
+    "faces": "NW",
+    "dropFt": 24,
     "dropDir": "SSE",
-    "gradePct": 2.1,
+    "gradePct": 2.4,
     "steepPct": 0,
     "openPct": 5.6,
     "sectors": [
@@ -30890,16 +31085,20 @@
      "Winpenny Tell annexation",
      "Enclave at Clover Hill Phase 2"
     ],
-    "score": 43,
+    "score": 38,
     "scoreParts": {
      "base": 50,
-     "dropOff": 6.3,
-     "downslopeGrade": 0.8,
+     "dropOff": 7.3,
+     "downslopeGrade": 1,
      "protectedInView": 5.7,
      "steepForeground": 0,
-     "pipelineInView": -20
+     "pipelineInView": -20,
+     "treeCover": -5.6
     },
-    "elevM": 106.6,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 22,
+    "canopyViewPct": 28,
+    "elevM": 107.1,
     "viewAz": 337.5,
     "dropAz": 157.5,
     "horizon": [
@@ -31452,16 +31651,16 @@
     ]
    },
    "fit": {
-    "score": 56,
+    "score": 55,
     "parts": {
      "price": 30,
-     "view": 8,
+     "view": 7,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price tops out at $750K, well under the $1M target.",
-     "View score 43 is under the minimum of 55.",
+     "View score 38 is under the minimum of 55.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -31477,13 +31676,13 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 8528 ROCKY SPRINGS RD: 8528 Rocky Springs Rd, Frederick, MD 21702",
    "locKey": "||8528 Rocky Springs Rd, Frederick, MD 21702|Kellerton Estates",
    "terrain": {
-    "elevFt": 508,
-    "heightAboveFt": 22,
-    "slopePct": 9.9,
+    "elevFt": 511,
+    "heightAboveFt": 24,
+    "slopePct": 9.5,
     "faces": "E",
-    "dropFt": 73,
+    "dropFt": 77,
     "dropDir": "E",
-    "gradePct": 7.4,
+    "gradePct": 7.8,
     "steepPct": 0,
     "openPct": 12.3,
     "sectors": [
@@ -31541,23 +31740,28 @@
     ],
     "viewTypes": [
      "Mountains",
-     "Long valley view"
+     "Long valley view",
+     "Wooded"
     ],
     "pipelineInView": [
      "Christoff annexation",
      "Homewood",
      "Enclave at Clover Hill Phase 2"
     ],
-    "score": 42,
+    "score": 25,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3,
+     "downslopeGrade": 3.1,
      "protectedInView": 3.6,
      "steepForeground": 0,
-     "pipelineInView": -30
+     "pipelineInView": -30,
+     "treeCover": -16.3
     },
-    "elevM": 155,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 62,
+    "canopyViewPct": 81,
+    "elevM": 155.7,
     "viewAz": 90,
     "dropAz": 90,
     "horizon": [
@@ -32110,16 +32314,16 @@
     ]
    },
    "fit": {
-    "score": 43,
+    "score": 40,
     "parts": {
      "price": 17,
-     "view": 8,
+     "view": 5,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price starts at $1.28M, between the $1M target and the $1.3M ceiling.",
-     "View score 42 is under the minimum of 55.",
+     "View score 25 is under the minimum of 55.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -32135,13 +32339,13 @@
    "locatedBy": "OpenStreetMap Nominatim: 7155 Metacomet Rd, Frederick, MD 21701",
    "locKey": "||7155 Metacomet Rd, Frederick, MD 21701|Lake Linganore Westridge",
    "terrain": {
-    "elevFt": 426,
-    "heightAboveFt": 8,
-    "slopePct": 7.4,
+    "elevFt": 427,
+    "heightAboveFt": 9,
+    "slopePct": 9.3,
     "faces": "ENE",
-    "dropFt": 78,
+    "dropFt": 80,
     "dropDir": "WNW",
-    "gradePct": 7.9,
+    "gradePct": 8.2,
     "steepPct": 0,
     "openPct": 13.1,
     "sectors": [
@@ -32191,19 +32395,24 @@
      }
     ],
     "viewTypes": [
-     "Rolling hills"
+     "Rolling hills",
+     "Wooded"
     ],
     "pipelineInView": [],
-    "score": 71,
+    "score": 55,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 3.2,
+     "downslopeGrade": 3.3,
      "protectedInView": 2.3,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -15.8
     },
-    "elevM": 129.9,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 88,
+    "canopyViewPct": 79,
+    "elevM": 130.3,
     "viewAz": 292.5,
     "dropAz": 292.5,
     "horizon": [
@@ -32756,16 +32965,16 @@
     ]
    },
    "fit": {
-    "score": 81,
+    "score": 68,
     "parts": {
      "price": 40,
-     "view": 23,
+     "view": 10,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $860K to $860K includes homes near the $1M target.",
-     "View score 71, measured on bare ground.",
+     "View score 55, measured on bare ground.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -32806,14 +33015,14 @@
    "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "locKey": "||10242 Daysville Rd, Walkersville, MD 21793|Daysville View Estates",
    "terrain": {
-    "elevFt": 332,
-    "heightAboveFt": -30,
-    "slopePct": 3.5,
+    "elevFt": 334,
+    "heightAboveFt": -28,
+    "slopePct": 5,
     "faces": "WSW",
-    "dropFt": 19,
-    "dropDir": "W",
-    "gradePct": 1.9,
-    "steepPct": 3,
+    "dropFt": 22,
+    "dropDir": "WNW",
+    "gradePct": 2.2,
+    "steepPct": 8,
     "openPct": 0.3,
     "sectors": [
      0.005,
@@ -32865,18 +33074,22 @@
      "Enclosed"
     ],
     "pipelineInView": [],
-    "score": 57,
+    "score": 55,
     "scoreParts": {
      "base": 50,
-     "dropOff": 5.8,
-     "downslopeGrade": 0.8,
+     "dropOff": 6.6,
+     "downslopeGrade": 0.9,
      "protectedInView": 0,
-     "steepForeground": 0.4,
-     "pipelineInView": 0
+     "steepForeground": 1.1,
+     "pipelineInView": 0,
+     "treeCover": -3.6
     },
-    "elevM": 101.1,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 22,
+    "canopyViewPct": 18,
+    "elevM": 101.9,
     "viewAz": 270,
-    "dropAz": 270,
+    "dropAz": 292.5,
     "horizon": [
      [
       0.7,
@@ -33427,16 +33640,16 @@
     ]
    },
    "fit": {
-    "score": 70,
+    "score": 68,
     "parts": {
      "price": 40,
-     "view": 12,
+     "view": 10,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $995K to $995K includes homes near the $1M target.",
-     "View score 57, measured on bare ground.",
+     "View score 55, measured on bare ground.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -33483,14 +33696,14 @@
    "locatedBy": "Placed at its community: Meadowridge Knoll Section II",
    "locKey": "||3 Stroup Ct, Myersville, MD 21773|Meadowridge Knoll Section II",
    "terrain": {
-    "elevFt": 633,
-    "heightAboveFt": -19,
-    "slopePct": 9,
+    "elevFt": 630,
+    "heightAboveFt": -21,
+    "slopePct": 11.9,
     "faces": "WNW",
-    "dropFt": 63,
+    "dropFt": 64,
     "dropDir": "SW",
-    "gradePct": 6.4,
-    "steepPct": 4,
+    "gradePct": 6.5,
+    "steepPct": 5,
     "openPct": 3.8,
     "sectors": [
      0.034,
@@ -33539,19 +33752,24 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Mountains",
+     "Wooded"
     ],
     "pipelineInView": [],
-    "score": 77,
+    "score": 62,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 2.6,
      "protectedInView": 8.5,
-     "steepForeground": 0.6,
-     "pipelineInView": 0
+     "steepForeground": 0.7,
+     "pipelineInView": 0,
+     "treeCover": -14.5
     },
-    "elevM": 192.8,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 38,
+    "canopyViewPct": 73,
+    "elevM": 191.9,
     "viewAz": 225,
     "dropAz": 225,
     "horizon": [
@@ -34104,16 +34322,16 @@
     ]
    },
    "fit": {
-    "score": 69,
+    "score": 57,
     "parts": {
      "price": 23,
-     "view": 28,
+     "view": 16,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price starts at $1.2M, between the $1M target and the $1.3M ceiling.",
-     "View score 77, measured on bare ground.",
+     "View score 62, measured on bare ground.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -34131,11 +34349,11 @@
    "terrain": {
     "elevFt": 1073,
     "heightAboveFt": -13,
-    "slopePct": 4.4,
+    "slopePct": 4.3,
     "faces": "NNW",
-    "dropFt": 37,
+    "dropFt": 39,
     "dropDir": "NE",
-    "gradePct": 3.8,
+    "gradePct": 3.9,
     "steepPct": 0,
     "openPct": 4.6,
     "sectors": [
@@ -34180,16 +34398,20 @@
      "Rolling hills"
     ],
     "pipelineInView": [],
-    "score": 68,
+    "score": 62,
     "scoreParts": {
      "base": 50,
-     "dropOff": 11.4,
-     "downslopeGrade": 1.5,
+     "dropOff": 11.8,
+     "downslopeGrade": 1.6,
      "protectedInView": 5.4,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -7.1
     },
-    "elevM": 327.2,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 14,
+    "canopyViewPct": 36,
+    "elevM": 327.1,
     "viewAz": 337.5,
     "dropAz": 45,
     "horizon": [
@@ -34742,16 +34964,16 @@
     ]
    },
    "fit": {
-    "score": 78,
+    "score": 74,
     "parts": {
      "price": 40,
-     "view": 20,
+     "view": 16,
      "kind": 8,
      "area": 10
     },
     "basis": [
      "The price range $900K to $900K includes homes near the $1M target.",
-     "View score 68, measured on bare ground.",
+     "View score 62, measured on bare ground.",
      "One finished or planned home. The lot and plan are already chosen.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -34817,14 +35039,14 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 9702 MOUNT TABOR RD: 9702 Mount Tabor Rd, Middletown, MD 21769",
    "locKey": "||9702 Mount Tabor Rd, Middletown, MD 21769|9702 Mount Tabor Rd",
    "terrain": {
-    "elevFt": 701,
-    "heightAboveFt": -53,
-    "slopePct": 12.4,
+    "elevFt": 707,
+    "heightAboveFt": -46,
+    "slopePct": 12.3,
     "faces": "SE",
-    "dropFt": 58,
+    "dropFt": 67,
     "dropDir": "SE",
-    "gradePct": 5.9,
-    "steepPct": 2,
+    "gradePct": 6.8,
+    "steepPct": 3,
     "openPct": 5,
     "sectors": [
      0.002,
@@ -34873,19 +35095,24 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Mountains",
+     "Wooded"
     ],
     "pipelineInView": [],
-    "score": 72,
+    "score": 60,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.3,
+     "downslopeGrade": 2.7,
      "protectedInView": 4.2,
-     "steepForeground": 0.2,
-     "pipelineInView": 0
+     "steepForeground": 0.5,
+     "pipelineInView": 0,
+     "treeCover": -12.3
     },
-    "elevM": 213.8,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 50,
+    "canopyViewPct": 61,
+    "elevM": 215.5,
     "viewAz": 112.5,
     "dropAz": 135,
     "horizon": [
@@ -35438,16 +35665,16 @@
     ]
    },
    "fit": {
-    "score": 74,
+    "score": 64,
     "parts": {
      "price": 20,
-     "view": 24,
+     "view": 14,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "Price is not known. Scored as neutral.",
-     "View score 72, measured on bare ground.",
+     "View score 60, measured on bare ground.",
      "A lot to build on.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -35463,13 +35690,13 @@
    "locatedBy": "MD iMAP Maryland Property Data, parcel with the address 6113 ELAINE DR: 6113 Elaine Dr, Jefferson, MD 21755",
    "locKey": "||6113 Elaine Dr, Jefferson, MD 21755|6113 Elaine Dr",
    "terrain": {
-    "elevFt": 707,
-    "heightAboveFt": -29,
-    "slopePct": 12.7,
+    "elevFt": 705,
+    "heightAboveFt": -32,
+    "slopePct": 11,
     "faces": "WNW",
-    "dropFt": 69,
-    "dropDir": "WNW",
-    "gradePct": 7,
+    "dropFt": 67,
+    "dropDir": "NW",
+    "gradePct": 6.8,
     "steepPct": 1,
     "openPct": 11.3,
     "sectors": [
@@ -35529,18 +35756,22 @@
      "Mountains"
     ],
     "pipelineInView": [],
-    "score": 76,
+    "score": 71,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
-     "downslopeGrade": 2.8,
+     "downslopeGrade": 2.7,
      "protectedInView": 7.7,
      "steepForeground": 0.1,
-     "pipelineInView": 0
+     "pipelineInView": 0,
+     "treeCover": -4.6
     },
-    "elevM": 215.6,
+    "groundSource": "Maryland 1 m LiDAR",
+    "canopyPct": 33,
+    "canopyViewPct": 23,
+    "elevM": 214.9,
     "viewAz": 292.5,
-    "dropAz": 292.5,
+    "dropAz": 315,
     "horizon": [
      [
       0.3,
@@ -36091,16 +36322,16 @@
     ]
    },
    "fit": {
-    "score": 85,
+    "score": 81,
     "parts": {
      "price": 28,
-     "view": 27,
+     "view": 23,
      "kind": 20,
      "area": 10
     },
     "basis": [
      "The price starts at $1.15M, between the $1M target and the $1.3M ceiling. This is the lot price plus $500K assumed for building a house.",
-     "View score 76, measured on bare ground.",
+     "View score 71, measured on bare ground.",
      "A lot to build on.",
      "In Frederick County. No preferred areas are set."
     ]
