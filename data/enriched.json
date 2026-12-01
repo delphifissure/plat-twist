@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T18:18:47.672Z",
+ "generatedAt": "2026-12-01T18:23:55.682Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -66,7 +66,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Rolling hills"
     ],
     "pipelineInView": [
      "Lake Linganore Westridge",
@@ -240,7 +240,6 @@
      }
     ],
     "viewTypes": [
-     "Mountains",
      "Long valley view"
     ],
     "pipelineInView": [
@@ -348,7 +347,7 @@
    "lat": 39.50616,
    "lon": -77.57539,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 650,
     "heightAboveFt": 26,
@@ -437,7 +436,7 @@
    "lat": 39.41717,
    "lon": -77.47157,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 429,
     "heightAboveFt": -25,
@@ -502,15 +501,17 @@
     "viewTypes": [
      "Mountains"
     ],
-    "pipelineInView": [],
-    "score": 62,
+    "pipelineInView": [
+     "Sycamore Springs"
+    ],
+    "score": 52,
     "scoreParts": {
      "base": 50,
      "dropOff": 9.4,
      "downslopeGrade": 1.3,
      "protectedInView": 1.6,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": -10
     }
    },
    "price": {
@@ -521,7 +522,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 1.8
+      "miles": 2.1
      },
      {
       "name": "Kellerton Estates and Neo-Traditional",
@@ -542,10 +543,89 @@
   "L-007": {
    "id": "L-007",
    "name": "Sycamore Springs",
-   "lat": 39.44047,
-   "lon": -77.45806,
-   "precision": "Street (approximate)",
-   "locatedBy": "OpenStreetMap Nominatim: 2202 Campbell Hill Way, Frederick, MD 21702"
+   "lat": 39.44328,
+   "lon": -77.45189,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 384,
+    "heightAboveFt": 13,
+    "slopePct": 3.6,
+    "faces": "SSE",
+    "dropFt": 33,
+    "dropDir": "SE",
+    "gradePct": 3.4,
+    "steepPct": 0,
+    "openPct": 7.8,
+    "sectors": [
+     0.069,
+     0.006,
+     0.002,
+     0.014,
+     0.127,
+     0.147,
+     0.209,
+     0.077,
+     0.035,
+     0.052,
+     0.08,
+     0.038,
+     0.05,
+     0.073,
+     0.096,
+     0.166
+    ],
+    "sectorFarMi": [
+     6,
+     1.7,
+     0.3,
+     6.1,
+     6.2,
+     6.2,
+     6.2,
+     4.7,
+     2.3,
+     6.2,
+     5.9,
+     3.2,
+     2.3,
+     2.7,
+     3.4,
+     5.2
+    ],
+    "protectedPct": 11,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 12.8,
+      "dir": "SSE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 2.9,
+      "dir": "NW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Summervale (Summers Farm)",
+     "Rock Hill",
+     "Birdseye"
+    ],
+    "score": 34,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 10.1,
+     "downslopeGrade": 1.3,
+     "protectedInView": 2.2,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   }
   },
   "L-008": {
    "id": "L-008",
@@ -553,7 +633,7 @@
    "lat": 39.47146,
    "lon": -77.43379,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 383,
     "heightAboveFt": 4,
@@ -723,7 +803,7 @@
    "lat": 39.3275,
    "lon": -77.63737,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 388,
     "heightAboveFt": -49,
@@ -1007,7 +1087,7 @@
    "lat": 39.39456,
    "lon": -77.29077,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 511,
     "heightAboveFt": 2,
@@ -1165,7 +1245,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Rolling hills"
     ],
     "pipelineInView": [
      "Lake Linganore Westridge",
@@ -1282,7 +1362,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Enclosed"
     ],
     "pipelineInView": [
      "Rosehaven"
@@ -1335,7 +1415,7 @@
    "lat": 39.47616,
    "lon": -77.44319,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 444,
     "heightAboveFt": -9,
@@ -1441,7 +1521,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 2.6
+      "miles": 2.3
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
@@ -1453,7 +1533,7 @@
    "lat": 39.47429,
    "lon": -77.42459,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 357,
     "heightAboveFt": 8,
@@ -1552,7 +1632,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 2.9
+      "miles": 2.6
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
@@ -1724,7 +1804,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Enclosed"
     ],
     "pipelineInView": [
      "Mayne Property"
@@ -1880,7 +1960,7 @@
    "lat": 39.41207,
    "lon": -77.4417,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 428,
     "heightAboveFt": 14,
@@ -1947,17 +2027,18 @@
      "Long valley view"
     ],
     "pipelineInView": [
+     "Sycamore Springs",
      "Birdseye",
      "Bowers"
     ],
-    "score": 50,
+    "score": 40,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 2.3,
      "protectedInView": 2.2,
      "steepForeground": 0,
-     "pipelineInView": -20
+     "pipelineInView": -30
     }
    },
    "timing": {
@@ -1974,7 +2055,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 2.1
+      "miles": 2.2
      },
      {
       "name": "Kellerton Estates and Neo-Traditional",
@@ -1998,7 +2079,7 @@
    "lat": 39.42824,
    "lon": -77.47406,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 536,
     "heightAboveFt": 20,
@@ -2065,16 +2146,17 @@
     ],
     "pipelineInView": [
      "Summervale (Summers Farm)",
+     "Sycamore Springs",
      "Rock Hill"
     ],
-    "score": 51,
+    "score": 41,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 3.1,
      "protectedInView": 2.7,
      "steepForeground": 0,
-     "pipelineInView": -20
+     "pipelineInView": -30
     }
    },
    "timing": {
@@ -2091,7 +2173,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 1.2
+      "miles": 1.6
      },
      {
       "name": "Kellerton Estates and Neo-Traditional",
@@ -2115,7 +2197,7 @@
    "lat": 39.42736,
    "lon": -77.47259,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 491,
     "heightAboveFt": -6,
@@ -2207,7 +2289,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 1.2
+      "miles": 1.6
      },
      {
       "name": "Kellerton Estates and Neo-Traditional",
@@ -2231,7 +2313,7 @@
    "lat": 39.47332,
    "lon": -77.40652,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 334,
     "heightAboveFt": 22,
@@ -2333,7 +2415,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 3.6
+      "miles": 3.2
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
@@ -2342,10 +2424,75 @@
   "L-025": {
    "id": "L-025",
    "name": "The Meadows",
-   "lat": 39.62598,
-   "lon": -77.40382,
-   "precision": "Town center (approximate)",
-   "locatedBy": "Exact site not found. Placed near the center of Thurmont.",
+   "lat": 39.62792,
+   "lon": -77.39538,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 474,
+    "heightAboveFt": -8,
+    "slopePct": 4.5,
+    "faces": "N",
+    "dropFt": 37,
+    "dropDir": "NE",
+    "gradePct": 3.7,
+    "steepPct": 0,
+    "openPct": 8.3,
+    "sectors": [
+     0.178,
+     0.294,
+     0.109,
+     0.089,
+     0.13,
+     0.023,
+     0.001,
+     0.001,
+     0,
+     0,
+     0.053,
+     0.12,
+     0.068,
+     0.087,
+     0.083,
+     0.101
+    ],
+    "sectorFarMi": [
+     4.4,
+     4.8,
+     3.8,
+     4.8,
+     4.3,
+     4.3,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     5.1,
+     4.1,
+     3.1,
+     2.6,
+     4.2,
+     2.9
+    ],
+    "protectedPct": 36,
+    "landmarks": [],
+    "viewTypes": [
+     "Rolling hills"
+    ],
+    "pipelineInView": [
+     "Mechanicstown",
+     "Mountain Brooke"
+    ],
+    "score": 50,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 11.2,
+     "downslopeGrade": 1.5,
+     "protectedInView": 7.3,
+     "steepForeground": 0,
+     "pipelineInView": -20
+    }
+   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -2359,7 +2506,7 @@
    "lat": 39.63029,
    "lon": -77.40572,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 543,
     "heightAboveFt": 2,
@@ -2411,15 +2558,17 @@
     "viewTypes": [
      "Rolling hills"
     ],
-    "pipelineInView": [],
-    "score": 64,
+    "pipelineInView": [
+     "The Meadows"
+    ],
+    "score": 54,
     "scoreParts": {
      "base": 50,
      "dropOff": 5.5,
      "downslopeGrade": 0.7,
      "protectedInView": 7.4,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": -10
     }
    },
    "timing": {
@@ -2435,7 +2584,7 @@
    "lat": 39.62897,
    "lon": -77.4075,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 541,
     "heightAboveFt": 4,
@@ -2487,15 +2636,17 @@
     "viewTypes": [
      "Rolling hills"
     ],
-    "pipelineInView": [],
-    "score": 64,
+    "pipelineInView": [
+     "The Meadows"
+    ],
+    "score": 54,
     "scoreParts": {
      "base": 50,
      "dropOff": 5.9,
      "downslopeGrade": 0.8,
      "protectedInView": 7.3,
      "steepForeground": 0,
-     "pipelineInView": 0
+     "pipelineInView": -10
     }
    },
    "timing": {
@@ -2508,8 +2659,8 @@
   "L-028": {
    "id": "L-028",
    "name": "Simmers property",
-   "lat": 39.61871,
-   "lon": -77.40409,
+   "lat": 39.62598,
+   "lon": -77.40382,
    "precision": "Town center (approximate)",
    "locatedBy": "Exact site not found. Placed near the center of Thurmont.",
    "timing": {
@@ -2525,7 +2676,7 @@
    "lat": 39.70902,
    "lon": -77.32691,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 429,
     "heightAboveFt": -11,
@@ -2669,7 +2820,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Rolling hills"
     ],
     "pipelineInView": [
      "Cherry Run (Casey PUD)",
@@ -2791,17 +2942,18 @@
      "Long valley view"
     ],
     "pipelineInView": [
+     "Sycamore Springs",
      "Winpenny Tell annexation",
      "Homewood"
     ],
-    "score": 46,
+    "score": 36,
     "scoreParts": {
      "base": 50,
      "dropOff": 11.2,
      "downslopeGrade": 1.5,
      "protectedInView": 3,
      "steepForeground": 0,
-     "pipelineInView": -20
+     "pipelineInView": -30
     }
    },
    "timing": {
@@ -2830,7 +2982,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 2.2
+      "miles": 1.9
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
@@ -3231,7 +3383,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Enclosed"
     ],
     "pipelineInView": [],
     "score": 74,
@@ -3350,7 +3502,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Rolling hills"
     ],
     "pipelineInView": [],
     "score": 69,
@@ -3595,7 +3747,7 @@
    "lat": 39.509,
    "lon": -77.56919,
    "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "terrain": {
     "elevFt": 654,
     "heightAboveFt": -3,
@@ -3688,7 +3840,7 @@
    "lat": 39.27138,
    "lon": -77.4735,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 1261 New Design Rd, Adamstown, MD 21710",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 1261 New Design Rd, Adamstown, MD 21710",
    "terrain": {
     "elevFt": 300,
     "heightAboveFt": 7,
@@ -3771,7 +3923,7 @@
    "lat": 39.43711,
    "lon": -77.56209,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 3130 Bidle Rd, Middletown, MD 21769",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 3130 Bidle Rd, Middletown, MD 21769",
    "terrain": {
     "elevFt": 522,
     "heightAboveFt": 41,
@@ -3861,7 +4013,7 @@
       "name": "Sycamore Springs",
       "low": 629990,
       "high": 629990,
-      "miles": 5.6
+      "miles": 5.9
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
@@ -3873,7 +4025,7 @@
    "lat": 39.50108,
    "lon": -77.58396,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 9702 Mount Tabor Rd, Middletown, MD 21769",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 9702 Mount Tabor Rd, Middletown, MD 21769",
    "terrain": {
     "elevFt": 837,
     "heightAboveFt": 47,
@@ -3959,7 +4111,7 @@
    "lat": 39.57119,
    "lon": -77.55555,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 12417 Pleasant Walk Rd, Myersville, MD 21773",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 12417 Pleasant Walk Rd, Myersville, MD 21773",
    "terrain": {
     "elevFt": 1083,
     "heightAboveFt": -26,
@@ -4034,8 +4186,8 @@
   "L-046": {
    "id": "L-046",
    "name": "Jesse Smith Rd",
-   "lat": 39.39464,
-   "lon": -77.2121,
+   "lat": 39.38348,
+   "lon": -77.23098,
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
   },
@@ -4045,7 +4197,7 @@
    "lat": 39.40004,
    "lon": -77.51359,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 6113 Elaine Dr, Jefferson, MD 21755",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 6113 Elaine Dr, Jefferson, MD 21755",
    "terrain": {
     "elevFt": 705,
     "heightAboveFt": -15,
@@ -4153,7 +4305,7 @@
    "lat": 39.49275,
    "lon": -77.3102,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 10242 Daysville Rd, Walkersville, MD 21793",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "terrain": {
     "elevFt": 332,
     "heightAboveFt": -30,
@@ -4210,7 +4362,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Enclosed"
     ],
     "pipelineInView": [],
     "score": 57,
@@ -4337,7 +4489,7 @@
    "lat": 39.46518,
    "lon": -77.4559,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 8528 Rocky Springs Rd, Frederick, MD 21702",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 8528 Rocky Springs Rd, Frederick, MD 21702",
    "terrain": {
     "elevFt": 489,
     "heightAboveFt": 15,
@@ -4403,6 +4555,7 @@
      "Mountains"
     ],
     "pipelineInView": [
+     "Sycamore Springs",
      "Christoff annexation",
      "Homewood",
      "Enclave at Clover Hill Phase 2"
@@ -4482,7 +4635,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Rolling hills"
     ],
     "pipelineInView": [],
     "score": 71,
@@ -4512,7 +4665,7 @@
    "lat": 39.49275,
    "lon": -77.3102,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 10242 Daysville Rd, Walkersville, MD 21793",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "terrain": {
     "elevFt": 332,
     "heightAboveFt": -30,
@@ -4569,7 +4722,7 @@
      }
     ],
     "viewTypes": [
-     "Mountains"
+     "Enclosed"
     ],
     "pipelineInView": [],
     "score": 57,
@@ -4587,79 +4740,10 @@
    "id": "FL-008",
    "name": "Daysville Rd, Walkersville, MD 21793",
    "leadId": "L-053",
-   "lat": 39.49335,
-   "lon": -77.30904,
-   "precision": "Community location (lot not pinpointed)",
-   "locatedBy": "Placed at its community: Daysville View Estates",
-   "terrain": {
-    "elevFt": 372,
-    "heightAboveFt": 3,
-    "slopePct": 13.9,
-    "faces": "WSW",
-    "dropFt": 57,
-    "dropDir": "W",
-    "gradePct": 5.8,
-    "steepPct": 5,
-    "openPct": 3,
-    "sectors": [
-     0.016,
-     0.029,
-     0.002,
-     0.001,
-     0.001,
-     0.001,
-     0.007,
-     0.002,
-     0.001,
-     0.005,
-     0.043,
-     0.171,
-     0.165,
-     0.031,
-     0.004,
-     0.006
-    ],
-    "sectorFarMi": [
-     1.9,
-     2.6,
-     0.7,
-     0.3,
-     0.4,
-     0.3,
-     1,
-     0.9,
-     0.4,
-     0.5,
-     6.2,
-     6.2,
-     6.2,
-     5.9,
-     0.4,
-     0.7
-    ],
-    "protectedPct": 7,
-    "landmarks": [
-     {
-      "name": "Catoctin Mountain",
-      "group": "Mountains",
-      "distMi": 10.1,
-      "dir": "W"
-     }
-    ],
-    "viewTypes": [
-     "Mountains"
-    ],
-    "pipelineInView": [],
-    "score": 70,
-    "scoreParts": {
-     "base": 50,
-     "dropOff": 15,
-     "downslopeGrade": 2.3,
-     "protectedInView": 1.4,
-     "steepForeground": 0.8,
-     "pipelineInView": 0
-    }
-   }
+   "lat": 39.49223,
+   "lon": -77.32872,
+   "precision": "Street (approximate)",
+   "locatedBy": "OpenStreetMap Nominatim: Daysville Rd, Walkersville, MD 21793"
   },
   "FL-009": {
    "id": "FL-009",
@@ -4746,7 +4830,7 @@
    "lat": 39.57119,
    "lon": -77.55555,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 12417 Pleasant Walk Rd, Myersville, MD 21773",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 12417 Pleasant Walk Rd, Myersville, MD 21773",
    "terrain": {
     "elevFt": 1083,
     "heightAboveFt": -26,
@@ -4823,8 +4907,8 @@
    "id": "FL-012",
    "name": "Jesse Smith Rd, Frederick, MD",
    "leadId": "L-046",
-   "lat": 39.39464,
-   "lon": -77.2121,
+   "lat": 39.38348,
+   "lon": -77.23098,
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
   },
@@ -4835,7 +4919,7 @@
    "lat": 39.50108,
    "lon": -77.58396,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 9702 Mount Tabor Rd, Middletown, MD 21769",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 9702 Mount Tabor Rd, Middletown, MD 21769",
    "terrain": {
     "elevFt": 837,
     "heightAboveFt": 47,
@@ -4922,7 +5006,7 @@
    "lat": 39.40004,
    "lon": -77.51359,
    "precision": "Street address",
-   "locatedBy": "US Census geocoder: 6113 Elaine Dr, Jefferson, MD 21755",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 6113 Elaine Dr, Jefferson, MD 21755",
    "terrain": {
     "elevFt": 705,
     "heightAboveFt": -15,
