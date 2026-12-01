@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T23:10:48.406Z",
+ "ranAt": "2026-12-01T23:14:07.994Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -393,8 +393,8 @@
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
   "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
-  "TypeError: fetch failed for https://lidar.geodata.md.gov/imap/rest/services?f=json",
-  "TypeError: fetch failed for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
+  "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
+  "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
  ],
  "locations": {
   "L-001": "Rosehaven: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
