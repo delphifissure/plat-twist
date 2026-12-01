@@ -341,6 +341,8 @@ async function main() {
     awsTerrain: 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/4661/6232.png',
     openStreetMap: 'https://tile.openstreetmap.org/14/4661/6232.png',
     openTopoMap: 'https://a.tile.opentopomap.org/14/4661/6232.png',
+    mdSixInchImageServer: 'https://mdgeodata.md.gov/imagery/rest/services/SixInch/SixInchImagery/ImageServer/exportImage?bbox=-8617500,4781000,-8617000,4781500&bboxSR=3857&imageSR=3857&size=512,512&format=jpg&f=image',
+    mdSixInchMapServer: 'https://mdgeodata.md.gov/imagery/rest/services/SixInch/SixInchImagery/MapServer/export?bbox=-8617500,4781000,-8617000,4781500&bboxSR=3857&imageSR=3857&size=512,512&format=jpg&f=image',
   })) {
     try {
       const res = await fetch(url, { headers: { 'User-Agent': UA, Origin: 'https://plat-twist.vercel.app', Referer: 'https://plat-twist.vercel.app/' }, signal: AbortSignal.timeout(30000) });
