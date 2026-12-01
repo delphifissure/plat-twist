@@ -1,0 +1,1426 @@
+[
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 103,
+   "C_DevelopedOrPermittedUnits": 67,
+   "D_AMinusC_AvailablePipeline": 36,
+   "Label": "106",
+   "LabelInt": 106,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "S-1145",
+   "Subdivision": "Estates at Rosehaven Manor"
+  },
+  "lat": 39.39926,
+  "lon": -77.35942
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 34,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 34,
+   "Label": "11",
+   "LabelInt": 11,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR13",
+   "Subdivision": "Cannon Hill"
+  },
+  "lat": 39.41168,
+  "lon": -77.40926
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 610,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 610,
+   "Label": "88",
+   "LabelInt": 88,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "R-1403",
+   "Subdivision": "Gordon Mill"
+  },
+  "lat": 39.40872,
+  "lon": -77.28593
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 1031,
+   "C_DevelopedOrPermittedUnits": 477,
+   "D_AMinusC_AvailablePipeline": 473,
+   "Label": "7",
+   "LabelInt": 7,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR9",
+   "Subdivision": "Bloomfields (Age Restricted)"
+  },
+  "lat": 39.4805,
+  "lon": -77.40935
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 43,
+   "C_DevelopedOrPermittedUnits": 40,
+   "D_AMinusC_AvailablePipeline": 3,
+   "Label": "57",
+   "LabelInt": 57,
+   "Municipality": "Y",
+   "Planning_Region": "TH",
+   "SUBDIVID": "MUN-EM2",
+   "Subdivision": "Southgate"
+  },
+  "lat": 39.70013,
+  "lon": -77.33138
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 39,
+   "C_DevelopedOrPermittedUnits": 25,
+   "D_AMinusC_AvailablePipeline": 14,
+   "Label": "89",
+   "LabelInt": 89,
+   "Municipality": "N",
+   "Planning_Region": "AD",
+   "SUBDIVID": "S-1153",
+   "Subdivision": "Carroll Manor PUD"
+  },
+  "lat": 39.3079,
+  "lon": -77.47608
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 5,
+   "C_DevelopedOrPermittedUnits": 2,
+   "D_AMinusC_AvailablePipeline": 3,
+   "Label": "102",
+   "LabelInt": 102,
+   "Municipality": "N",
+   "Planning_Region": "WA",
+   "SUBDIVID": "SP-13-18",
+   "Subdivision": "Libertytown Gardens"
+  },
+  "lat": 39.48511,
+  "lon": -77.24906
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 4453,
+   "C_DevelopedOrPermittedUnits": 1389,
+   "D_AMinusC_AvailablePipeline": 3061,
+   "Label": "997",
+   "LabelInt": 997,
+   "Municipality": "Y",
+   "Planning_Region": "MUN-ALL",
+   "SUBDIVID": "MUN-ALL",
+   "Subdivision": "Municipal Totals(Non-City of Fred.)"
+  },
+  "lat": null,
+  "lon": null
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 10618,
+   "C_DevelopedOrPermittedUnits": 5246,
+   "D_AMinusC_AvailablePipeline": 6409,
+   "Label": "998",
+   "LabelInt": 998,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR",
+   "Subdivision": "City of Frederick Totals"
+  },
+  "lat": null,
+  "lon": null
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 750,
+   "C_DevelopedOrPermittedUnits": 508,
+   "D_AMinusC_AvailablePipeline": 240,
+   "Label": "20",
+   "LabelInt": 20,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR23",
+   "Subdivision": "Kellerton"
+  },
+  "lat": 39.46562,
+  "lon": -77.45104
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 11,
+   "C_DevelopedOrPermittedUnits": 11,
+   "D_AMinusC_AvailablePipeline": 9,
+   "Label": "66",
+   "LabelInt": 66,
+   "Municipality": "Y",
+   "Planning_Region": "NM",
+   "SUBDIVID": "MUN-NM6",
+   "Subdivision": "Marley Commons"
+  },
+  "lat": 39.384,
+  "lon": -77.26493
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 1050,
+   "C_DevelopedOrPermittedUnits": 640,
+   "D_AMinusC_AvailablePipeline": 394,
+   "Label": "24",
+   "LabelInt": 24,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR27",
+   "Subdivision": "Renn Quarter"
+  },
+  "lat": 39.42004,
+  "lon": -77.38895
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 3917,
+   "C_DevelopedOrPermittedUnits": 2634,
+   "D_AMinusC_AvailablePipeline": 1245,
+   "Label": "85",
+   "LabelInt": 85,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "S-829",
+   "Subdivision": "Eaglehead Subtotal"
+  },
+  "lat": 39.41837,
+  "lon": -77.305
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 10,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 10,
+   "Label": "56",
+   "LabelInt": 56,
+   "Municipality": "Y",
+   "Planning_Region": "TH",
+   "SUBDIVID": "MUN-EM1",
+   "Subdivision": "Brookfield Phase 5"
+  },
+  "lat": 39.71145,
+  "lon": -77.33239
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 43,
+   "C_DevelopedOrPermittedUnits": 1,
+   "D_AMinusC_AvailablePipeline": 42,
+   "Label": "107",
+   "LabelInt": 107,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "S-1169",
+   "Subdivision": "Ridges at Long Branch (Ratley)"
+  },
+  "lat": 39.39772,
+  "lon": -77.33803
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 739,
+   "C_DevelopedOrPermittedUnits": 644,
+   "D_AMinusC_AvailablePipeline": 95,
+   "Label": "38",
+   "LabelInt": 38,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR39",
+   "Subdivision": "Waverly View"
+  },
+  "lat": 39.43186,
+  "lon": -77.45956
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 274,
+   "C_DevelopedOrPermittedUnits": 9,
+   "D_AMinusC_AvailablePipeline": 259,
+   "Label": "5",
+   "LabelInt": 5,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR32",
+   "Subdivision": "Sycamore Springs"
+  },
+  "lat": 39.44328,
+  "lon": -77.45189
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 35,
+   "C_DevelopedOrPermittedUnits": 18,
+   "D_AMinusC_AvailablePipeline": 17,
+   "Label": "100",
+   "LabelInt": 100,
+   "Municipality": "N",
+   "Planning_Region": "UR",
+   "SUBDIVID": "S-077",
+   "Subdivision": "Kidwiler Park/Farms"
+  },
+  "lat": 39.35004,
+  "lon": -77.37833
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 141,
+   "C_DevelopedOrPermittedUnits": 6,
+   "D_AMinusC_AvailablePipeline": 135,
+   "Label": "104",
+   "LabelInt": 104,
+   "Municipality": "N",
+   "Planning_Region": "WA",
+   "SUBDIVID": "S-1123",
+   "Subdivision": "Mill Creek"
+  },
+  "lat": 39.47887,
+  "lon": -77.24737
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 193,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 193,
+   "Label": "103",
+   "LabelInt": 103,
+   "Municipality": "N",
+   "Planning_Region": "WA",
+   "SUBDIVID": "S-1157",
+   "Subdivision": "Mayne Property"
+  },
+  "lat": 39.48773,
+  "lon": -77.2517
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 110,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 110,
+   "Label": "62",
+   "LabelInt": 62,
+   "Municipality": "Y",
+   "Planning_Region": "MI",
+   "SUBDIVID": "MUN-MY3",
+   "Subdivision": "Quail Run                        "
+  },
+  "lat": 39.50616,
+  "lon": -77.57539
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 1423,
+   "C_DevelopedOrPermittedUnits": 1335,
+   "D_AMinusC_AvailablePipeline": 76,
+   "Label": "55",
+   "LabelInt": 55,
+   "Municipality": "Y",
+   "Planning_Region": "BR",
+   "SUBDIVID": "MUN-BR1",
+   "Subdivision": "Brunswick Crossing"
+  },
+  "lat": 39.3275,
+  "lon": -77.63737
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 457,
+   "C_DevelopedOrPermittedUnits": 449,
+   "D_AMinusC_AvailablePipeline": 8,
+   "Label": "22",
+   "LabelInt": 22,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR25",
+   "Subdivision": "Monocacy Center"
+  },
+  "lat": 39.45055,
+  "lon": -77.39206
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 6752,
+   "C_DevelopedOrPermittedUnits": 3049,
+   "D_AMinusC_AvailablePipeline": 3703,
+   "Label": "999",
+   "LabelInt": 999,
+   "Municipality": "N",
+   "Planning_Region": "ALL",
+   "SUBDIVID": "ALL",
+   "Subdivision": "County Total (Not-Municipal, Majors)"
+  },
+  "lat": null,
+  "lon": null
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 800,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 800,
+   "Label": "90",
+   "LabelInt": 90,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "S-1167",
+   "Subdivision": "Casey PUD (Cherry Run)"
+  },
+  "lat": 39.40759,
+  "lon": -77.27378
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 95,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 95,
+   "Label": "92",
+   "LabelInt": 92,
+   "Municipality": "N",
+   "Planning_Region": "WA",
+   "SUBDIVID": "R-1404",
+   "Subdivision": "Daysville Glen PUD*"
+  },
+  "lat": 39.48337,
+  "lon": -77.25758
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 925,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 925,
+   "Label": "65",
+   "LabelInt": 65,
+   "Municipality": "Y",
+   "Planning_Region": "NM",
+   "SUBDIVID": "MUN-NM1",
+   "Subdivision": "Calumet"
+  },
+  "lat": 39.39456,
+  "lon": -77.29077
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 31,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 31,
+   "Label": "72",
+   "LabelInt": 72,
+   "Municipality": "Y",
+   "Planning_Region": "TH",
+   "SUBDIVID": "MUN-TH2",
+   "Subdivision": "Mechanicstown"
+  },
+  "lat": 39.63029,
+  "lon": -77.40572
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 11,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 11,
+   "Label": "74",
+   "LabelInt": 74,
+   "Municipality": "Y",
+   "Planning_Region": "TH",
+   "SUBDIVID": "MUN-TH4",
+   "Subdivision": "Mountain Brooke"
+  },
+  "lat": 39.62897,
+  "lon": -77.4075
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 29,
+   "C_DevelopedOrPermittedUnits": 22,
+   "D_AMinusC_AvailablePipeline": 0,
+   "Label": "116",
+   "LabelInt": 116,
+   "Municipality": "N",
+   "Planning_Region": "FR",
+   "SUBDIVID": "S-1143",
+   "Subdivision": "Park Place at Ballenger"
+  },
+  "lat": 39.38052,
+  "lon": -77.44437
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 488,
+   "C_DevelopedOrPermittedUnits": 153,
+   "D_AMinusC_AvailablePipeline": 293,
+   "Label": "91",
+   "LabelInt": 91,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "R-1901",
+   "Subdivision": "Cromwell PUD (Age Restricted)"
+  },
+  "lat": 39.40158,
+  "lon": -77.3174
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 60,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 60,
+   "Label": "76",
+   "LabelInt": 76,
+   "Municipality": "Y",
+   "Planning_Region": "TH",
+   "SUBDIVID": "MUN-TH7",
+   "Subdivision": "The Meadows"
+  },
+  "lat": 39.62792,
+  "lon": -77.39538
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 147,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 147,
+   "Label": "99",
+   "LabelInt": 99,
+   "Municipality": "N",
+   "Planning_Region": "UR",
+   "SUBDIVID": "S-1113",
+   "Subdivision": "KnowledgeFarmsMXD (Age Res.)*"
+  },
+  "lat": 39.31906,
+  "lon": -77.33805
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 47,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 47,
+   "Label": "98",
+   "LabelInt": 98,
+   "Municipality": "N",
+   "Planning_Region": "BR",
+   "SUBDIVID": "SP-89-19",
+   "Subdivision": "Jefferson Village (Age Restricted)"
+  },
+  "lat": 39.36331,
+  "lon": -77.52963
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 6,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 6,
+   "Label": "77",
+   "LabelInt": 77,
+   "Municipality": "Y",
+   "Planning_Region": "TH",
+   "SUBDIVID": "MUN-TH1",
+   "Subdivision": "Eyler Road Property"
+  },
+  "lat": 39.6318,
+  "lon": -77.40461
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 27,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 27,
+   "Label": "67",
+   "LabelInt": 67,
+   "Municipality": "Y",
+   "Planning_Region": "NM",
+   "SUBDIVID": "MUN-NM4",
+   "Subdivision": "Jabez Property "
+  },
+  "lat": 39.38348,
+  "lon": -77.27648
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 5,
+   "C_DevelopedOrPermittedUnits": 1,
+   "D_AMinusC_AvailablePipeline": 4,
+   "Label": "61",
+   "LabelInt": 61,
+   "Municipality": "Y",
+   "Planning_Region": "MY",
+   "SUBDIVID": "MUN-MY2",
+   "Subdivision": "Meadowridge Knoll Section II"
+  },
+  "lat": 39.509,
+  "lon": -77.56919
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 42,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 42,
+   "Label": "68",
+   "LabelInt": 68,
+   "Municipality": "Y",
+   "Planning_Region": "NM",
+   "SUBDIVID": "MUN-NM2",
+   "Subdivision": "E Main St"
+  },
+  "lat": 39.38277,
+  "lon": -77.26567
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 1260,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 1260,
+   "Label": "9",
+   "LabelInt": 9,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR11",
+   "Subdivision": "Brickworks"
+  },
+  "lat": 39.40672,
+  "lon": -77.40158
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 7,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 7,
+   "Label": "1",
+   "LabelInt": 1,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR1",
+   "Subdivision": "226 W South Street"
+  },
+  "lat": 39.41073,
+  "lon": -77.41613
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 68,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 68,
+   "Label": "17",
+   "LabelInt": 17,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR19",
+   "Subdivision": "Grove Hill"
+  },
+  "lat": 39.416,
+  "lon": -77.45824
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 306,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 306,
+   "Label": "41",
+   "LabelInt": 41,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR43",
+   "Subdivision": "Wormans Mill Court Apartments"
+  },
+  "lat": 39.44284,
+  "lon": -77.40031
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 16,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 16,
+   "Label": "18",
+   "LabelInt": 18,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR20",
+   "Subdivision": "Hamilton Place"
+  },
+  "lat": 39.41028,
+  "lon": -77.39735
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 68,
+   "C_DevelopedOrPermittedUnits": 57,
+   "D_AMinusC_AvailablePipeline": 11,
+   "Label": "23",
+   "LabelInt": 23,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR26",
+   "Subdivision": "Parkview"
+  },
+  "lat": 39.41864,
+  "lon": -77.42736
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 33,
+   "C_DevelopedOrPermittedUnits": 17,
+   "D_AMinusC_AvailablePipeline": 16,
+   "Label": "36",
+   "LabelInt": 36,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR37",
+   "Subdivision": "Visitation Academy"
+  },
+  "lat": 39.41581,
+  "lon": -77.40682
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 228,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 228,
+   "Label": "14",
+   "LabelInt": 14,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR14",
+   "Subdivision": "Christoff Annexation*"
+  },
+  "lat": 39.47429,
+  "lon": -77.42459
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 112,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 112,
+   "Label": "4",
+   "LabelInt": 4,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR5",
+   "Subdivision": "57 Thomas Johnson Drive"
+  },
+  "lat": 39.45357,
+  "lon": -77.40294
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 550,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 550,
+   "Label": "19",
+   "LabelInt": 19,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR21",
+   "Subdivision": "Highland Trail"
+  },
+  "lat": 39.41098,
+  "lon": -77.38853
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 12,
+   "C_DevelopedOrPermittedUnits": 6,
+   "D_AMinusC_AvailablePipeline": 6,
+   "Label": "37",
+   "LabelInt": 37,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR38",
+   "Subdivision": "W All Saints Street Habitat"
+  },
+  "lat": 39.41166,
+  "lon": -77.41278
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 56,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 56,
+   "Label": "26",
+   "LabelInt": 26,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR29",
+   "Subdivision": "Rock Hill"
+  },
+  "lat": 39.41207,
+  "lon": -77.4417
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 296,
+   "C_DevelopedOrPermittedUnits": 34,
+   "D_AMinusC_AvailablePipeline": 233,
+   "Label": "28",
+   "LabelInt": 28,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR30",
+   "Subdivision": "Summers Farm"
+  },
+  "lat": 39.41717,
+  "lon": -77.47157
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 17,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 17,
+   "Label": "16",
+   "LabelInt": 16,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR16",
+   "Subdivision": "East Pat Lofts"
+  },
+  "lat": 39.41419,
+  "lon": -77.40438
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 106,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 106,
+   "Label": "8",
+   "LabelInt": 8,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR6",
+   "Subdivision": "404-420 E Patrick Street"
+  },
+  "lat": 39.41335,
+  "lon": -77.40295
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 306,
+   "C_DevelopedOrPermittedUnits": 254,
+   "D_AMinusC_AvailablePipeline": 52,
+   "Label": "46",
+   "LabelInt": 46,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR22",
+   "Subdivision": "Homewood"
+  },
+  "lat": 39.47332,
+  "lon": -77.40652
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 148,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 148,
+   "Label": "54",
+   "LabelInt": 54,
+   "Municipality": "Y",
+   "Planning_Region": "MI",
+   "SUBDIVID": "MUN-MI1",
+   "Subdivision": "Foxfield Section 6(Active Adult)*"
+  },
+  "lat": 39.45133,
+  "lon": -77.52776
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 15,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 15,
+   "Label": "44",
+   "LabelInt": 44,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR7",
+   "Subdivision": "800 E Patrick Street"
+  },
+  "lat": 39.40988,
+  "lon": -77.39431
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 41,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 41,
+   "Label": "42",
+   "LabelInt": 42,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR8",
+   "Subdivision": "Birdseye"
+  },
+  "lat": 39.42824,
+  "lon": -77.47406
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 5,
+   "C_DevelopedOrPermittedUnits": 2,
+   "D_AMinusC_AvailablePipeline": 3,
+   "Label": "117",
+   "LabelInt": 117,
+   "Municipality": "Y",
+   "Planning_Region": "NM",
+   "SUBDIVID": "MUN-MA1",
+   "Subdivision": "Dennis Subdivision "
+  },
+  "lat": 39.37014,
+  "lon": -77.16304
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 18,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 18,
+   "Label": "43",
+   "LabelInt": 43,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR10",
+   "Subdivision": "Bowers"
+  },
+  "lat": 39.42736,
+  "lon": -77.47259
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 537,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 537,
+   "Label": "53",
+   "LabelInt": 53,
+   "Municipality": "Y",
+   "Planning_Region": "NM",
+   "SUBDIVID": "MUN-NM3",
+   "Subdivision": "England Woods (Age Res.)"
+  },
+  "lat": 39.38597,
+  "lon": -77.25109
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 48,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 48,
+   "Label": "58",
+   "LabelInt": 58,
+   "Municipality": "Y",
+   "Planning_Region": "TH",
+   "SUBDIVID": "MUN-EM3",
+   "Subdivision": "Emmit Ridge II"
+  },
+  "lat": 39.70902,
+  "lon": -77.32691
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 5,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 5,
+   "Label": "118",
+   "LabelInt": 118,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "M-3282",
+   "Subdivision": "Daisey's Ridge"
+  },
+  "lat": 39.34659,
+  "lon": -77.19245
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 750,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 750,
+   "Label": "13",
+   "LabelInt": 13,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR17",
+   "Subdivision": "Frederick Health Village"
+  },
+  "lat": 39.45461,
+  "lon": -77.39493
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 222,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 222,
+   "Label": "45",
+   "LabelInt": 45,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR24",
+   "Subdivision": "Lucas Village"
+  },
+  "lat": 39.41086,
+  "lon": -77.39969
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 210,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 210,
+   "Label": "12",
+   "LabelInt": 12,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR18",
+   "Subdivision": "Galleria"
+  },
+  "lat": 39.41213,
+  "lon": -77.40655
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 6,
+   "C_DevelopedOrPermittedUnits": 1,
+   "D_AMinusC_AvailablePipeline": 5,
+   "Label": "112",
+   "LabelInt": 112,
+   "Municipality": "N",
+   "Planning_Region": "FR",
+   "SUBDIVID": "S-1173",
+   "Subdivision": "Enclave at Clover Hill"
+  },
+  "lat": 39.45915,
+  "lon": -77.42374
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 316,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 316,
+   "Label": "34",
+   "LabelInt": 34,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR42",
+   "Subdivision": "Winpenny Tell*"
+  },
+  "lat": 39.47616,
+  "lon": -77.44319
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 32,
+   "C_DevelopedOrPermittedUnits": 10,
+   "D_AMinusC_AvailablePipeline": 16,
+   "Label": "30",
+   "LabelInt": 30,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR35",
+   "Subdivision": "Courtyards at Overlook"
+  },
+  "lat": 39.40762,
+  "lon": -77.44797
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 6,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 6,
+   "Label": "86",
+   "LabelInt": 86,
+   "Municipality": "N",
+   "Planning_Region": "NM",
+   "SUBDIVID": "S-084",
+   "Subdivision": "Longview"
+  },
+  "lat": 39.40657,
+  "lon": -77.29163
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 511,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 511,
+   "Label": "49",
+   "LabelInt": 49,
+   "Municipality": "Y",
+   "Planning_Region": "BR",
+   "SUBDIVID": "MUN-BR2",
+   "Subdivision": "Springdale Summit (Age Restri.)*"
+  },
+  "lat": 39.32636,
+  "lon": -77.61669
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 500,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 500,
+   "Label": "48",
+   "LabelInt": 48,
+   "Municipality": "Y",
+   "Planning_Region": "BR",
+   "SUBDIVID": "MUN-BR3",
+   "Subdivision": "Vista Pointe (Age Restricted)*"
+  },
+  "lat": 39.32603,
+  "lon": -77.64744
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 18,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 18,
+   "Label": "6",
+   "LabelInt": 6,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR3",
+   "Subdivision": "220 N East Street"
+  },
+  "lat": 39.41658,
+  "lon": -77.40476
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 847,
+   "C_DevelopedOrPermittedUnits": 813,
+   "D_AMinusC_AvailablePipeline": 34,
+   "Label": "31",
+   "LabelInt": 31,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR36",
+   "Subdivision": "Tuscarora Creek"
+  },
+  "lat": 39.47146,
+  "lon": -77.43379
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 13,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 13,
+   "Label": "21",
+   "LabelInt": 21,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR34",
+   "Subdivision": "Corner at Willowdale"
+  },
+  "lat": 39.42971,
+  "lon": -77.44816
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 119,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 119,
+   "Label": "32",
+   "LabelInt": 32,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR41",
+   "Subdivision": "Westridge Square"
+  },
+  "lat": 39.41902,
+  "lon": -77.44512
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 241,
+   "C_DevelopedOrPermittedUnits": 151,
+   "D_AMinusC_AvailablePipeline": 90,
+   "Label": "15",
+   "LabelInt": 15,
+   "Municipality": "Y",
+   "Planning_Region": "FR",
+   "SUBDIVID": "MUN-FR33",
+   "Subdivision": "Cascades of Frederick"
+  },
+  "lat": 39.40111,
+  "lon": -77.42475
+ },
+ {
+  "layer": "Residential Development Pipeline",
+  "attrs": {
+   "A_ApprovedUnits": 43,
+   "C_DevelopedOrPermittedUnits": 33,
+   "D_AMinusC_AvailablePipeline": 10,
+   "Label": "101",
+   "LabelInt": 101,
+   "Municipality": "N",
+   "Planning_Region": "UR",
+   "SUBDIVID": "S-1065",
+   "Subdivision": "Villages of Urbana Town Center"
+  },
+  "lat": 39.33047,
+  "lon": -77.35459
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Balmoral ",
+   "SUBDIVID": "S-829E",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 78,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 73,
+   "D_AMinusC_AvailablePipeline": 5,
+   "LabelText": "Balmoral"
+  },
+  "lat": 39.41931,
+  "lon": -77.3014
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Pinehurst",
+   "SUBDIVID": "S-829B",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 731,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 678,
+   "D_AMinusC_AvailablePipeline": 53,
+   "LabelText": "Pinehurst"
+  },
+  "lat": 39.41583,
+  "lon": -77.28863
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Coldstream",
+   "SUBDIVID": "S-829F",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 235,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 226,
+   "D_AMinusC_AvailablePipeline": 9,
+   "LabelText": "Coldstream"
+  },
+  "lat": 39.41835,
+  "lon": -77.30906
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Aspen North",
+   "SUBDIVID": "S-829H",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 117,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 108,
+   "D_AMinusC_AvailablePipeline": 9,
+   "LabelText": "Aspen North"
+  },
+  "lat": 39.4223,
+  "lon": -77.31976
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Alpine",
+   "SUBDIVID": "S-829I",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 83,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 83,
+   "LabelText": "Alpine"
+  },
+  "lat": 39.41257,
+  "lon": -77.323
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Town Center",
+   "SUBDIVID": "S-829T",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 1185,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 1098,
+   "D_AMinusC_AvailablePipeline": 87,
+   "LabelText": "Town Center"
+  },
+  "lat": 39.39856,
+  "lon": -77.31023
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Westridge",
+   "SUBDIVID": "S-829W",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 400,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 186,
+   "D_AMinusC_AvailablePipeline": 214,
+   "LabelText": "Westridge"
+  },
+  "lat": 39.42668,
+  "lon": -77.34054
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Lake Anita Louise",
+   "SUBDIVID": "S-829R",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 128,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 122,
+   "D_AMinusC_AvailablePipeline": 6,
+   "LabelText": "Lake Anita Louise"
+  },
+  "lat": 39.41557,
+  "lon": -77.29485
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Hamptons East (Creekside)",
+   "SUBDIVID": "S-829N",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 435,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 13,
+   "D_AMinusC_AvailablePipeline": 422,
+   "LabelText": "Hamptons East"
+  },
+  "lat": 39.42926,
+  "lon": -77.27317
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Nightingale",
+   "SUBDIVID": "S-829J",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 34,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 22,
+   "D_AMinusC_AvailablePipeline": 12,
+   "LabelText": "Nightingale"
+  },
+  "lat": 39.40924,
+  "lon": -77.30194
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Bell Farm (Age Restricted)*",
+   "SUBDIVID": "S-829Q",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 248,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 248,
+   "LabelText": "Resco"
+  },
+  "lat": 39.40527,
+  "lon": -77.30519
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Aspen",
+   "SUBDIVID": "S-829G",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 243,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 146,
+   "D_AMinusC_AvailablePipeline": 97,
+   "LabelText": "Aspen"
+  },
+  "lat": 39.41913,
+  "lon": -77.31862
+ }
+]

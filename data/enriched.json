@@ -1,1 +1,5012 @@
-{"generatedAt":null,"places":{}}
+{
+ "generatedAt": "2026-12-01T18:18:47.672Z",
+ "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
+ "protectedLandSource": "MD iMAP Maryland Protected Lands",
+ "places": {
+  "L-001": {
+   "id": "L-001",
+   "name": "Rosehaven",
+   "lat": 39.39926,
+   "lon": -77.35942,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 380,
+    "heightAboveFt": 22,
+    "slopePct": 17.4,
+    "faces": "E",
+    "dropFt": 73,
+    "dropDir": "NNE",
+    "gradePct": 0.3,
+    "steepPct": 3,
+    "openPct": 6.6,
+    "sectors": [
+     0.137,
+     0.025,
+     0.067,
+     0.054,
+     0.03,
+     0.056,
+     0.024,
+     0.011,
+     0.005,
+     0.001,
+     0,
+     0,
+     0,
+     0.043,
+     0.34,
+     0.256
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     5.1,
+     2.6,
+     2.8,
+     3.5,
+     1.7,
+     1.7,
+     1.6,
+     0.3,
+     0.1,
+     0.1,
+     0,
+     6.2,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 8,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 8.7,
+      "dir": "NW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Lake Linganore Westridge",
+     "The Ridges at Long Branch"
+    ],
+    "score": 47,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 0.1,
+     "protectedInView": 1.6,
+     "steepForeground": 0.5,
+     "pipelineInView": -20
+    }
+   }
+  },
+  "L-002": {
+   "id": "L-002",
+   "name": "Kellerton Estates and Neo-Traditional",
+   "lat": 39.46562,
+   "lon": -77.45104,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 424,
+    "heightAboveFt": -18,
+    "slopePct": 1.4,
+    "faces": "E",
+    "dropFt": 14,
+    "dropDir": "E",
+    "gradePct": 1.4,
+    "steepPct": 0,
+    "openPct": 3.4,
+    "sectors": [
+     0.017,
+     0.003,
+     0.002,
+     0.08,
+     0.027,
+     0.004,
+     0.002,
+     0.002,
+     0.002,
+     0.004,
+     0.03,
+     0.056,
+     0.052,
+     0.076,
+     0.093,
+     0.095
+    ],
+    "sectorFarMi": [
+     3.3,
+     0.4,
+     0.4,
+     6.2,
+     6,
+     0.5,
+     0.3,
+     0.3,
+     0.3,
+     0.8,
+     3.2,
+     2.3,
+     2.4,
+     2.3,
+     3.4,
+     3.7
+    ],
+    "protectedPct": 21,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 14.3,
+      "dir": "SSE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 2.4,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 59,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 4.2,
+     "downslopeGrade": 0.6,
+     "protectedInView": 4.2,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "L-003": {
+   "id": "L-003",
+   "name": "Lake Linganore Westridge",
+   "parcel": {
+    "acres": 214.37,
+    "address": "FREDERICK",
+    "landUse": "Residential"
+   },
+   "lat": 39.42668,
+   "lon": -77.34054,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 487,
+    "heightAboveFt": 46,
+    "slopePct": 5,
+    "faces": "SE",
+    "dropFt": 91,
+    "dropDir": "E",
+    "gradePct": 9.3,
+    "steepPct": 0,
+    "openPct": 18.8,
+    "sectors": [
+     0.342,
+     0.065,
+     0.026,
+     0.014,
+     0.01,
+     0.012,
+     0.031,
+     0.042,
+     0.094,
+     0.125,
+     0.165,
+     0.247,
+     0.502,
+     0.514,
+     0.467,
+     0.344
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     3.1,
+     1.8,
+     1,
+     1.4,
+     4.1,
+     5.9,
+     6,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 13,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 11.6,
+      "dir": "SSW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 8.6,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains",
+     "Long valley view"
+    ],
+    "pipelineInView": [
+     "Rosehaven",
+     "Lake Linganore Alpine",
+     "The Ridges at Long Branch"
+    ],
+    "score": 41,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 3.7,
+     "protectedInView": 2.5,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   }
+  },
+  "L-004": {
+   "id": "L-004",
+   "name": "Lake Linganore Creekside (Hamptons East)",
+   "parcel": {
+    "acres": 172.91,
+    "address": "NEW MARKET",
+    "landUse": "Residential"
+   },
+   "lat": 39.42926,
+   "lon": -77.27317,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 417,
+    "heightAboveFt": -35,
+    "slopePct": 9.5,
+    "faces": "S",
+    "dropFt": 43,
+    "dropDir": "SW",
+    "gradePct": 3.5,
+    "steepPct": 2,
+    "openPct": 0.5,
+    "sectors": [
+     0,
+     0.001,
+     0.003,
+     0.004,
+     0.006,
+     0.004,
+     0.003,
+     0.003,
+     0.002,
+     0.002,
+     0.004,
+     0.041,
+     0.007,
+     0,
+     0,
+     0
+    ],
+    "sectorFarMi": [
+     0.1,
+     0.3,
+     0.4,
+     0.5,
+     0.5,
+     0.5,
+     0.3,
+     0.4,
+     0.4,
+     0.3,
+     0.4,
+     3.2,
+     1.4,
+     0.1,
+     0.2,
+     0.1
+    ],
+    "protectedPct": 10,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [
+     "Lake Linganore Alpine"
+    ],
+    "score": 57,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 13,
+     "downslopeGrade": 1.4,
+     "protectedInView": 2,
+     "steepForeground": 0.3,
+     "pipelineInView": -10
+    }
+   },
+   "timing": {
+    "start": "2026-12-01",
+    "end": "2027-05-06",
+    "overdue": false,
+    "basis": "Stage \"Plat filed\" dated 2025-11-06. Rule of thumb: 6 to 18 months from this stage to first sales."
+   }
+  },
+  "L-005": {
+   "id": "L-005",
+   "name": "Quail Run",
+   "lat": 39.50616,
+   "lon": -77.57539,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 650,
+    "heightAboveFt": 26,
+    "slopePct": 11.6,
+    "faces": "ENE",
+    "dropFt": 86,
+    "dropDir": "E",
+    "gradePct": 8.7,
+    "steepPct": 1,
+    "openPct": 7.2,
+    "sectors": [
+     0.072,
+     0.035,
+     0.163,
+     0.187,
+     0.115,
+     0.141,
+     0.125,
+     0.072,
+     0.059,
+     0.031,
+     0.019,
+     0.001,
+     0.006,
+     0.036,
+     0.02,
+     0.069
+    ],
+    "sectorFarMi": [
+     6.2,
+     6,
+     6,
+     4.8,
+     4.2,
+     5,
+     6.2,
+     6.2,
+     5.4,
+     4.9,
+     4.8,
+     0.2,
+     2.5,
+     2.4,
+     2.5,
+     3.9
+    ],
+    "protectedPct": 28,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 4.8,
+      "dir": "SW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 5,
+      "dir": "ESE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 74,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 3.5,
+     "protectedInView": 5.6,
+     "steepForeground": 0.1,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2026-12-01",
+    "end": "2027-05-12",
+    "overdue": false,
+    "basis": "Stage \"Coming soon\" with no stage date, so counted from 2026-11-12. Rule of thumb: 0 to 6 months from this stage to first sales."
+   }
+  },
+  "L-006": {
+   "id": "L-006",
+   "name": "Summervale (Summers Farm)",
+   "lat": 39.41717,
+   "lon": -77.47157,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 429,
+    "heightAboveFt": -25,
+    "slopePct": 7.4,
+    "faces": "NNW",
+    "dropFt": 31,
+    "dropDir": "NE",
+    "gradePct": 3.1,
+    "steepPct": 0,
+    "openPct": 3.5,
+    "sectors": [
+     0.079,
+     0.045,
+     0.123,
+     0.171,
+     0.059,
+     0,
+     0,
+     0.001,
+     0.001,
+     0.002,
+     0.005,
+     0.001,
+     0.002,
+     0.016,
+     0.019,
+     0.035
+    ],
+    "sectorFarMi": [
+     6.2,
+     3.9,
+     4.4,
+     6.2,
+     6.2,
+     0.1,
+     0.7,
+     0.2,
+     0.2,
+     6.2,
+     2.5,
+     0.2,
+     1.5,
+     1.6,
+     1.9,
+     4.4
+    ],
+    "protectedPct": 8,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 11.4,
+      "dir": "SSE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 7.1,
+      "dir": "SSW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 62,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 9.4,
+     "downslopeGrade": 1.3,
+     "protectedInView": 1.6,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 1.8
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 3.5
+     },
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 4.3
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-007": {
+   "id": "L-007",
+   "name": "Sycamore Springs",
+   "lat": 39.44047,
+   "lon": -77.45806,
+   "precision": "Street (approximate)",
+   "locatedBy": "OpenStreetMap Nominatim: 2202 Campbell Hill Way, Frederick, MD 21702"
+  },
+  "L-008": {
+   "id": "L-008",
+   "name": "Tuscarora Creek East",
+   "lat": 39.47146,
+   "lon": -77.43379,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 383,
+    "heightAboveFt": 4,
+    "slopePct": 4.9,
+    "faces": "SW",
+    "dropFt": 43,
+    "dropDir": "ESE",
+    "gradePct": 4.4,
+    "steepPct": 0,
+    "openPct": 11.4,
+    "sectors": [
+     0.048,
+     0.051,
+     0.067,
+     0.195,
+     0.218,
+     0.323,
+     0.113,
+     0.034,
+     0.006,
+     0.004,
+     0.084,
+     0.135,
+     0.115,
+     0.143,
+     0.115,
+     0.181
+    ],
+    "sectorFarMi": [
+     6.2,
+     6,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     0.5,
+     0.6,
+     6.2,
+     3.3,
+     3.4,
+     3.9,
+     3.8,
+     6.2
+    ],
+    "protectedPct": 23,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 14.5,
+      "dir": "S"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 3.3,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Christoff annexation",
+     "Homewood",
+     "Enclave at Clover Hill Phase 2"
+    ],
+    "score": 40,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 13.2,
+     "downslopeGrade": 1.8,
+     "protectedInView": 4.6,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   }
+  },
+  "L-009": {
+   "id": "L-009",
+   "name": "The Enclave at Carrollton Manor",
+   "lat": 39.3079,
+   "lon": -77.47608,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 302,
+    "heightAboveFt": 1,
+    "slopePct": 1.7,
+    "faces": "SW",
+    "dropFt": 11,
+    "dropDir": "S",
+    "gradePct": 1.2,
+    "steepPct": 0,
+    "openPct": 6.6,
+    "sectors": [
+     0.103,
+     0.043,
+     0.019,
+     0.01,
+     0.003,
+     0.109,
+     0.069,
+     0.016,
+     0.053,
+     0.042,
+     0.099,
+     0.082,
+     0.104,
+     0.08,
+     0.085,
+     0.134
+    ],
+    "sectorFarMi": [
+     6.2,
+     3.8,
+     4.9,
+     0.8,
+     5.3,
+     5.8,
+     5.5,
+     3.7,
+     6.2,
+     5.4,
+     6.2,
+     5,
+     3.3,
+     3.1,
+     4,
+     6.2
+    ],
+    "protectedPct": 27,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 5.4,
+      "dir": "SE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 3,
+      "dir": "WNW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 60,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 3.5,
+     "downslopeGrade": 0.5,
+     "protectedInView": 5.5,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "L-010": {
+   "id": "L-010",
+   "name": "Brunswick Crossing",
+   "lat": 39.3275,
+   "lon": -77.63737,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 388,
+    "heightAboveFt": -49,
+    "slopePct": 13.8,
+    "faces": "ENE",
+    "dropFt": 30,
+    "dropDir": "SE",
+    "gradePct": 1.8,
+    "steepPct": 7,
+    "openPct": 0.1,
+    "sectors": [
+     0.001,
+     0.001,
+     0.001,
+     0,
+     0,
+     0.002,
+     0.003,
+     0.001,
+     0,
+     0,
+     0,
+     0,
+     0.001,
+     0,
+     0,
+     0.003
+    ],
+    "sectorFarMi": [
+     0.3,
+     0.4,
+     0.3,
+     0.1,
+     0.1,
+     0.3,
+     0.4,
+     0.4,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.2,
+     0.2,
+     0.2,
+     2.9
+    ],
+    "protectedPct": 23,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [],
+    "score": 66,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 9.1,
+     "downslopeGrade": 0.7,
+     "protectedInView": 4.6,
+     "steepForeground": 1.1,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "L-011": {
+   "id": "L-011",
+   "name": "Cherry Run (Casey PUD)",
+   "parcel": {
+    "acres": 217.86,
+    "address": "6102 GREEN VALLEY RD, NEW MARKET",
+    "landUse": "Residential"
+   },
+   "lat": 39.40759,
+   "lon": -77.27378,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 406,
+    "heightAboveFt": -22,
+    "slopePct": 7.7,
+    "faces": "NNW",
+    "dropFt": 46,
+    "dropDir": "SW",
+    "gradePct": 4.6,
+    "steepPct": 4,
+    "openPct": 0.4,
+    "sectors": [
+     0,
+     0.001,
+     0.002,
+     0.002,
+     0.001,
+     0.001,
+     0.003,
+     0.006,
+     0.01,
+     0.006,
+     0,
+     0.007,
+     0.016,
+     0.008,
+     0,
+     0
+    ],
+    "sectorFarMi": [
+     0.1,
+     0.3,
+     0.5,
+     0.7,
+     0.1,
+     0.2,
+     0.7,
+     1.4,
+     1.7,
+     1.7,
+     0.1,
+     1.1,
+     2.8,
+     1,
+     0.1,
+     0.1
+    ],
+    "protectedPct": 4,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [
+     "Gordon Mill (Blentlinger PUD)"
+    ],
+    "score": 57,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 13.9,
+     "downslopeGrade": 1.9,
+     "protectedInView": 0.8,
+     "steepForeground": 0.6,
+     "pipelineInView": -10
+    }
+   },
+   "timing": {
+    "start": "2026-12-01",
+    "end": "2028-06-10",
+    "overdue": false,
+    "basis": "Stage \"Preliminary plan filed\" dated 2024-06-10. Rule of thumb: 24 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1918800,
+    "comps": [
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 1.5
+     },
+     {
+      "name": "The Farm at McKaig",
+      "low": 1918800,
+      "high": 1918800,
+      "miles": 1.7
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 3.8
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-012": {
+   "id": "L-012",
+   "name": "Gordon Mill (Blentlinger PUD)",
+   "parcel": {
+    "acres": 154.47,
+    "address": "6300 BOYERS MILL RD, NEW MARKET",
+    "landUse": "Residential"
+   },
+   "lat": 39.40872,
+   "lon": -77.28593,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 442,
+    "heightAboveFt": 5,
+    "slopePct": 7.8,
+    "faces": "N",
+    "dropFt": 86,
+    "dropDir": "NE",
+    "gradePct": 8.7,
+    "steepPct": 2,
+    "openPct": 1.4,
+    "sectors": [
+     0.057,
+     0.021,
+     0.04,
+     0.031,
+     0.014,
+     0.026,
+     0,
+     0.001,
+     0.004,
+     0.004,
+     0.003,
+     0.001,
+     0.005,
+     0.004,
+     0.003,
+     0.004
+    ],
+    "sectorFarMi": [
+     5.9,
+     5.9,
+     3,
+     5,
+     1.7,
+     6.2,
+     1.8,
+     0.8,
+     0.7,
+     0.7,
+     0.4,
+     0.3,
+     0.5,
+     0.5,
+     0.4,
+     0.6
+    ],
+    "protectedPct": 8,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [],
+    "score": 70,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 3.5,
+     "protectedInView": 1.5,
+     "steepForeground": 0.3,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2026-12-01",
+    "end": "2027-06-01",
+    "overdue": true,
+    "basis": "Stage \"Preliminary plan approved\" dated 2023-04-12. Rule of thumb: 18 to 36 months from this stage to first sales. That window has already passed, so it may be close or stalled."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1918800,
+    "comps": [
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 1.6
+     },
+     {
+      "name": "The Farm at McKaig",
+      "low": 1918800,
+      "high": 1918800,
+      "miles": 2.1
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 3.2
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-013": {
+   "id": "L-013",
+   "name": "Calumet",
+   "lat": 39.39456,
+   "lon": -77.29077,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 511,
+    "heightAboveFt": 2,
+    "slopePct": 3.4,
+    "faces": "ESE",
+    "dropFt": 53,
+    "dropDir": "SE",
+    "gradePct": 5.4,
+    "steepPct": 0,
+    "openPct": 2.2,
+    "sectors": [
+     0.002,
+     0.002,
+     0.005,
+     0.052,
+     0.092,
+     0.083,
+     0.081,
+     0.008,
+     0.006,
+     0.008,
+     0.006,
+     0.002,
+     0.001,
+     0.001,
+     0.001,
+     0.002
+    ],
+    "sectorFarMi": [
+     0.5,
+     0.3,
+     2.1,
+     6.2,
+     6.1,
+     6.2,
+     5.9,
+     0.6,
+     0.5,
+     1.2,
+     0.6,
+     0.4,
+     0.2,
+     0.2,
+     0.2,
+     0.4
+    ],
+    "protectedPct": 5,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [],
+    "score": 68,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.2,
+     "protectedInView": 1,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2029-05-12",
+    "end": "2031-11-12",
+    "overdue": false,
+    "basis": "Stage \"Rezoned or annexed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 30 to 60 months from this stage to first sales."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1918800,
+    "comps": [
+     {
+      "name": "The Farm at McKaig",
+      "low": 1918800,
+      "high": 1918800,
+      "miles": 1.7
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 2.6
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 3.5
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-014": {
+   "id": "L-014",
+   "name": "Lake Linganore Alpine",
+   "lat": 39.41257,
+   "lon": -77.323,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 572,
+    "heightAboveFt": 123,
+    "slopePct": 18.2,
+    "faces": "NE",
+    "dropFt": 270,
+    "dropDir": "N",
+    "gradePct": 27.5,
+    "steepPct": 37,
+    "openPct": 9.9,
+    "sectors": [
+     0.03,
+     0.028,
+     0.086,
+     0.144,
+     0.11,
+     0.176,
+     0.141,
+     0.081,
+     0.004,
+     0,
+     0,
+     0,
+     0,
+     0.314,
+     0.292,
+     0.177
+    ],
+    "sectorFarMi": [
+     1.9,
+     3.7,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.1,
+     6.2,
+     0.3,
+     0.1,
+     0.1,
+     0.1,
+     6.2,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 10,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 10,
+      "dir": "WNW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Lake Linganore Westridge",
+     "Lake Linganore Creekside (Hamptons East)",
+     "Calumet"
+    ],
+    "score": 53,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 10,
+     "protectedInView": 2,
+     "steepForeground": 5.5,
+     "pipelineInView": -30
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 779900,
+    "high": 1028800,
+    "comps": [
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 1.4
+     },
+     {
+      "name": "Rosehaven",
+      "low": 779900,
+      "high": 1028800,
+      "miles": 2.2
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 2.9
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-015": {
+   "id": "L-015",
+   "name": "The Ridges at Long Branch",
+   "parcel": {
+    "acres": 23.61,
+    "address": "FREDERICK",
+    "landUse": "Residential"
+   },
+   "lat": 39.39772,
+   "lon": -77.33803,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 427,
+    "heightAboveFt": 9,
+    "slopePct": 11.8,
+    "faces": "ESE",
+    "dropFt": 78,
+    "dropDir": "SW",
+    "gradePct": 7.4,
+    "steepPct": 0,
+    "openPct": 1.8,
+    "sectors": [
+     0.001,
+     0.024,
+     0.01,
+     0.002,
+     0.001,
+     0.021,
+     0.03,
+     0.011,
+     0.018,
+     0.008,
+     0.011,
+     0.014,
+     0.131,
+     0,
+     0,
+     0
+    ],
+    "sectorFarMi": [
+     1.7,
+     3.3,
+     1,
+     0.8,
+     0.2,
+     2.4,
+     2.4,
+     1,
+     1.2,
+     1.2,
+     2,
+     1.3,
+     6.2,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "protectedPct": 11,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 8.8,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Rosehaven"
+    ],
+    "score": 60,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 3,
+     "protectedInView": 2.1,
+     "steepForeground": 0,
+     "pipelineInView": -10
+    }
+   },
+   "timing": {
+    "start": "2028-03-05",
+    "end": "2030-03-05",
+    "overdue": false,
+    "basis": "Stage \"Preliminary plan filed\" dated 2026-03-05. Rule of thumb: 24 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 779900,
+    "high": 1028800,
+    "comps": [
+     {
+      "name": "Rosehaven",
+      "low": 779900,
+      "high": 1028800,
+      "miles": 1.1
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 2
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 4.1
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-016": {
+   "id": "L-016",
+   "name": "Winpenny Tell annexation",
+   "lat": 39.47616,
+   "lon": -77.44319,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 444,
+    "heightAboveFt": -9,
+    "slopePct": 2.6,
+    "faces": "SE",
+    "dropFt": 23,
+    "dropDir": "E",
+    "gradePct": 2.3,
+    "steepPct": 0,
+    "openPct": 13.3,
+    "sectors": [
+     0.201,
+     0.069,
+     0.167,
+     0.259,
+     0.315,
+     0.322,
+     0.204,
+     0.065,
+     0.034,
+     0.002,
+     0.038,
+     0.077,
+     0.08,
+     0.102,
+     0.086,
+     0.105
+    ],
+    "sectorFarMi": [
+     6.2,
+     3.4,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     5.5,
+     0.5,
+     4,
+     2.9,
+     2.9,
+     3.2,
+     3.4,
+     5.9
+    ],
+    "protectedPct": 22,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 14.9,
+      "dir": "S"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 2.8,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Christoff annexation",
+     "Homewood",
+     "Enclave at Clover Hill Phase 2"
+    ],
+    "score": 32,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 6.9,
+     "downslopeGrade": 0.9,
+     "protectedInView": 4.4,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   },
+   "timing": {
+    "start": "2027-03-05",
+    "end": "2029-09-05",
+    "overdue": false,
+    "basis": "Stage \"Rezoned or annexed\" dated 2024-09-05. Rule of thumb: 30 to 60 months from this stage to first sales."
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 0.6
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 0.8
+     },
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 2.6
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-017": {
+   "id": "L-017",
+   "name": "Christoff annexation",
+   "lat": 39.47429,
+   "lon": -77.42459,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 357,
+    "heightAboveFt": 8,
+    "slopePct": 11.2,
+    "faces": "N",
+    "dropFt": 45,
+    "dropDir": "NE",
+    "gradePct": 4.6,
+    "steepPct": 0,
+    "openPct": 12.5,
+    "sectors": [
+     0.063,
+     0.024,
+     0.05,
+     0.24,
+     0.274,
+     0.301,
+     0.117,
+     0,
+     0,
+     0,
+     0.027,
+     0.145,
+     0.17,
+     0.185,
+     0.126,
+     0.289
+    ],
+    "sectorFarMi": [
+     6.2,
+     2.7,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.1,
+     0.2,
+     0.1,
+     0.1,
+     5.1,
+     4,
+     3.8,
+     4.3,
+     4,
+     6.2
+    ],
+    "protectedPct": 23,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 3.8,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Winpenny Tell annexation",
+     "Homewood"
+    ],
+    "score": 50,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 13.7,
+     "downslopeGrade": 1.8,
+     "protectedInView": 4.5,
+     "steepForeground": 0,
+     "pipelineInView": -20
+    }
+   },
+   "timing": {
+    "start": "2027-03-05",
+    "end": "2029-09-05",
+    "overdue": false,
+    "basis": "Stage \"Rezoned or annexed\" dated 2024-09-05. Rule of thumb: 30 to 60 months from this stage to first sales."
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 0.5
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 1.5
+     },
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 2.9
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-018": {
+   "id": "L-018",
+   "name": "Mayne Property",
+   "lat": 39.48773,
+   "lon": -77.2517,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 533,
+    "heightAboveFt": -30,
+    "slopePct": 5.8,
+    "faces": "SSW",
+    "dropFt": 27,
+    "dropDir": "SSE",
+    "gradePct": 2.7,
+    "steepPct": 0,
+    "openPct": 1,
+    "sectors": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.031,
+     0.095,
+     0.017,
+     0.001,
+     0,
+     0,
+     0,
+     0,
+     0.006,
+     0.002,
+     0
+    ],
+    "sectorFarMi": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     6.2,
+     6.1,
+     6.2,
+     4.4,
+     0.1,
+     0.1,
+     0.1,
+     0.5,
+     0.8,
+     0.7,
+     0.2
+    ],
+    "protectedPct": 28,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [
+     "Mill Creek"
+    ],
+    "score": 55,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 8.2,
+     "downslopeGrade": 1.1,
+     "protectedInView": 5.5,
+     "steepForeground": 0,
+     "pipelineInView": -10
+    }
+   },
+   "timing": {
+    "start": "2026-12-01",
+    "end": "2028-04-22",
+    "overdue": false,
+    "basis": "Stage \"Preliminary plan filed\" dated 2024-04-22. Rule of thumb: 24 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1246778,
+    "comps": [
+     {
+      "name": "Daysville View Estates",
+      "low": 869990,
+      "high": 1246778,
+      "miles": 3.1
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 4.2
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 6.3
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-019": {
+   "id": "L-019",
+   "name": "Mill Creek",
+   "lat": 39.47887,
+   "lon": -77.24737,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 514,
+    "heightAboveFt": 24,
+    "slopePct": 17.6,
+    "faces": "E",
+    "dropFt": 54,
+    "dropDir": "SE",
+    "gradePct": 5.4,
+    "steepPct": 0,
+    "openPct": 2.3,
+    "sectors": [
+     0.022,
+     0.048,
+     0.031,
+     0.077,
+     0.052,
+     0.105,
+     0.015,
+     0.004,
+     0.003,
+     0.009,
+     0,
+     0,
+     0,
+     0,
+     0.002,
+     0.007
+    ],
+    "sectorFarMi": [
+     2.1,
+     2.8,
+     3.5,
+     6.1,
+     6.2,
+     6.2,
+     6.2,
+     0.5,
+     0.5,
+     5.9,
+     0.1,
+     0.1,
+     0,
+     0.1,
+     1.3,
+     0.9
+    ],
+    "protectedPct": 22,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 16.8,
+      "dir": "SSW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Mayne Property"
+    ],
+    "score": 62,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.2,
+     "protectedInView": 4.5,
+     "steepForeground": 0,
+     "pipelineInView": -10
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1246778,
+    "comps": [
+     {
+      "name": "Daysville View Estates",
+      "low": 869990,
+      "high": 1246778,
+      "miles": 3.5
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 3.7
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 6.1
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-020": {
+   "id": "L-020",
+   "name": "Daysville Glen PUD",
+   "lat": 39.48337,
+   "lon": -77.25758,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 528,
+    "heightAboveFt": -15,
+    "slopePct": 10.5,
+    "faces": "SSW",
+    "dropFt": 46,
+    "dropDir": "S",
+    "gradePct": 4.7,
+    "steepPct": 0,
+    "openPct": 1,
+    "sectors": [
+     0.003,
+     0.002,
+     0.001,
+     0.001,
+     0.002,
+     0.047,
+     0.011,
+     0.068,
+     0.012,
+     0.006,
+     0.003,
+     0.003,
+     0.001,
+     0.001,
+     0.002,
+     0.006
+    ],
+    "sectorFarMi": [
+     0.5,
+     0.3,
+     0.2,
+     0.3,
+     0.3,
+     6.2,
+     6,
+     6.2,
+     5,
+     0.6,
+     0.5,
+     0.6,
+     0.6,
+     0.6,
+     0.7,
+     0.7
+    ],
+    "protectedPct": 21,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [
+     "Mill Creek"
+    ],
+    "score": 60,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 14.1,
+     "downslopeGrade": 1.9,
+     "protectedInView": 4.3,
+     "steepForeground": 0,
+     "pipelineInView": -10
+    }
+   },
+   "timing": {
+    "start": "2029-05-12",
+    "end": "2031-11-12",
+    "overdue": false,
+    "basis": "Stage \"Rezoned or annexed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 30 to 60 months from this stage to first sales."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1246778,
+    "comps": [
+     {
+      "name": "Daysville View Estates",
+      "low": 869990,
+      "high": 1246778,
+      "miles": 2.9
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 3.8
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 5.9
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-021": {
+   "id": "L-021",
+   "name": "Rock Hill",
+   "lat": 39.41207,
+   "lon": -77.4417,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 428,
+    "heightAboveFt": 14,
+    "slopePct": 6.4,
+    "faces": "WNW",
+    "dropFt": 57,
+    "dropDir": "E",
+    "gradePct": 5.8,
+    "steepPct": 0,
+    "openPct": 15.1,
+    "sectors": [
+     0.234,
+     0.154,
+     0.174,
+     0.231,
+     0.184,
+     0.207,
+     0.221,
+     0.047,
+     0.001,
+     0.006,
+     0.097,
+     0.086,
+     0.077,
+     0.106,
+     0.219,
+     0.377
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     0.6,
+     3.5,
+     6.2,
+     4.5,
+     3.7,
+     3.4,
+     4.9,
+     6.2
+    ],
+    "protectedPct": 11,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 10.6,
+      "dir": "SSE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 3.2,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains",
+     "Long valley view"
+    ],
+    "pipelineInView": [
+     "Birdseye",
+     "Bowers"
+    ],
+    "score": 50,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.3,
+     "protectedInView": 2.2,
+     "steepForeground": 0,
+     "pipelineInView": -20
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 2.1
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 3.7
+     },
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 4.1
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-022": {
+   "id": "L-022",
+   "name": "Birdseye",
+   "lat": 39.42824,
+   "lon": -77.47406,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 536,
+    "heightAboveFt": 20,
+    "slopePct": 7.6,
+    "faces": "SE",
+    "dropFt": 77,
+    "dropDir": "S",
+    "gradePct": 7.8,
+    "steepPct": 0,
+    "openPct": 11.8,
+    "sectors": [
+     0.109,
+     0.01,
+     0.127,
+     0.303,
+     0.393,
+     0.333,
+     0.13,
+     0.162,
+     0.168,
+     0.048,
+     0.005,
+     0.022,
+     0.021,
+     0.017,
+     0.013,
+     0.027
+    ],
+    "sectorFarMi": [
+     5.9,
+     1.6,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     5.9,
+     6.2,
+     2.9,
+     1.7,
+     1.3,
+     1.3,
+     1.3,
+     3.7
+    ],
+    "protectedPct": 13,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 12.2,
+      "dir": "SSE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 7.7,
+      "dir": "SSW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Summervale (Summers Farm)",
+     "Rock Hill"
+    ],
+    "score": 51,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 3.1,
+     "protectedInView": 2.7,
+     "steepForeground": 0,
+     "pipelineInView": -20
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 1.2
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 2.9
+     },
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 3.7
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-023": {
+   "id": "L-023",
+   "name": "Bowers",
+   "lat": 39.42736,
+   "lon": -77.47259,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 491,
+    "heightAboveFt": -6,
+    "slopePct": 7.2,
+    "faces": "SSE",
+    "dropFt": 57,
+    "dropDir": "SE",
+    "gradePct": 5.7,
+    "steepPct": 0,
+    "openPct": 6.3,
+    "sectors": [
+     0,
+     0,
+     0.001,
+     0.127,
+     0.325,
+     0.277,
+     0.068,
+     0.066,
+     0.025,
+     0.045,
+     0.002,
+     0.011,
+     0.025,
+     0.017,
+     0.012,
+     0.012
+    ],
+    "sectorFarMi": [
+     0.1,
+     0.1,
+     0.1,
+     6.2,
+     6.2,
+     6.2,
+     5.9,
+     6.2,
+     4.2,
+     6.2,
+     0.4,
+     1.8,
+     1.4,
+     1.4,
+     1.4,
+     2.2
+    ],
+    "protectedPct": 7,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 12.1,
+      "dir": "SSE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 7.7,
+      "dir": "SSW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Rock Hill"
+    ],
+    "score": 59,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.3,
+     "protectedInView": 1.5,
+     "steepForeground": 0,
+     "pipelineInView": -10
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 1.2
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 2.9
+     },
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 3.7
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-024": {
+   "id": "L-024",
+   "name": "Homewood",
+   "lat": 39.47332,
+   "lon": -77.40652,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 334,
+    "heightAboveFt": 22,
+    "slopePct": 3.7,
+    "faces": "WSW",
+    "dropFt": 45,
+    "dropDir": "SW",
+    "gradePct": 4.6,
+    "steepPct": 0,
+    "openPct": 19.5,
+    "sectors": [
+     0.055,
+     0.134,
+     0.233,
+     0.258,
+     0.256,
+     0.27,
+     0.215,
+     0.17,
+     0.049,
+     0.085,
+     0.119,
+     0.275,
+     0.308,
+     0.291,
+     0.222,
+     0.183
+    ],
+    "sectorFarMi": [
+     2.8,
+     6.1,
+     6.2,
+     6.2,
+     6.2,
+     5.5,
+     6.2,
+     6.2,
+     5.9,
+     5.3,
+     6.2,
+     5.8,
+     5.1,
+     5.2,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 19,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 14.5,
+      "dir": "S"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 4.7,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains",
+     "Long valley view"
+    ],
+    "pipelineInView": [
+     "Kellerton Estates and Neo-Traditional",
+     "Winpenny Tell annexation",
+     "Christoff annexation",
+     "Enclave at Clover Hill Phase 2"
+    ],
+    "score": 39,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 13.7,
+     "downslopeGrade": 1.8,
+     "protectedInView": 3.8,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 1.5
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 2.4
+     },
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 3.6
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-025": {
+   "id": "L-025",
+   "name": "The Meadows",
+   "lat": 39.62598,
+   "lon": -77.40382,
+   "precision": "Town center (approximate)",
+   "locatedBy": "Exact site not found. Placed near the center of Thurmont.",
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   }
+  },
+  "L-026": {
+   "id": "L-026",
+   "name": "Mechanicstown",
+   "lat": 39.63029,
+   "lon": -77.40572,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 543,
+    "heightAboveFt": 2,
+    "slopePct": 2.4,
+    "faces": "SSE",
+    "dropFt": 18,
+    "dropDir": "SSE",
+    "gradePct": 1.8,
+    "steepPct": 0,
+    "openPct": 14,
+    "sectors": [
+     0.114,
+     0.174,
+     0.088,
+     0.177,
+     0.226,
+     0.193,
+     0.151,
+     0.22,
+     0.11,
+     0.308,
+     0.179,
+     0.075,
+     0.042,
+     0.055,
+     0.054,
+     0.078
+    ],
+    "sectorFarMi": [
+     4,
+     4.9,
+     5.4,
+     5.9,
+     5,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     4.8,
+     3.4,
+     1.9,
+     2.1,
+     2.4,
+     2.5
+    ],
+    "protectedPct": 37,
+    "landmarks": [],
+    "viewTypes": [
+     "Rolling hills"
+    ],
+    "pipelineInView": [],
+    "score": 64,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 5.5,
+     "downslopeGrade": 0.7,
+     "protectedInView": 7.4,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   }
+  },
+  "L-027": {
+   "id": "L-027",
+   "name": "Mountain Brooke",
+   "lat": 39.62897,
+   "lon": -77.4075,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 541,
+    "heightAboveFt": 4,
+    "slopePct": 3.3,
+    "faces": "SE",
+    "dropFt": 19,
+    "dropDir": "SE",
+    "gradePct": 2,
+    "steepPct": 0,
+    "openPct": 13.2,
+    "sectors": [
+     0.099,
+     0.194,
+     0.063,
+     0.169,
+     0.214,
+     0.152,
+     0.162,
+     0.203,
+     0.132,
+     0.291,
+     0.163,
+     0.068,
+     0.037,
+     0.042,
+     0.045,
+     0.084
+    ],
+    "sectorFarMi": [
+     4,
+     5,
+     5.5,
+     6,
+     5.1,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     4.6,
+     3.3,
+     1.4,
+     2.1,
+     2.4,
+     2.5
+    ],
+    "protectedPct": 37,
+    "landmarks": [],
+    "viewTypes": [
+     "Rolling hills"
+    ],
+    "pipelineInView": [],
+    "score": 64,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 5.9,
+     "downslopeGrade": 0.8,
+     "protectedInView": 7.3,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   }
+  },
+  "L-028": {
+   "id": "L-028",
+   "name": "Simmers property",
+   "lat": 39.61871,
+   "lon": -77.40409,
+   "precision": "Town center (approximate)",
+   "locatedBy": "Exact site not found. Placed near the center of Thurmont.",
+   "timing": {
+    "start": "2029-11-12",
+    "end": "2032-11-12",
+    "overdue": false,
+    "basis": "Stage \"Proposed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 36 to 72 months from this stage to first sales."
+   }
+  },
+  "L-029": {
+   "id": "L-029",
+   "name": "Emmit Ridge II",
+   "lat": 39.70902,
+   "lon": -77.32691,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 429,
+    "heightAboveFt": -11,
+    "slopePct": 7.6,
+    "faces": "SSE",
+    "dropFt": 31,
+    "dropDir": "ESE",
+    "gradePct": 3.1,
+    "steepPct": 0,
+    "openPct": 3.6,
+    "sectors": [
+     0,
+     0,
+     0.011,
+     0.032,
+     0.025,
+     0.043,
+     0.07,
+     0.007,
+     0.002,
+     0.041,
+     0.061,
+     0.148,
+     0.113,
+     0.018,
+     0,
+     0
+    ],
+    "sectorFarMi": [
+     0.1,
+     0.8,
+     1.7,
+     1.5,
+     1.2,
+     6.2,
+     6.2,
+     6.2,
+     2.3,
+     2.4,
+     2.7,
+     5.5,
+     4.7,
+     4.5,
+     0.1,
+     0.1
+    ],
+    "protectedPct": 26,
+    "landmarks": [],
+    "viewTypes": [
+     "Rolling hills"
+    ],
+    "pipelineInView": [],
+    "score": 66,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 9.3,
+     "downslopeGrade": 1.2,
+     "protectedInView": 5.2,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2027-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   }
+  },
+  "L-030": {
+   "id": "L-030",
+   "name": "Longview Estates",
+   "parcel": {
+    "acres": 5.11,
+    "address": "6109 FINN PL, NEW MARKET",
+    "landUse": "Residential"
+   },
+   "lat": 39.40657,
+   "lon": -77.29163,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 505,
+    "heightAboveFt": 18,
+    "slopePct": 5.6,
+    "faces": "NNW",
+    "dropFt": 60,
+    "dropDir": "W",
+    "gradePct": 6.1,
+    "steepPct": 0,
+    "openPct": 4.1,
+    "sectors": [
+     0.019,
+     0.094,
+     0.064,
+     0.066,
+     0.084,
+     0.109,
+     0.08,
+     0.002,
+     0.001,
+     0.005,
+     0.016,
+     0.035,
+     0.031,
+     0.006,
+     0.002,
+     0.046
+    ],
+    "sectorFarMi": [
+     4.2,
+     6.2,
+     6.2,
+     5.9,
+     6.2,
+     6.2,
+     6.2,
+     0.5,
+     0.3,
+     1.7,
+     3.4,
+     4,
+     1.8,
+     1.8,
+     0.3,
+     3.9
+    ],
+    "protectedPct": 6,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 11.3,
+      "dir": "SSW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 13.8,
+      "dir": "WSW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Cherry Run (Casey PUD)",
+     "Gordon Mill (Blentlinger PUD)",
+     "Lake Linganore Alpine"
+    ],
+    "score": 39,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.4,
+     "protectedInView": 1.3,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   },
+   "timing": {
+    "start": "2028-05-13",
+    "end": "2030-05-13",
+    "overdue": false,
+    "basis": "Stage \"Preliminary plan filed\" dated 2026-05-13. Rule of thumb: 24 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1918800,
+    "comps": [
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 1.9
+     },
+     {
+      "name": "The Farm at McKaig",
+      "low": 1918800,
+      "high": 1918800,
+      "miles": 2.2
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 3
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-031": {
+   "id": "L-031",
+   "name": "Enclave at Clover Hill Phase 2",
+   "lat": 39.45915,
+   "lon": -77.42374,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 382,
+    "heightAboveFt": 16,
+    "slopePct": 9,
+    "faces": "ESE",
+    "dropFt": 37,
+    "dropDir": "NE",
+    "gradePct": 3.7,
+    "steepPct": 0,
+    "openPct": 21,
+    "sectors": [
+     0.129,
+     0.178,
+     0.264,
+     0.328,
+     0.334,
+     0.25,
+     0.229,
+     0.175,
+     0.041,
+     0.088,
+     0.212,
+     0.177,
+     0.193,
+     0.222,
+     0.255,
+     0.282
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     5.1,
+     4,
+     6.2,
+     5.1,
+     3.9,
+     4.6,
+     5,
+     6.2
+    ],
+    "protectedPct": 15,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 13.6,
+      "dir": "S"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 3.9,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains",
+     "Long valley view"
+    ],
+    "pipelineInView": [
+     "Winpenny Tell annexation",
+     "Homewood"
+    ],
+    "score": 46,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 11.2,
+     "downslopeGrade": 1.5,
+     "protectedInView": 3,
+     "steepForeground": 0,
+     "pipelineInView": -20
+    }
+   },
+   "timing": {
+    "start": "2028-06-26",
+    "end": "2030-06-26",
+    "overdue": false,
+    "basis": "Stage \"Preliminary plan filed\" dated 2026-06-26. Rule of thumb: 24 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 629990,
+    "high": 912000,
+    "comps": [
+     {
+      "name": "Tuscarora Creek East",
+      "low": 749990,
+      "high": 749990,
+      "miles": 1
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 1.5
+     },
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 2.2
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-032": {
+   "id": "L-032",
+   "name": "Daisey's Ridge",
+   "lat": 39.34659,
+   "lon": -77.19245,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
+   "terrain": {
+    "elevFt": 779,
+    "heightAboveFt": -6,
+    "slopePct": 5.9,
+    "faces": "WNW",
+    "dropFt": 64,
+    "dropDir": "NNE",
+    "gradePct": 6.5,
+    "steepPct": 0,
+    "openPct": 0.6,
+    "sectors": [
+     0.018,
+     0.043,
+     0.007,
+     0.007,
+     0.004,
+     0.001,
+     0.001,
+     0.001,
+     0.001,
+     0.001,
+     0.001,
+     0.002,
+     0.002,
+     0.002,
+     0.003,
+     0.004
+    ],
+    "sectorFarMi": [
+     3.4,
+     6.2,
+     2.1,
+     1,
+     1.1,
+     0.2,
+     0.1,
+     0.2,
+     0.2,
+     0.1,
+     0.3,
+     0.4,
+     0.4,
+     0.4,
+     0.4,
+     0.4
+    ],
+    "protectedPct": 7,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [],
+    "score": 69,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.6,
+     "protectedInView": 1.5,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2026-12-01",
+    "end": "2026-12-08",
+    "overdue": false,
+    "basis": "Stage \"Site work started\" dated 2025-12-08. Rule of thumb: 4 to 12 months from this stage to first sales."
+   },
+   "price": {
+    "low": 849990,
+    "high": 1918800,
+    "comps": [
+     {
+      "name": "The Farm at McKaig",
+      "low": 1918800,
+      "high": 1918800,
+      "miles": 4.6
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 7.2
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 2 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-033": {
+   "id": "L-033",
+   "name": "Fear Estates",
+   "parcel": {
+    "acres": 29.53,
+    "address": "10865 PLEASANT WALK RD, MYERSVILLE",
+    "landUse": "Agricultural"
+   },
+   "lat": 39.52784,
+   "lon": -77.59835,
+   "precision": "Parcel record",
+   "locatedBy": "MD iMAP Maryland Property Data, tax account 16-349038",
+   "terrain": {
+    "elevFt": 951,
+    "heightAboveFt": -38,
+    "slopePct": 3.8,
+    "faces": "E",
+    "dropFt": 39,
+    "dropDir": "E",
+    "gradePct": 4,
+    "steepPct": 0,
+    "openPct": 1.5,
+    "sectors": [
+     0.016,
+     0.007,
+     0.012,
+     0.013,
+     0.069,
+     0.092,
+     0.006,
+     0.002,
+     0.002,
+     0.002,
+     0.001,
+     0.003,
+     0.003,
+     0.006,
+     0.003,
+     0.011
+    ],
+    "sectorFarMi": [
+     1,
+     0.9,
+     0.9,
+     0.9,
+     5.4,
+     6.2,
+     0.9,
+     0.3,
+     0.3,
+     0.3,
+     0.2,
+     0.9,
+     0.8,
+     0.6,
+     0.7,
+     0.8
+    ],
+    "protectedPct": 16,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 6.8,
+      "dir": "SE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 67,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 11.9,
+     "downslopeGrade": 1.6,
+     "protectedInView": 3.3,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2027-05-12",
+    "end": "2028-05-12",
+    "overdue": false,
+    "basis": "Stage \"Plat filed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 6 to 18 months from this stage to first sales."
+   },
+   "price": {
+    "low": 700000,
+    "high": 1200000,
+    "comps": [
+     {
+      "name": "Quail Run",
+      "low": 790000,
+      "high": 790000,
+      "miles": 1.9
+     },
+     {
+      "name": "Meadowridge Knoll Section II",
+      "low": 1200000,
+      "high": 1200000,
+      "miles": 2
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 9
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-034": {
+   "id": "L-034",
+   "name": "Church Hill Overlook Section 2",
+   "parcel": {
+    "acres": 30.13,
+    "address": "10916 CHURCH HILL RD, MYERSVILLE",
+    "landUse": "Agricultural"
+   },
+   "lat": 39.5338,
+   "lon": -77.55526,
+   "precision": "Parcel record",
+   "locatedBy": "MD iMAP Maryland Property Data, tax account 06-178502",
+   "terrain": {
+    "elevFt": 1077,
+    "heightAboveFt": 20,
+    "slopePct": 18.1,
+    "faces": "ESE",
+    "dropFt": 159,
+    "dropDir": "E",
+    "gradePct": 16.2,
+    "steepPct": 4,
+    "openPct": 10.6,
+    "sectors": [
+     0,
+     0.009,
+     0.142,
+     0.186,
+     0.16,
+     0.17,
+     0.244,
+     0.213,
+     0.245,
+     0.301,
+     0.025,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "sectorFarMi": [
+     0.1,
+     4.5,
+     4.6,
+     3.4,
+     3.1,
+     3.4,
+     5.6,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "protectedPct": 27,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 7,
+      "dir": "SSW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 5.5,
+      "dir": "SE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 77,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 6.5,
+     "protectedInView": 5.3,
+     "steepForeground": 0.6,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2026-12-01",
+    "end": "2027-09-12",
+    "overdue": false,
+    "basis": "Stage \"Plat filed\" dated 2026-03-12. Rule of thumb: 6 to 18 months from this stage to first sales."
+   },
+   "price": {
+    "low": 700000,
+    "high": 1200000,
+    "comps": [
+     {
+      "name": "Meadowridge Knoll Section II",
+      "low": 1200000,
+      "high": 1200000,
+      "miles": 1.9
+     },
+     {
+      "name": "Quail Run",
+      "low": 790000,
+      "high": 790000,
+      "miles": 2.2
+     },
+     {
+      "name": "Kellerton Estates and Neo-Traditional",
+      "low": 700000,
+      "high": 912000,
+      "miles": 7.3
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-035": {
+   "id": "L-035",
+   "name": "Snelles Belles Estates",
+   "parcel": {
+    "acres": 237.72,
+    "address": "11201 OLD ANNAPOLIS RD, FREDERICK",
+    "landUse": "Agricultural"
+   },
+   "lat": 39.4417,
+   "lon": -77.28094,
+   "precision": "Parcel record",
+   "locatedBy": "MD iMAP Maryland Property Data, tax account 13-300895",
+   "terrain": {
+    "elevFt": 462,
+    "heightAboveFt": 39,
+    "slopePct": 6.7,
+    "faces": "WSW",
+    "dropFt": 136,
+    "dropDir": "SE",
+    "gradePct": 13.9,
+    "steepPct": 16,
+    "openPct": 1,
+    "sectors": [
+     0.006,
+     0.005,
+     0.001,
+     0,
+     0.003,
+     0.008,
+     0.008,
+     0.003,
+     0,
+     0.034,
+     0.009,
+     0.019,
+     0.024,
+     0.014,
+     0.017,
+     0.004
+    ],
+    "sectorFarMi": [
+     0.9,
+     0.8,
+     0.6,
+     0.1,
+     1.2,
+     1.2,
+     1,
+     2.3,
+     0.1,
+     4.9,
+     0.9,
+     1.6,
+     1.7,
+     1.7,
+     1.9,
+     0.5
+    ],
+    "protectedPct": 4,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 13.7,
+      "dir": "SSW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 74,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 5.5,
+     "protectedInView": 0.7,
+     "steepForeground": 2.4,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2027-05-12",
+    "end": "2028-05-12",
+    "overdue": false,
+    "basis": "Stage \"Plat filed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 6 to 18 months from this stage to first sales."
+   },
+   "price": {
+    "low": 819990,
+    "high": 1246778,
+    "comps": [
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 1
+     },
+     {
+      "name": "Lake Linganore Westridge",
+      "low": 819990,
+      "high": 859990,
+      "miles": 3.3
+     },
+     {
+      "name": "Daysville View Estates",
+      "low": 869990,
+      "high": 1246778,
+      "miles": 3.9
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-036": {
+   "id": "L-036",
+   "name": "Spring Garden Section 1",
+   "parcel": {
+    "acres": 6.23,
+    "address": "WOODSBORO",
+    "landUse": "Agricultural"
+   },
+   "lat": 39.545,
+   "lon": -77.23451,
+   "precision": "Parcel record",
+   "locatedBy": "MD iMAP Maryland Property Data, tax account 17-366947",
+   "terrain": {
+    "elevFt": 595,
+    "heightAboveFt": -2,
+    "slopePct": 5.2,
+    "faces": "S",
+    "dropFt": 29,
+    "dropDir": "SSW",
+    "gradePct": 2.9,
+    "steepPct": 0,
+    "openPct": 3.7,
+    "sectors": [
+     0.206,
+     0.026,
+     0.001,
+     0.001,
+     0.002,
+     0.011,
+     0.018,
+     0.011,
+     0.032,
+     0.052,
+     0.034,
+     0.028,
+     0.061,
+     0.019,
+     0.026,
+     0.055
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     0.2,
+     0.2,
+     2,
+     6,
+     6.2,
+     4.8,
+     2.6,
+     4,
+     3.1,
+     4,
+     5.8,
+     5.2,
+     2.3,
+     6.1
+    ],
+    "protectedPct": 45,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 18.1,
+      "dir": "NW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 13.3,
+      "dir": "WNW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 69,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 8.7,
+     "downslopeGrade": 1.2,
+     "protectedInView": 9.1,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2027-05-12",
+    "end": "2028-05-12",
+    "overdue": false,
+    "basis": "Stage \"Plat filed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 6 to 18 months from this stage to first sales."
+   },
+   "price": {
+    "low": 849990,
+    "high": 1246778,
+    "comps": [
+     {
+      "name": "Daysville View Estates",
+      "low": 869990,
+      "high": 1246778,
+      "miles": 5.4
+     },
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 8.3
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 2 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-037": {
+   "id": "L-037",
+   "name": "Mitchells Division (agricultural cluster)",
+   "parcel": {
+    "acres": 42.83,
+    "address": "13914 MITCHELL CT, MOUNT AIRY",
+    "landUse": "Agricultural"
+   },
+   "lat": 39.42015,
+   "lon": -77.18029,
+   "precision": "Parcel record",
+   "locatedBy": "MD iMAP Maryland Property Data, tax account 18-379635",
+   "terrain": {
+    "elevFt": 615,
+    "heightAboveFt": 12,
+    "slopePct": 13.8,
+    "faces": "ESE",
+    "dropFt": 80,
+    "dropDir": "NNW",
+    "gradePct": 7.8,
+    "steepPct": 0,
+    "openPct": 2.1,
+    "sectors": [
+     0.072,
+     0.022,
+     0.023,
+     0.041,
+     0.003,
+     0.005,
+     0.002,
+     0.001,
+     0.011,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.07,
+     0.088
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     4.7,
+     4.2,
+     3.5,
+     1,
+     0.7,
+     0.3,
+     4.2,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 20,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [],
+    "score": 72,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 3.1,
+     "protectedInView": 3.9,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2028-11-12",
+    "end": "2030-11-12",
+    "overdue": false,
+    "basis": "Stage \"Preliminary plan filed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 24 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 849990,
+    "high": 1918800,
+    "comps": [
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 5
+     },
+     {
+      "name": "The Farm at McKaig",
+      "low": 1918800,
+      "high": 1918800,
+      "miles": 5
+     },
+     {
+      "name": "Daysville View Estates",
+      "low": 869990,
+      "high": 1246778,
+      "miles": 8.6
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-038": {
+   "id": "L-038",
+   "name": "Travelers Rest Farm (agricultural cluster)",
+   "parcel": {
+    "acres": 181.83,
+    "address": "15433 OAK ORCHARD RD, NEW WINDSOR",
+    "landUse": "Agricultural"
+   },
+   "lat": 39.49213,
+   "lon": -77.12042,
+   "precision": "Parcel record",
+   "locatedBy": "MD iMAP Maryland Property Data, tax account 19-390888",
+   "terrain": {
+    "elevFt": 552,
+    "heightAboveFt": -23,
+    "slopePct": 2,
+    "faces": "SE",
+    "dropFt": 5,
+    "dropDir": "ENE",
+    "gradePct": 0.5,
+    "steepPct": 0,
+    "openPct": 0.8,
+    "sectors": [
+     0.004,
+     0.002,
+     0.031,
+     0.019,
+     0.007,
+     0.01,
+     0.009,
+     0.008,
+     0.01,
+     0.011,
+     0.009,
+     0.008,
+     0.004,
+     0,
+     0.001,
+     0.001
+    ],
+    "sectorFarMi": [
+     5.6,
+     0.3,
+     2.9,
+     2.3,
+     1.3,
+     0.9,
+     0.8,
+     0.9,
+     1.8,
+     1.4,
+     0.6,
+     0.6,
+     0.7,
+     0.1,
+     0.2,
+     0.2
+    ],
+    "protectedPct": 31,
+    "landmarks": [],
+    "viewTypes": [
+     "Enclosed"
+    ],
+    "pipelineInView": [],
+    "score": 58,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 1.7,
+     "downslopeGrade": 0.2,
+     "protectedInView": 6.2,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   },
+   "timing": {
+    "start": "2028-06-09",
+    "end": "2030-06-09",
+    "overdue": false,
+    "basis": "Stage \"Preliminary plan filed\" dated 2026-06-09. Rule of thumb: 24 to 48 months from this stage to first sales."
+   },
+   "price": {
+    "low": 849990,
+    "high": 849990,
+    "comps": [
+     {
+      "name": "Lake Linganore Creekside (Hamptons East)",
+      "low": 849990,
+      "high": 849990,
+      "miles": 9.2
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 1 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-039": {
+   "id": "L-039",
+   "name": "Meadowridge Knoll Section II",
+   "lat": 39.509,
+   "lon": -77.56919,
+   "precision": "County pipeline map",
+   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "terrain": {
+    "elevFt": 654,
+    "heightAboveFt": -3,
+    "slopePct": 8.7,
+    "faces": "WSW",
+    "dropFt": 59,
+    "dropDir": "SSW",
+    "gradePct": 6,
+    "steepPct": 5,
+    "openPct": 7.2,
+    "sectors": [
+     0.038,
+     0.046,
+     0.13,
+     0.148,
+     0.083,
+     0.125,
+     0.127,
+     0.006,
+     0.037,
+     0.097,
+     0.109,
+     0.054,
+     0.04,
+     0.026,
+     0.026,
+     0.067
+    ],
+    "sectorFarMi": [
+     6.2,
+     5.7,
+     5.7,
+     4.4,
+     3.8,
+     4.8,
+     6.2,
+     4.5,
+     5.1,
+     5.3,
+     5.2,
+     2.8,
+     2.8,
+     2.7,
+     2.7,
+     4.2
+    ],
+    "protectedPct": 33,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 5.2,
+      "dir": "SW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 4.8,
+      "dir": "SE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Quail Run"
+    ],
+    "score": 65,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.4,
+     "protectedInView": 6.6,
+     "steepForeground": 0.7,
+     "pipelineInView": -10
+    }
+   }
+  },
+  "L-040": {
+   "id": "L-040",
+   "name": "The Farm at McKaig",
+   "lat": 39.38488,
+   "lon": -77.26245,
+   "precision": "Town center (approximate)",
+   "locatedBy": "Exact site not found. Placed near the center of New Market."
+  },
+  "L-041": {
+   "id": "L-041",
+   "name": "Marks Manor",
+   "lat": 39.27138,
+   "lon": -77.4735,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 1261 New Design Rd, Adamstown, MD 21710",
+   "terrain": {
+    "elevFt": 300,
+    "heightAboveFt": 7,
+    "slopePct": 1,
+    "faces": "NW",
+    "dropFt": 26,
+    "dropDir": "W",
+    "gradePct": 2.6,
+    "steepPct": 0,
+    "openPct": 8.4,
+    "sectors": [
+     0.103,
+     0.039,
+     0.041,
+     0.025,
+     0.112,
+     0.029,
+     0.013,
+     0.014,
+     0.01,
+     0.007,
+     0.133,
+     0.177,
+     0.063,
+     0.1,
+     0.216,
+     0.256
+    ],
+    "sectorFarMi": [
+     6.2,
+     5.8,
+     6.2,
+     4.7,
+     5.5,
+     4.2,
+     1.3,
+     1.1,
+     0.7,
+     0.6,
+     6.2,
+     6.1,
+     4.5,
+     4,
+     4.9,
+     6.2
+    ],
+    "protectedPct": 28,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 4.3,
+      "dir": "E"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 4.7,
+      "dir": "NW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 65,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 7.9,
+     "downslopeGrade": 1.1,
+     "protectedInView": 5.6,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "L-042": {
+   "id": "L-042",
+   "name": "Heritage Oak Estates",
+   "lat": 39.43711,
+   "lon": -77.56209,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 3130 Bidle Rd, Middletown, MD 21769",
+   "terrain": {
+    "elevFt": 522,
+    "heightAboveFt": 41,
+    "slopePct": 8.3,
+    "faces": "NE",
+    "dropFt": 108,
+    "dropDir": "E",
+    "gradePct": 10.9,
+    "steepPct": 8,
+    "openPct": 9.5,
+    "sectors": [
+     0.103,
+     0.201,
+     0.266,
+     0.143,
+     0.124,
+     0.095,
+     0.105,
+     0.081,
+     0,
+     0,
+     0,
+     0,
+     0.011,
+     0.068,
+     0.103,
+     0.226
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     5.7,
+     4.3,
+     4.1,
+     3.6,
+     4.7,
+     6.2,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     4,
+     3.7,
+     5.2,
+     6.2
+    ],
+    "protectedPct": 28,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 3.5,
+      "dir": "ESE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 76,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 4.4,
+     "protectedInView": 5.5,
+     "steepForeground": 1.2,
+     "pipelineInView": 0
+    }
+   },
+   "price": {
+    "low": 629990,
+    "high": 1200000,
+    "comps": [
+     {
+      "name": "Quail Run",
+      "low": 790000,
+      "high": 790000,
+      "miles": 4.8
+     },
+     {
+      "name": "Meadowridge Knoll Section II",
+      "low": 1200000,
+      "high": 1200000,
+      "miles": 5
+     },
+     {
+      "name": "Sycamore Springs",
+      "low": 629990,
+      "high": 629990,
+      "miles": 5.6
+     }
+    ],
+    "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   }
+  },
+  "L-043": {
+   "id": "L-043",
+   "name": "9702 Mount Tabor Rd, Lot 11",
+   "lat": 39.50108,
+   "lon": -77.58396,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 9702 Mount Tabor Rd, Middletown, MD 21769",
+   "terrain": {
+    "elevFt": 837,
+    "heightAboveFt": 47,
+    "slopePct": 11.6,
+    "faces": "E",
+    "dropFt": 132,
+    "dropDir": "E",
+    "gradePct": 13.4,
+    "steepPct": 0,
+    "openPct": 16.2,
+    "sectors": [
+     0.16,
+     0.098,
+     0.312,
+     0.316,
+     0.233,
+     0.349,
+     0.359,
+     0.239,
+     0.153,
+     0.156,
+     0.055,
+     0.017,
+     0.006,
+     0.011,
+     0.046,
+     0.076
+    ],
+    "sectorFarMi": [
+     6.2,
+     3.5,
+     6.2,
+     5.3,
+     4.6,
+     5.4,
+     6.2,
+     6.1,
+     6.2,
+     4.7,
+     4.2,
+     1.8,
+     1.3,
+     2.1,
+     2.5,
+     3
+    ],
+    "protectedPct": 27,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 4.3,
+      "dir": "SSW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 5.2,
+      "dir": "ESE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains",
+     "Long valley view"
+    ],
+    "pipelineInView": [
+     "Quail Run"
+    ],
+    "score": 66,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 5.4,
+     "protectedInView": 5.3,
+     "steepForeground": 0,
+     "pipelineInView": -10
+    }
+   }
+  },
+  "L-044": {
+   "id": "L-044",
+   "name": "12417 Pleasant Walk Rd",
+   "lat": 39.57119,
+   "lon": -77.55555,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 12417 Pleasant Walk Rd, Myersville, MD 21773",
+   "terrain": {
+    "elevFt": 1083,
+    "heightAboveFt": -26,
+    "slopePct": 5.1,
+    "faces": "ENE",
+    "dropFt": 25,
+    "dropDir": "NE",
+    "gradePct": 2.6,
+    "steepPct": 0,
+    "openPct": 4.5,
+    "sectors": [
+     0.142,
+     0.105,
+     0.077,
+     0.089,
+     0.058,
+     0.021,
+     0.003,
+     0.003,
+     0.008,
+     0.003,
+     0.002,
+     0.01,
+     0.012,
+     0.019,
+     0.04,
+     0.129
+    ],
+    "sectorFarMi": [
+     4.3,
+     5.7,
+     3.5,
+     2.8,
+     3.1,
+     3.2,
+     0.3,
+     0.8,
+     1.7,
+     0.5,
+     0.5,
+     2.1,
+     1.8,
+     1.8,
+     2.1,
+     3.5
+    ],
+    "protectedPct": 23,
+    "landmarks": [],
+    "viewTypes": [
+     "Rolling hills"
+    ],
+    "pipelineInView": [],
+    "score": 63,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 7.8,
+     "downslopeGrade": 1,
+     "protectedInView": 4.6,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "L-045": {
+   "id": "L-045",
+   "name": "0 Mountain Church Rd",
+   "lat": 39.44598,
+   "lon": -77.53774,
+   "precision": "Town center (approximate)",
+   "locatedBy": "Exact site not found. Placed near the center of Middletown."
+  },
+  "L-046": {
+   "id": "L-046",
+   "name": "Jesse Smith Rd",
+   "lat": 39.39464,
+   "lon": -77.2121,
+   "precision": "Street (approximate)",
+   "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
+  },
+  "L-047": {
+   "id": "L-047",
+   "name": "6113 Elaine Dr",
+   "lat": 39.40004,
+   "lon": -77.51359,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 6113 Elaine Dr, Jefferson, MD 21755",
+   "terrain": {
+    "elevFt": 705,
+    "heightAboveFt": -15,
+    "slopePct": 10.3,
+    "faces": "WNW",
+    "dropFt": 65,
+    "dropDir": "SW",
+    "gradePct": 6.7,
+    "steepPct": 1,
+    "openPct": 12.4,
+    "sectors": [
+     0.216,
+     0.037,
+     0.003,
+     0.001,
+     0.001,
+     0.001,
+     0.001,
+     0.002,
+     0.058,
+     0.107,
+     0.197,
+     0.291,
+     0.273,
+     0.368,
+     0.224,
+     0.203
+    ],
+    "sectorFarMi": [
+     6.2,
+     5,
+     0.5,
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.4,
+     6,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 37,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 6.8,
+      "dir": "W"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 4.9,
+      "dir": "NNE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 75,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.7,
+     "protectedInView": 7.4,
+     "steepForeground": 0.1,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "L-048": {
+   "id": "L-048",
+   "name": "Grossnickle Construction",
+   "precision": "No location (builder)"
+  },
+  "L-049": {
+   "id": "L-049",
+   "name": "Caruso Homes",
+   "precision": "No location (builder)"
+  },
+  "L-050": {
+   "id": "L-050",
+   "name": "Keystone Custom Homes (On Your Lot)",
+   "precision": "No location (builder)"
+  },
+  "L-051": {
+   "id": "L-051",
+   "name": "Admar Custom Homes",
+   "precision": "No location (builder)"
+  },
+  "L-052": {
+   "id": "L-052",
+   "name": "Laine Street Homes",
+   "precision": "No location (builder)"
+  },
+  "L-053": {
+   "id": "L-053",
+   "name": "Daysville View Estates",
+   "lat": 39.49275,
+   "lon": -77.3102,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 10242 Daysville Rd, Walkersville, MD 21793",
+   "terrain": {
+    "elevFt": 332,
+    "heightAboveFt": -30,
+    "slopePct": 3.5,
+    "faces": "WSW",
+    "dropFt": 19,
+    "dropDir": "W",
+    "gradePct": 1.9,
+    "steepPct": 3,
+    "openPct": 0.3,
+    "sectors": [
+     0.005,
+     0,
+     0,
+     0,
+     0.001,
+     0.002,
+     0,
+     0.001,
+     0.001,
+     0.002,
+     0.003,
+     0.005,
+     0.021,
+     0.003,
+     0.004,
+     0.006
+    ],
+    "sectorFarMi": [
+     1.1,
+     0.1,
+     0.1,
+     0.1,
+     0.2,
+     0.9,
+     0.1,
+     0.5,
+     0.3,
+     0.4,
+     0.6,
+     0.6,
+     5.9,
+     0.4,
+     0.4,
+     0.6
+    ],
+    "protectedPct": 0,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 10,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 57,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 5.8,
+     "downslopeGrade": 0.8,
+     "protectedInView": 0,
+     "steepForeground": 0.4,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "FL-001": {
+   "id": "FL-001",
+   "name": "8785 Helleber Spring Cir, Frederick, MD 21701",
+   "leadId": "L-001",
+   "lat": 39.39765,
+   "lon": -77.36135,
+   "precision": "Street (approximate)",
+   "locatedBy": "OpenStreetMap Nominatim: 8785 Helleber Spring Cir, Frederick, MD 21701"
+  },
+  "FL-002": {
+   "id": "FL-002",
+   "name": "8788 Walnut Bottom Ln, Frederick, MD 21701",
+   "leadId": "L-001",
+   "lat": 39.39936,
+   "lon": -77.36093,
+   "precision": "Street (approximate)",
+   "locatedBy": "OpenStreetMap Nominatim: 8788 Walnut Bottom Ln, Frederick, MD 21701"
+  },
+  "FL-003": {
+   "id": "FL-003",
+   "name": "1100 Reagans Rd, Frederick, MD 21702",
+   "leadId": "L-008",
+   "lat": 39.47185,
+   "lon": -77.43509,
+   "precision": "Community location (lot not pinpointed)",
+   "locatedBy": "Placed at its community: Tuscarora Creek East",
+   "terrain": {
+    "elevFt": 387,
+    "heightAboveFt": -1,
+    "slopePct": 1.6,
+    "faces": "ESE",
+    "dropFt": 35,
+    "dropDir": "SSE",
+    "gradePct": 3.6,
+    "steepPct": 0,
+    "openPct": 11.1,
+    "sectors": [
+     0.049,
+     0.032,
+     0.087,
+     0.219,
+     0.206,
+     0.319,
+     0.115,
+     0.041,
+     0.004,
+     0.005,
+     0.092,
+     0.123,
+     0.108,
+     0.135,
+     0.108,
+     0.139
+    ],
+    "sectorFarMi": [
+     6.2,
+     5.9,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     0.6,
+     0.6,
+     6.2,
+     3.3,
+     3.3,
+     3.8,
+     3.9,
+     6.2
+    ],
+    "protectedPct": 22,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 14.6,
+      "dir": "S"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 3.2,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Christoff annexation",
+     "Homewood",
+     "Enclave at Clover Hill Phase 2"
+    ],
+    "score": 37,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 10.8,
+     "downslopeGrade": 1.4,
+     "protectedInView": 4.5,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   }
+  },
+  "FL-004": {
+   "id": "FL-004",
+   "name": "8528 Rocky Springs Rd, Frederick, MD 21702",
+   "leadId": "L-002",
+   "lat": 39.46518,
+   "lon": -77.4559,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 8528 Rocky Springs Rd, Frederick, MD 21702",
+   "terrain": {
+    "elevFt": 489,
+    "heightAboveFt": 15,
+    "slopePct": 4.6,
+    "faces": "SSE",
+    "dropFt": 58,
+    "dropDir": "E",
+    "gradePct": 5.9,
+    "steepPct": 0,
+    "openPct": 12,
+    "sectors": [
+     0.058,
+     0.01,
+     0.012,
+     0.296,
+     0.313,
+     0.292,
+     0.3,
+     0.233,
+     0.036,
+     0.004,
+     0.04,
+     0.044,
+     0.044,
+     0.051,
+     0.075,
+     0.115
+    ],
+    "sectorFarMi": [
+     6,
+     0.8,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     4.3,
+     1.2,
+     2.7,
+     2,
+     2.1,
+     2.1,
+     3.2,
+     3.7
+    ],
+    "protectedPct": 18,
+    "landmarks": [
+     {
+      "name": "Sugarloaf Mountain",
+      "group": "Mountains",
+      "distMi": 14.3,
+      "dir": "SSE"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 2.1,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [
+     "Christoff annexation",
+     "Homewood",
+     "Enclave at Clover Hill Phase 2"
+    ],
+    "score": 41,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.4,
+     "protectedInView": 3.6,
+     "steepForeground": 0,
+     "pipelineInView": -30
+    }
+   }
+  },
+  "FL-005": {
+   "id": "FL-005",
+   "name": "7155 Metacomet Rd, Frederick, MD 21701",
+   "leadId": "L-003",
+   "lat": 39.42864,
+   "lon": -77.34538,
+   "precision": "Street address",
+   "locatedBy": "OpenStreetMap Nominatim: 7155 Metacomet Rd, Frederick, MD 21701",
+   "terrain": {
+    "elevFt": 426,
+    "heightAboveFt": 8,
+    "slopePct": 7.4,
+    "faces": "ENE",
+    "dropFt": 78,
+    "dropDir": "WNW",
+    "gradePct": 7.9,
+    "steepPct": 0,
+    "openPct": 13.1,
+    "sectors": [
+     0.269,
+     0.08,
+     0.016,
+     0.008,
+     0.004,
+     0.002,
+     0.001,
+     0.001,
+     0.001,
+     0,
+     0,
+     0.078,
+     0.453,
+     0.461,
+     0.417,
+     0.304
+    ],
+    "sectorFarMi": [
+     6.2,
+     6.2,
+     3.1,
+     1.9,
+     1.1,
+     0.3,
+     0.3,
+     0.2,
+     0.2,
+     0.1,
+     0.1,
+     6.1,
+     6.2,
+     6.2,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 11,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 8.3,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 71,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 3.2,
+     "protectedInView": 2.3,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "FL-006": {
+   "id": "FL-006",
+   "name": "2721 Pavilion Ln, Adamstown, MD 21710",
+   "leadId": "L-009",
+   "lat": 39.30784,
+   "lon": -77.47542,
+   "precision": "Street (approximate)",
+   "locatedBy": "OpenStreetMap Nominatim: 2721 Pavilion Ln, Adamstown, MD 21710"
+  },
+  "FL-007": {
+   "id": "FL-007",
+   "name": "10242 Daysville Rd, Walkersville, MD 21793",
+   "leadId": "L-053",
+   "lat": 39.49275,
+   "lon": -77.3102,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 10242 Daysville Rd, Walkersville, MD 21793",
+   "terrain": {
+    "elevFt": 332,
+    "heightAboveFt": -30,
+    "slopePct": 3.5,
+    "faces": "WSW",
+    "dropFt": 19,
+    "dropDir": "W",
+    "gradePct": 1.9,
+    "steepPct": 3,
+    "openPct": 0.3,
+    "sectors": [
+     0.005,
+     0,
+     0,
+     0,
+     0.001,
+     0.002,
+     0,
+     0.001,
+     0.001,
+     0.002,
+     0.003,
+     0.005,
+     0.021,
+     0.003,
+     0.004,
+     0.006
+    ],
+    "sectorFarMi": [
+     1.1,
+     0.1,
+     0.1,
+     0.1,
+     0.2,
+     0.9,
+     0.1,
+     0.5,
+     0.3,
+     0.4,
+     0.6,
+     0.6,
+     5.9,
+     0.4,
+     0.4,
+     0.6
+    ],
+    "protectedPct": 0,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 10,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 57,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 5.8,
+     "downslopeGrade": 0.8,
+     "protectedInView": 0,
+     "steepForeground": 0.4,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "FL-008": {
+   "id": "FL-008",
+   "name": "Daysville Rd, Walkersville, MD 21793",
+   "leadId": "L-053",
+   "lat": 39.49335,
+   "lon": -77.30904,
+   "precision": "Community location (lot not pinpointed)",
+   "locatedBy": "Placed at its community: Daysville View Estates",
+   "terrain": {
+    "elevFt": 372,
+    "heightAboveFt": 3,
+    "slopePct": 13.9,
+    "faces": "WSW",
+    "dropFt": 57,
+    "dropDir": "W",
+    "gradePct": 5.8,
+    "steepPct": 5,
+    "openPct": 3,
+    "sectors": [
+     0.016,
+     0.029,
+     0.002,
+     0.001,
+     0.001,
+     0.001,
+     0.007,
+     0.002,
+     0.001,
+     0.005,
+     0.043,
+     0.171,
+     0.165,
+     0.031,
+     0.004,
+     0.006
+    ],
+    "sectorFarMi": [
+     1.9,
+     2.6,
+     0.7,
+     0.3,
+     0.4,
+     0.3,
+     1,
+     0.9,
+     0.4,
+     0.5,
+     6.2,
+     6.2,
+     6.2,
+     5.9,
+     0.4,
+     0.7
+    ],
+    "protectedPct": 7,
+    "landmarks": [
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 10.1,
+      "dir": "W"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 70,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.3,
+     "protectedInView": 1.4,
+     "steepForeground": 0.8,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "FL-009": {
+   "id": "FL-009",
+   "name": "3 Stroup Ct, Myersville, MD 21773",
+   "leadId": "L-039",
+   "lat": 39.50804,
+   "lon": -77.56856,
+   "precision": "Community location (lot not pinpointed)",
+   "locatedBy": "Placed at its community: Meadowridge Knoll Section II",
+   "terrain": {
+    "elevFt": 633,
+    "heightAboveFt": -19,
+    "slopePct": 9,
+    "faces": "WNW",
+    "dropFt": 63,
+    "dropDir": "SW",
+    "gradePct": 6.4,
+    "steepPct": 4,
+    "openPct": 3.8,
+    "sectors": [
+     0.034,
+     0.041,
+     0.019,
+     0.07,
+     0.037,
+     0.02,
+     0,
+     0.001,
+     0.002,
+     0.063,
+     0.128,
+     0.045,
+     0.034,
+     0.026,
+     0.023,
+     0.062
+    ],
+    "sectorFarMi": [
+     5.6,
+     5.8,
+     5.7,
+     4.3,
+     3.8,
+     4.2,
+     0.1,
+     0.3,
+     0.3,
+     5.2,
+     5.2,
+     2.8,
+     2.9,
+     2.7,
+     2.8,
+     4.5
+    ],
+    "protectedPct": 42,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 5.2,
+      "dir": "SW"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 77,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.6,
+     "protectedInView": 8.5,
+     "steepForeground": 0.6,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "FL-010": {
+   "id": "FL-010",
+   "name": "12417 Pleasant Walk Rd, Myersville, MD 21773",
+   "leadId": "L-044",
+   "lat": 39.57119,
+   "lon": -77.55555,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 12417 Pleasant Walk Rd, Myersville, MD 21773",
+   "terrain": {
+    "elevFt": 1083,
+    "heightAboveFt": -26,
+    "slopePct": 5.1,
+    "faces": "ENE",
+    "dropFt": 25,
+    "dropDir": "NE",
+    "gradePct": 2.6,
+    "steepPct": 0,
+    "openPct": 4.5,
+    "sectors": [
+     0.142,
+     0.105,
+     0.077,
+     0.089,
+     0.058,
+     0.021,
+     0.003,
+     0.003,
+     0.008,
+     0.003,
+     0.002,
+     0.01,
+     0.012,
+     0.019,
+     0.04,
+     0.129
+    ],
+    "sectorFarMi": [
+     4.3,
+     5.7,
+     3.5,
+     2.8,
+     3.1,
+     3.2,
+     0.3,
+     0.8,
+     1.7,
+     0.5,
+     0.5,
+     2.1,
+     1.8,
+     1.8,
+     2.1,
+     3.5
+    ],
+    "protectedPct": 23,
+    "landmarks": [],
+    "viewTypes": [
+     "Rolling hills"
+    ],
+    "pipelineInView": [],
+    "score": 63,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 7.8,
+     "downslopeGrade": 1,
+     "protectedInView": 4.6,
+     "steepForeground": 0,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "FL-011": {
+   "id": "FL-011",
+   "name": "0 Mountain Church Rd, Middletown, MD 21769",
+   "leadId": "L-045",
+   "lat": 39.44703,
+   "lon": -77.53805,
+   "precision": "Town center (approximate)",
+   "locatedBy": "Placed at its community: 0 Mountain Church Rd"
+  },
+  "FL-012": {
+   "id": "FL-012",
+   "name": "Jesse Smith Rd, Frederick, MD",
+   "leadId": "L-046",
+   "lat": 39.39464,
+   "lon": -77.2121,
+   "precision": "Street (approximate)",
+   "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
+  },
+  "FL-013": {
+   "id": "FL-013",
+   "name": "9702 Mount Tabor Rd, Middletown, MD 21769",
+   "leadId": "L-043",
+   "lat": 39.50108,
+   "lon": -77.58396,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 9702 Mount Tabor Rd, Middletown, MD 21769",
+   "terrain": {
+    "elevFt": 837,
+    "heightAboveFt": 47,
+    "slopePct": 11.6,
+    "faces": "E",
+    "dropFt": 132,
+    "dropDir": "E",
+    "gradePct": 13.4,
+    "steepPct": 0,
+    "openPct": 16.2,
+    "sectors": [
+     0.16,
+     0.098,
+     0.312,
+     0.316,
+     0.233,
+     0.349,
+     0.359,
+     0.239,
+     0.153,
+     0.156,
+     0.055,
+     0.017,
+     0.006,
+     0.011,
+     0.046,
+     0.076
+    ],
+    "sectorFarMi": [
+     6.2,
+     3.5,
+     6.2,
+     5.3,
+     4.6,
+     5.4,
+     6.2,
+     6.1,
+     6.2,
+     4.7,
+     4.2,
+     1.8,
+     1.3,
+     2.1,
+     2.5,
+     3
+    ],
+    "protectedPct": 27,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 4.3,
+      "dir": "SSW"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 5.2,
+      "dir": "ESE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains",
+     "Long valley view"
+    ],
+    "pipelineInView": [
+     "Quail Run"
+    ],
+    "score": 66,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 5.4,
+     "protectedInView": 5.3,
+     "steepForeground": 0,
+     "pipelineInView": -10
+    }
+   }
+  },
+  "FL-014": {
+   "id": "FL-014",
+   "name": "6113 Elaine Dr, Jefferson, MD 21755",
+   "leadId": "L-047",
+   "lat": 39.40004,
+   "lon": -77.51359,
+   "precision": "Street address",
+   "locatedBy": "US Census geocoder: 6113 Elaine Dr, Jefferson, MD 21755",
+   "terrain": {
+    "elevFt": 705,
+    "heightAboveFt": -15,
+    "slopePct": 10.3,
+    "faces": "WNW",
+    "dropFt": 65,
+    "dropDir": "SW",
+    "gradePct": 6.7,
+    "steepPct": 1,
+    "openPct": 12.4,
+    "sectors": [
+     0.216,
+     0.037,
+     0.003,
+     0.001,
+     0.001,
+     0.001,
+     0.001,
+     0.002,
+     0.058,
+     0.107,
+     0.197,
+     0.291,
+     0.273,
+     0.368,
+     0.224,
+     0.203
+    ],
+    "sectorFarMi": [
+     6.2,
+     5,
+     0.5,
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.4,
+     6,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2,
+     6.2
+    ],
+    "protectedPct": 37,
+    "landmarks": [
+     {
+      "name": "South Mountain",
+      "group": "Mountains",
+      "distMi": 6.8,
+      "dir": "W"
+     },
+     {
+      "name": "Catoctin Mountain",
+      "group": "Mountains",
+      "distMi": 4.9,
+      "dir": "NNE"
+     }
+    ],
+    "viewTypes": [
+     "Mountains"
+    ],
+    "pipelineInView": [],
+    "score": 75,
+    "scoreParts": {
+     "base": 50,
+     "dropOff": 15,
+     "downslopeGrade": 2.7,
+     "protectedInView": 7.4,
+     "steepForeground": 0.1,
+     "pipelineInView": 0
+    }
+   }
+  },
+  "FL-015": {
+   "id": "FL-015",
+   "name": "10115 Pendry Place, New Market, MD 21774",
+   "leadId": "L-040",
+   "lat": 39.38592,
+   "lon": -77.26209,
+   "precision": "Town center (approximate)",
+   "locatedBy": "Placed at its community: The Farm at McKaig"
+  }
+ }
+}

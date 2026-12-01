@@ -1,0 +1,888 @@
+{
+ "ranAt": "2026-12-01T18:18:47.672Z",
+ "steps": {
+  "pipeline": {
+   "features": 89,
+   "layers": [
+    {
+     "service": "ResidentialDevelopmentPipeline",
+     "layer": "Residential Development Pipeline",
+     "id": 0,
+     "features": 77,
+     "fields": [
+      "OBJECTID",
+      "A_ApprovedUnits",
+      "B_RecordedLots",
+      "C_DevelopedOrPermittedUnits",
+      "D_AMinusC_AvailablePipeline",
+      "Label",
+      "LabelInt",
+      "Municipality",
+      "Planning_Region",
+      "SUBDIVID",
+      "Subdivision",
+      "GlobalID",
+      "Shape.STArea()",
+      "Shape.STLength()"
+     ]
+    },
+    {
+     "service": "ResidentialDevelopmentPipeline",
+     "layer": "Residential Development Pipeline- Eaglehead",
+     "id": 1,
+     "features": 12,
+     "fields": [
+      "OBJECTID",
+      "Subdivision",
+      "SUBDIVID",
+      "Planning_Region",
+      "Municipality",
+      "A_ApprovedUnits",
+      "B_RecordedLots",
+      "C_DevelopedOrPermittedUnits",
+      "D_AMinusC_AvailablePipeline",
+      "LabelText",
+      "GlobalID",
+      "Shape.STArea()",
+      "Shape.STLength()"
+     ]
+    }
+   ]
+  },
+  "parcelFields": [
+   "OBJECTID",
+   "JURSCODE",
+   "ACCTID",
+   "DIGXCORD",
+   "DIGYCORD",
+   "CT2020",
+   "BG2020",
+   "GEOGCODE",
+   "OOI",
+   "RESITYP",
+   "ADDRESS",
+   "STRTNUM",
+   "STRTDIR",
+   "STRTNAM",
+   "STRTTYP",
+   "STRTSFX",
+   "STRTUNT",
+   "ADDRTYP",
+   "CITY",
+   "ZIPCODE",
+   "OWNADD1",
+   "OWNADD2",
+   "OWNCITY",
+   "OWNSTATE",
+   "OWNERZIP",
+   "OWNZIP2",
+   "PREMSNUM",
+   "PREMSDIR",
+   "PREMSNAM",
+   "PREMSTYP",
+   "PREMCITY",
+   "PREMZIP",
+   "PREMZIP2",
+   "LEGAL1",
+   "LEGAL2",
+   "LEGAL3",
+   "DR1LIBER",
+   "DR1FOLIO",
+   "TOWNCODE",
+   "DESCTOWN",
+   "SUBDIVSN",
+   "DSUBCODE",
+   "DESCSUBD",
+   "PLAT",
+   "PLTLIBER",
+   "PLTFOLIO",
+   "SECTION",
+   "BLOCK",
+   "LOT",
+   "MAP",
+   "GRID",
+   "PARCEL",
+   "ZONING",
+   "ZNCHGDAT",
+   "RZREALDAT",
+   "CIUSE",
+   "DESCCIUSE",
+   "EXCLASS",
+   "DESCEXCL",
+   "LU",
+   "DESCLU",
+   "ACRES",
+   "LANDAREA",
+   "LUOM",
+   "WIDTH",
+   "DEPTH",
+   "PFUW",
+   "PFUS",
+   "PFLW",
+   "PFSP",
+   "PFSU",
+   "PFIC",
+   "PFIH",
+   "RECIND",
+   "PERMITTYP",
+   "YEARBLT",
+   "SQFTSTRC",
+   "STRUGRAD",
+   "DESCGRAD",
+   "STRUCNST",
+   "DESCCNST",
+   "STRUSTYL",
+   "DESCSTYL",
+   "STRUBLDG",
+   "DESCBLDG",
+   "LASTINSP",
+   "LASTASSD",
+   "ASSESSOR",
+   "GR1LIBR1",
+   "GR1FOLO1",
+   "CONVEY1",
+   "TRADATE",
+   "CONSIDR1",
+   "NFMLNDVL",
+   "NFMIMPVL",
+   "NFMTTLVL",
+   "CRTARCOD",
+   "FCMACODE",
+   "AGFNDAREA",
+   "ENTZNDAT",
+   "ENTZNASSM",
+   "PLNDEVDAT",
+   "NPRCTSTDAT",
+   "NPRCAREA",
+   "NPRCLUOM",
+   "HOMQLCOD",
+   "HOMQLDAT",
+   "BLDG_STORY",
+   "BLDG_UNITS",
+   "PTYPE",
+   "SDATWEBADR",
+   "MDPVDATE",
+   "SDATDATE"
+  ],
+  "terrainTiles": {
+   "tiles": 110,
+   "loaded": 110,
+   "failed": 0
+  },
+  "protectedLands": {
+   "polygons": 9211,
+   "layers": [
+    {
+     "layer": "DNR Owned Lands and Conservation Easements",
+     "polygons": 151
+    },
+    {
+     "layer": "Rural Legacy Properties",
+     "polygons": 341
+    },
+    {
+     "layer": "MD Environmental Trust Easements",
+     "polygons": 181
+    },
+    {
+     "layer": "Forest Conservation Act Easements",
+     "polygons": 4323
+    },
+    {
+     "layer": "MD Agricultural Land Preservation Foundation Easements",
+     "polygons": 619
+    },
+    {
+     "layer": "Local Protected Lands",
+     "polygons": 2148
+    },
+    {
+     "layer": "Coastal and Estuarine Land Conservation Program",
+     "polygons": 0
+    },
+    {
+     "layer": "Private Conservation Lands",
+     "polygons": 5
+    },
+    {
+     "layer": "Protected Federal Lands",
+     "polygons": 200
+    },
+    {
+     "layer": "Transfer Development Rights and Purchase Development Rights",
+     "polygons": 1243
+    }
+   ],
+   "shareOfRegion": 0.26
+  }
+ },
+ "errors": [
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1108217033'&outFields=*&returnGeometry=true&o",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2508217033'%20AND%20JURSCODE%20%3D%20'FRED'",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1121425257'&outFields=*&returnGeometry=true&o",
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2521425257'%20AND%20JURSCODE%20%3D%20'FRED'"
+ ],
+ "locations": {
+  "L-001": "Rosehaven: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-002": "Kellerton Estates and Neo-Traditional: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-003": "Lake Linganore Westridge: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-004": "Lake Linganore Creekside (Hamptons East): County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-005": "Quail Run: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-006": "Summervale (Summers Farm): County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-007": "Sycamore Springs: Street (approximate) via OpenStreetMap Nominatim: 2202 Campbell Hill Way, Frederick, MD 21702",
+  "L-008": "Tuscarora Creek East: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-009": "The Enclave at Carrollton Manor: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-010": "Brunswick Crossing: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-011": "Cherry Run (Casey PUD): County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-012": "Gordon Mill (Blentlinger PUD): County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-013": "Calumet: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-014": "Lake Linganore Alpine: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-015": "The Ridges at Long Branch: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-016": "Winpenny Tell annexation: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-017": "Christoff annexation: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-018": "Mayne Property: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-019": "Mill Creek: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-020": "Daysville Glen PUD: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-021": "Rock Hill: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-022": "Birdseye: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-023": "Bowers: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-024": "Homewood: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-025": "The Meadows: Town center (approximate) via Exact site not found. Placed near the center of Thurmont.",
+  "L-026": "Mechanicstown: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-027": "Mountain Brooke: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-028": "Simmers property: Town center (approximate) via Exact site not found. Placed near the center of Thurmont.",
+  "L-029": "Emmit Ridge II: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-030": "Longview Estates: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-031": "Enclave at Clover Hill Phase 2: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-032": "Daisey's Ridge: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
+  "L-033": "Fear Estates: Parcel record via MD iMAP Maryland Property Data, tax account 16-349038",
+  "L-034": "Church Hill Overlook Section 2: Parcel record via MD iMAP Maryland Property Data, tax account 06-178502",
+  "L-035": "Snelles Belles Estates: Parcel record via MD iMAP Maryland Property Data, tax account 13-300895",
+  "L-036": "Spring Garden Section 1: Parcel record via MD iMAP Maryland Property Data, tax account 17-366947",
+  "L-037": "Mitchells Division (agricultural cluster): Parcel record via MD iMAP Maryland Property Data, tax account 18-379635",
+  "L-038": "Travelers Rest Farm (agricultural cluster): Parcel record via MD iMAP Maryland Property Data, tax account 19-390888",
+  "L-039": "Meadowridge Knoll Section II: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
+  "L-040": "The Farm at McKaig: Town center (approximate) via Exact site not found. Placed near the center of New Market.",
+  "L-041": "Marks Manor: Street address via US Census geocoder: 1261 New Design Rd, Adamstown, MD 21710",
+  "L-042": "Heritage Oak Estates: Street address via US Census geocoder: 3130 Bidle Rd, Middletown, MD 21769",
+  "L-043": "9702 Mount Tabor Rd, Lot 11: Street address via US Census geocoder: 9702 Mount Tabor Rd, Middletown, MD 21769",
+  "L-044": "12417 Pleasant Walk Rd: Street address via US Census geocoder: 12417 Pleasant Walk Rd, Myersville, MD 21773",
+  "L-045": "0 Mountain Church Rd: Town center (approximate) via Exact site not found. Placed near the center of Middletown.",
+  "L-046": "Jesse Smith Rd: Street (approximate) via OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
+  "L-047": "6113 Elaine Dr: Street address via US Census geocoder: 6113 Elaine Dr, Jefferson, MD 21755",
+  "L-053": "Daysville View Estates: Street address via US Census geocoder: 10242 Daysville Rd, Walkersville, MD 21793",
+  "FL-001": "8785 Helleber Spring Cir, Frederick, MD 21701: Street (approximate) via OpenStreetMap Nominatim: 8785 Helleber Spring Cir, Frederick, MD 21701",
+  "FL-002": "8788 Walnut Bottom Ln, Frederick, MD 21701: Street (approximate) via OpenStreetMap Nominatim: 8788 Walnut Bottom Ln, Frederick, MD 21701",
+  "FL-003": "1100 Reagans Rd, Frederick, MD 21702: Community location (lot not pinpointed) via Placed at its community: Tuscarora Creek East",
+  "FL-004": "8528 Rocky Springs Rd, Frederick, MD 21702: Street address via US Census geocoder: 8528 Rocky Springs Rd, Frederick, MD 21702",
+  "FL-005": "7155 Metacomet Rd, Frederick, MD 21701: Street address via OpenStreetMap Nominatim: 7155 Metacomet Rd, Frederick, MD 21701",
+  "FL-006": "2721 Pavilion Ln, Adamstown, MD 21710: Street (approximate) via OpenStreetMap Nominatim: 2721 Pavilion Ln, Adamstown, MD 21710",
+  "FL-007": "10242 Daysville Rd, Walkersville, MD 21793: Street address via US Census geocoder: 10242 Daysville Rd, Walkersville, MD 21793",
+  "FL-008": "Daysville Rd, Walkersville, MD 21793: Community location (lot not pinpointed) via Placed at its community: Daysville View Estates",
+  "FL-009": "3 Stroup Ct, Myersville, MD 21773: Community location (lot not pinpointed) via Placed at its community: Meadowridge Knoll Section II",
+  "FL-010": "12417 Pleasant Walk Rd, Myersville, MD 21773: Street address via US Census geocoder: 12417 Pleasant Walk Rd, Myersville, MD 21773",
+  "FL-011": "0 Mountain Church Rd, Middletown, MD 21769: Town center (approximate) via Placed at its community: 0 Mountain Church Rd",
+  "FL-012": "Jesse Smith Rd, Frederick, MD: Street (approximate) via OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
+  "FL-013": "9702 Mount Tabor Rd, Middletown, MD 21769: Street address via US Census geocoder: 9702 Mount Tabor Rd, Middletown, MD 21769",
+  "FL-014": "6113 Elaine Dr, Jefferson, MD 21755: Street address via US Census geocoder: 6113 Elaine Dr, Jefferson, MD 21755",
+  "FL-015": "10115 Pendry Place, New Market, MD 21774: Town center (approximate) via Placed at its community: The Farm at McKaig"
+ },
+ "pipelineMatches": {
+  "L-001": {
+   "name": "Rosehaven",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 103,
+     "C_DevelopedOrPermittedUnits": 67,
+     "D_AMinusC_AvailablePipeline": 36,
+     "Label": "106",
+     "LabelInt": 106,
+     "Municipality": "N",
+     "Planning_Region": "NM",
+     "SUBDIVID": "S-1145",
+     "Subdivision": "Estates at Rosehaven Manor"
+    }
+   ]
+  },
+  "L-002": {
+   "name": "Kellerton Estates and Neo-Traditional",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 750,
+     "C_DevelopedOrPermittedUnits": 508,
+     "D_AMinusC_AvailablePipeline": 240,
+     "Label": "20",
+     "LabelInt": 20,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR23",
+     "Subdivision": "Kellerton"
+    }
+   ]
+  },
+  "L-003": {
+   "name": "Lake Linganore Westridge",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "Subdivision": "Westridge",
+     "SUBDIVID": "S-829W",
+     "Planning_Region": "NM",
+     "Municipality": "N",
+     "A_ApprovedUnits": 400,
+     "B_RecordedLots": 0,
+     "C_DevelopedOrPermittedUnits": 186,
+     "D_AMinusC_AvailablePipeline": 214,
+     "LabelText": "Westridge"
+    }
+   ]
+  },
+  "L-004": {
+   "name": "Lake Linganore Creekside (Hamptons East)",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "Subdivision": "Hamptons East (Creekside)",
+     "SUBDIVID": "S-829N",
+     "Planning_Region": "NM",
+     "Municipality": "N",
+     "A_ApprovedUnits": 435,
+     "B_RecordedLots": 0,
+     "C_DevelopedOrPermittedUnits": 13,
+     "D_AMinusC_AvailablePipeline": 422,
+     "LabelText": "Hamptons East"
+    }
+   ]
+  },
+  "L-005": {
+   "name": "Quail Run",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 110,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 110,
+     "Label": "62",
+     "LabelInt": 62,
+     "Municipality": "Y",
+     "Planning_Region": "MI",
+     "SUBDIVID": "MUN-MY3",
+     "Subdivision": "Quail Run                        "
+    }
+   ]
+  },
+  "L-006": {
+   "name": "Summervale (Summers Farm)",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 296,
+     "C_DevelopedOrPermittedUnits": 34,
+     "D_AMinusC_AvailablePipeline": 233,
+     "Label": "28",
+     "LabelInt": 28,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR30",
+     "Subdivision": "Summers Farm"
+    }
+   ]
+  },
+  "L-008": {
+   "name": "Tuscarora Creek East",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 847,
+     "C_DevelopedOrPermittedUnits": 813,
+     "D_AMinusC_AvailablePipeline": 34,
+     "Label": "31",
+     "LabelInt": 31,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR36",
+     "Subdivision": "Tuscarora Creek"
+    }
+   ]
+  },
+  "L-009": {
+   "name": "The Enclave at Carrollton Manor",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 39,
+     "C_DevelopedOrPermittedUnits": 25,
+     "D_AMinusC_AvailablePipeline": 14,
+     "Label": "89",
+     "LabelInt": 89,
+     "Municipality": "N",
+     "Planning_Region": "AD",
+     "SUBDIVID": "S-1153",
+     "Subdivision": "Carroll Manor PUD"
+    }
+   ]
+  },
+  "L-010": {
+   "name": "Brunswick Crossing",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 1423,
+     "C_DevelopedOrPermittedUnits": 1335,
+     "D_AMinusC_AvailablePipeline": 76,
+     "Label": "55",
+     "LabelInt": 55,
+     "Municipality": "Y",
+     "Planning_Region": "BR",
+     "SUBDIVID": "MUN-BR1",
+     "Subdivision": "Brunswick Crossing"
+    }
+   ]
+  },
+  "L-011": {
+   "name": "Cherry Run (Casey PUD)",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 800,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 800,
+     "Label": "90",
+     "LabelInt": 90,
+     "Municipality": "N",
+     "Planning_Region": "NM",
+     "SUBDIVID": "S-1167",
+     "Subdivision": "Casey PUD (Cherry Run)"
+    }
+   ]
+  },
+  "L-012": {
+   "name": "Gordon Mill (Blentlinger PUD)",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 610,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 610,
+     "Label": "88",
+     "LabelInt": 88,
+     "Municipality": "N",
+     "Planning_Region": "NM",
+     "SUBDIVID": "R-1403",
+     "Subdivision": "Gordon Mill"
+    }
+   ]
+  },
+  "L-013": {
+   "name": "Calumet",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 925,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 925,
+     "Label": "65",
+     "LabelInt": 65,
+     "Municipality": "Y",
+     "Planning_Region": "NM",
+     "SUBDIVID": "MUN-NM1",
+     "Subdivision": "Calumet"
+    }
+   ]
+  },
+  "L-014": {
+   "name": "Lake Linganore Alpine",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "Subdivision": "Alpine",
+     "SUBDIVID": "S-829I",
+     "Planning_Region": "NM",
+     "Municipality": "N",
+     "A_ApprovedUnits": 83,
+     "B_RecordedLots": 0,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 83,
+     "LabelText": "Alpine"
+    }
+   ]
+  },
+  "L-015": {
+   "name": "The Ridges at Long Branch",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 43,
+     "C_DevelopedOrPermittedUnits": 1,
+     "D_AMinusC_AvailablePipeline": 42,
+     "Label": "107",
+     "LabelInt": 107,
+     "Municipality": "N",
+     "Planning_Region": "NM",
+     "SUBDIVID": "S-1169",
+     "Subdivision": "Ridges at Long Branch (Ratley)"
+    }
+   ]
+  },
+  "L-016": {
+   "name": "Winpenny Tell annexation",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 316,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 316,
+     "Label": "34",
+     "LabelInt": 34,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR42",
+     "Subdivision": "Winpenny Tell*"
+    }
+   ]
+  },
+  "L-017": {
+   "name": "Christoff annexation",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 228,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 228,
+     "Label": "14",
+     "LabelInt": 14,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR14",
+     "Subdivision": "Christoff Annexation*"
+    }
+   ]
+  },
+  "L-018": {
+   "name": "Mayne Property",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 193,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 193,
+     "Label": "103",
+     "LabelInt": 103,
+     "Municipality": "N",
+     "Planning_Region": "WA",
+     "SUBDIVID": "S-1157",
+     "Subdivision": "Mayne Property"
+    }
+   ]
+  },
+  "L-019": {
+   "name": "Mill Creek",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 141,
+     "C_DevelopedOrPermittedUnits": 6,
+     "D_AMinusC_AvailablePipeline": 135,
+     "Label": "104",
+     "LabelInt": 104,
+     "Municipality": "N",
+     "Planning_Region": "WA",
+     "SUBDIVID": "S-1123",
+     "Subdivision": "Mill Creek"
+    }
+   ]
+  },
+  "L-020": {
+   "name": "Daysville Glen PUD",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 95,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 95,
+     "Label": "92",
+     "LabelInt": 92,
+     "Municipality": "N",
+     "Planning_Region": "WA",
+     "SUBDIVID": "R-1404",
+     "Subdivision": "Daysville Glen PUD*"
+    }
+   ]
+  },
+  "L-021": {
+   "name": "Rock Hill",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 56,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 56,
+     "Label": "26",
+     "LabelInt": 26,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR29",
+     "Subdivision": "Rock Hill"
+    }
+   ]
+  },
+  "L-022": {
+   "name": "Birdseye",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 41,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 41,
+     "Label": "42",
+     "LabelInt": 42,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR8",
+     "Subdivision": "Birdseye"
+    }
+   ]
+  },
+  "L-023": {
+   "name": "Bowers",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 18,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 18,
+     "Label": "43",
+     "LabelInt": 43,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR10",
+     "Subdivision": "Bowers"
+    }
+   ]
+  },
+  "L-024": {
+   "name": "Homewood",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 306,
+     "C_DevelopedOrPermittedUnits": 254,
+     "D_AMinusC_AvailablePipeline": 52,
+     "Label": "46",
+     "LabelInt": 46,
+     "Municipality": "Y",
+     "Planning_Region": "FR",
+     "SUBDIVID": "MUN-FR22",
+     "Subdivision": "Homewood"
+    }
+   ]
+  },
+  "L-026": {
+   "name": "Mechanicstown",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 31,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 31,
+     "Label": "72",
+     "LabelInt": 72,
+     "Municipality": "Y",
+     "Planning_Region": "TH",
+     "SUBDIVID": "MUN-TH2",
+     "Subdivision": "Mechanicstown"
+    }
+   ]
+  },
+  "L-027": {
+   "name": "Mountain Brooke",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 11,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 11,
+     "Label": "74",
+     "LabelInt": 74,
+     "Municipality": "Y",
+     "Planning_Region": "TH",
+     "SUBDIVID": "MUN-TH4",
+     "Subdivision": "Mountain Brooke"
+    }
+   ]
+  },
+  "L-029": {
+   "name": "Emmit Ridge II",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 48,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 48,
+     "Label": "58",
+     "LabelInt": 58,
+     "Municipality": "Y",
+     "Planning_Region": "TH",
+     "SUBDIVID": "MUN-EM3",
+     "Subdivision": "Emmit Ridge II"
+    }
+   ]
+  },
+  "L-030": {
+   "name": "Longview Estates",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 6,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 6,
+     "Label": "86",
+     "LabelInt": 86,
+     "Municipality": "N",
+     "Planning_Region": "NM",
+     "SUBDIVID": "S-084",
+     "Subdivision": "Longview"
+    }
+   ]
+  },
+  "L-031": {
+   "name": "Enclave at Clover Hill Phase 2",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 6,
+     "C_DevelopedOrPermittedUnits": 1,
+     "D_AMinusC_AvailablePipeline": 5,
+     "Label": "112",
+     "LabelInt": 112,
+     "Municipality": "N",
+     "Planning_Region": "FR",
+     "SUBDIVID": "S-1173",
+     "Subdivision": "Enclave at Clover Hill"
+    }
+   ]
+  },
+  "L-032": {
+   "name": "Daisey's Ridge",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 5,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 5,
+     "Label": "118",
+     "LabelInt": 118,
+     "Municipality": "N",
+     "Planning_Region": "NM",
+     "SUBDIVID": "M-3282",
+     "Subdivision": "Daisey's Ridge"
+    }
+   ]
+  },
+  "L-039": {
+   "name": "Meadowridge Knoll Section II",
+   "how": "name",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "A_ApprovedUnits": 5,
+     "C_DevelopedOrPermittedUnits": 1,
+     "D_AMinusC_AvailablePipeline": 4,
+     "Label": "61",
+     "LabelInt": 61,
+     "Municipality": "Y",
+     "Planning_Region": "MY",
+     "SUBDIVID": "MUN-MY2",
+     "Subdivision": "Meadowridge Knoll Section II"
+    }
+   ]
+  }
+ },
+ "summary": {
+  "leads": 53,
+  "listings": 15,
+  "located": 63,
+  "exact": 51,
+  "approximate": 12,
+  "notLocated": [
+   "Grossnickle Construction",
+   "Caruso Homes",
+   "Keystone Custom Homes (On Your Lot)",
+   "Admar Custom Homes",
+   "Laine Street Homes"
+  ],
+  "withTerrain": 51,
+  "withTiming": 29,
+  "withPrice": 25,
+  "byPrecision": {
+   "County pipeline map": 30,
+   "Street (approximate)": 6,
+   "Town center (approximate)": 6,
+   "Parcel record": 6,
+   "Street address": 12,
+   "No location (builder)": 5,
+   "Community location (lot not pinpointed)": 3
+  }
+ }
+}
