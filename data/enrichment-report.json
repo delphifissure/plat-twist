@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T20:47:34.808Z",
+ "ranAt": "2026-12-01T21:22:39.435Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -422,7 +422,7 @@
   "FL-005": "7155 Metacomet Rd, Frederick, MD 21701: Street address via OpenStreetMap Nominatim: 7155 Metacomet Rd, Frederick, MD 21701",
   "FL-006": "2721 Pavilion Ln, Adamstown, MD 21710: Street (approximate) via OpenStreetMap Nominatim: 2721 Pavilion Ln, Adamstown, MD 21710",
   "FL-007": "10242 Daysville Rd, Walkersville, MD 21793: Street address via US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
-  "FL-008": "Daysville Rd, Walkersville, MD 21793: Community location (lot not pinpointed) via Placed at its community: Daysville View Estates",
+  "FL-008": "Daysville Rd, Walkersville, MD 21793: Street (approximate) via OpenStreetMap Nominatim: Daysville Rd, Walkersville, MD 21793",
   "FL-009": "3 Stroup Ct, Myersville, MD 21773: Community location (lot not pinpointed) via Placed at its community: Meadowridge Knoll Section II",
   "FL-010": "12417 Pleasant Walk Rd, Myersville, MD 21773: Street address via US Census geocoder (position along the street, not the house site): 12417 Pleasant Walk Rd, Myersville, MD 21773",
   "FL-011": "0 Mountain Church Rd, Middletown, MD 21769: Town center (approximate) via Placed at its community: 0 Mountain Church Rd",
@@ -1045,8 +1045,8 @@
   "leads": 53,
   "listings": 15,
   "located": 63,
-  "exact": 53,
-  "approximate": 10,
+  "exact": 52,
+  "approximate": 11,
   "notLocated": [
    "Grossnickle Construction",
    "Caruso Homes",
@@ -1054,7 +1054,7 @@
    "Admar Custom Homes",
    "Laine Street Homes"
   ],
-  "withTerrain": 53,
+  "withTerrain": 52,
   "withTiming": 29,
   "withPrice": 25,
   "byPrecision": {
@@ -1062,9 +1062,9 @@
    "Town center (approximate)": 5,
    "Parcel record": 6,
    "Street address": 12,
-   "Street (approximate)": 5,
+   "Street (approximate)": 6,
    "No location (builder)": 5,
-   "Community location (lot not pinpointed)": 3
+   "Community location (lot not pinpointed)": 2
   }
  }
 }
