@@ -7,7 +7,7 @@ const D2R = Math.PI / 180;
 const ahead = (lat: number, lon: number, az: number, m: number): [number, number] =>
   [lon + (m * Math.sin(az * D2R)) / (111320 * Math.cos(lat * D2R)), lat + (m * Math.cos(az * D2R)) / 111320];
 
-// A 3D look from the house site. Ground shape comes from AWS Terrain Tiles and the picture from USGS aerial imagery.
+// A 3D look from the house site. Ground shape comes from AWS Terrain Tiles. The picture is Maryland six-inch aerial imagery over USGS imagery.
 export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Props) {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<any>(null);
@@ -38,9 +38,11 @@ export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Pro
             version: 8,
             sources: {
               imagery: { type: 'raster', tiles: ['https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}'], tileSize: 256, maxzoom: 16, attribution: 'Imagery: USGS The National Map. Terrain: AWS Terrain Tiles (USGS 3DEP).' },
-              dem: { type: 'raster-dem', tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'], encoding: 'terrarium', tileSize: 256, maxzoom: 14 },
+              // Maryland's six-inch aerial photos, much sharper than the national imagery. Drawn on top once zoomed in.
+              sharp: { type: 'raster', tiles: ['https://mdgeodata.md.gov/imagery/rest/services/SixInch/SixInchImagery/ImageServer/exportImage?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=512,512&format=jpg&f=image'], tileSize: 512, minzoom: 14, maxzoom: 20, attribution: 'Six-inch imagery: Maryland iMAP.' },
+              dem: { type: 'raster-dem', tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'], encoding: 'terrarium', tileSize: 256, maxzoom: 15 },
             },
-            layers: [{ id: 'imagery', type: 'raster', source: 'imagery' }],
+            layers: [{ id: 'imagery', type: 'raster', source: 'imagery' }, { id: 'sharp', type: 'raster', source: 'sharp', minzoom: 14 }],
             terrain: { source: 'dem', exaggeration: 1 },
             sky: { 'sky-color': '#a9c9e8', 'horizon-color': '#e6eef5', 'fog-color': '#e6eef5', 'fog-ground-blend': 0.6, 'horizon-fog-blend': 0.6, 'sky-horizon-blend': 0.7, 'atmosphere-blend': 0.6 },
           } as any,
