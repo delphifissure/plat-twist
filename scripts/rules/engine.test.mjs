@@ -1,7 +1,7 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { createEngine, newState } from './engine.mjs';
 
-const LH = ['Lead ID', 'Name', 'Status', 'Kind', 'Area', 'Builder', 'Builder website', 'Price and stage', 'Views', 'Source', 'Stage', 'Stage date', 'County file and plan numbers', 'Tax account IDs', 'Latitude', 'Longitude', 'Approved units', 'Built or permitted', 'Landowner or developer', 'Last checked', 'Location query', 'Pipeline match', 'Town', 'Price low', 'Price high', 'Conflicts', 'Next check'];
+const LH = ['Lead ID', 'Name', 'Status', 'Kind', 'Area', 'Builder', 'Builder website', 'Price and stage', 'Views', 'Source', 'Stage', 'Stage date', 'County file and plan numbers', 'Tax account IDs', 'Latitude', 'Longitude', 'Approved units', 'Built or permitted', 'Landowner or developer', 'Likely builder', 'Likely builder confidence', 'Likely builder basis', 'Last checked', 'Location query', 'Pipeline match', 'Town', 'Price low', 'Price high', 'Conflicts', 'Next check'];
 const FH = ['Listing ID', 'Subdivision or lead', 'Address', 'Status', 'Confidence', 'Listed price', 'Price covers', 'Tax account ID', 'Sources', 'Last updated', 'Conflicts', 'Next check'];
 const PH = ['Builder', 'Community', 'Lead name', 'Plan', 'Home type', 'Sq ft', 'From price', 'Source', 'Checked'];
 const row = (h, o) => Object.fromEntries(h.map(k => [k, o[k] ?? '']));
@@ -106,6 +106,15 @@ test('due lists rows whose next check has come, and a check with nothing new mov
   w.engine.apply([{ kind: 'place', id: 'L-002', source: zillow() }, { kind: 'listing', id: 'FL-001', found: true, source: zillow() }]); w.engine.sweep();
   assert.deepEqual(w.engine.due().check.map(x => x.id), ['L-001']); assert.equal(w.leads.rows[1]['Next check'], '2026-12-02');
 });
+test('sweep records a company owner and guesses the builder from the developer\'s other places', () => {
+  const w = world(); w.leads.rows[1].Builder = 'NVHomes and Ryan Homes';
+  const own = { entity: 'Elm Street Communities Inc', role: 'developer', builder: '', basis: 'the parcel record is addressed in care of Elm Street Communities Inc', saleDate: '2026-02-10', salePrice: 11330000 };
+  const e = createEngine({ ...w, settings, today: '2026-12-01', enriched: { 'L-001': { ownership: own }, 'L-002': { ownership: { ...own, saleDate: null, salePrice: null } } } }); const out = e.sweep();
+  assert.match(w.leads.rows[0]['Landowner or developer'], /^Elm Street Communities Inc \(developer\).*2026-02-10 for \$11,330,000\.$/);
+  assert.equal(w.leads.rows[0]['Likely builder'], 'NVHomes or Ryan Homes'); assert.equal(w.leads.rows[0]['Likely builder confidence'], 'Medium'); assert.equal(w.leads.rows[1]['Likely builder'], '');
+  assert.equal(out.events.length, 0); const n = out.changes.length; e.sweep(); assert.equal(out.changes.length, n); // a second sweep changes nothing
+});
+test('a parcel with no company owner sets nothing', () => { const w = world(); createEngine({ ...w, settings, today: '2026-12-01', enriched: { 'L-001': { ownership: { saleDate: '2021-01-01', salePrice: 5 } } } }).sweep(); assert.equal(w.leads.rows[0]['Landowner or developer'], ''); });
 test('the weekly and monthly search lists come due and are marked done', () => {
   const w = world(); assert.deepEqual(w.engine.due().discover.map(d => d.list), ['weekly', 'monthly']);
   w.engine.markDone(['weekly']); assert.deepEqual(w.engine.due().discover.map(d => d.list), ['monthly']);

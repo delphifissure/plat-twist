@@ -14,6 +14,7 @@ import { parseCsv } from './lib/csv.mjs';
 import { fitScore } from './rules/fit.mjs';
 import { worthAlert } from './rules/alert.mjs';
 import { pinMove } from './rules/believable.mjs';
+import { mailKey, careOfCompany, findEntity } from './rules/builder.mjs';
 import { TileDem, Mask, ringMetrics, slopeAt, viewshed, horizon, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -135,7 +136,10 @@ async function parcelByAccount(acct) {
         const f = j.features[0]; const a = f.attributes || {};
         parcelFields = parcelFields || Object.keys(a);
         const c = centroid(f.geometry); if (!c) continue;
-        return { lat: c[0], lon: c[1], acres: Number(a.ACRES) || null, address: [a.ADDRESS, a.CITY].filter(Boolean).join(', ') || null, landUse: a.DESCLU || a.LU || null };
+        const d = String(a.TRADATE || ''); const mail = [a.OWNADD1, a.OWNADD2];
+        // The owner's mailing address is used here to recognise companies and is never written to a file as it stands.
+        return { lat: c[0], lon: c[1], acres: Number(a.ACRES) || null, address: [a.ADDRESS, a.CITY].filter(Boolean).join(', ') || null, landUse: a.DESCLU || a.LU || null,
+          own: { account: acct, company: careOfCompany(mail), key: mailKey(mail, a.OWNERZIP), saleDate: /^\d{8}$/.test(d) && d > '19000101' ? `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6)}` : null, salePrice: Number(a.CONSIDR1) > 0 ? Number(a.CONSIDR1) : null, dataDate: a.SDATDATE || null } };
       }
     }
   }
@@ -252,17 +256,16 @@ async function main() {
     }
   } catch (e) { report.errors.push('pipeline watch: ' + e.message); }
   if (feats.length) fs.writeFileSync(path.join(ROOT, 'data/pipeline-features.json'), JSON.stringify(feats.map(f => ({ ...f, lat: round(f.lat, 5), lon: round(f.lon, 5) })), null, 1));
-  const townCount = {};
+  const townCount = {}; const owners = [];
   for (const lead of leads) {
     const id = lead['Lead ID']; const rec = { id, name: lead['Name'] }; out[id] = rec;
     if (lead['Stage'] === 'Builder only') { rec.precision = 'No location (builder)'; continue; }
     let loc = null;
     if (lead['Latitude'] && lead['Longitude']) loc = { lat: Number(lead['Latitude']), lon: Number(lead['Longitude']), precision: 'Set by hand', via: 'leads.csv' };
     if (!loc) { const m = matchPipeline(lead, feats); if (m) loc = { lat: m.lat, lon: m.lon, precision: 'County pipeline map', via: 'Frederick County Residential Development Pipeline map layer, matched by ' + m.how }; }
-    const acct = (lead['Tax account IDs'] || '').split(/[;,]/)[0].trim();
-    if (acct) {
+    for (const acct of (lead['Tax account IDs'] || '').split(/[;,]/).map(s => s.trim()).filter(Boolean).slice(0, 5)) {
       const p = await parcelByAccount(acct);
-      if (p) { rec.parcel = { acres: p.acres, address: p.address, landUse: p.landUse }; if (!loc) loc = { lat: p.lat, lon: p.lon, precision: 'Parcel record', via: 'MD iMAP Maryland Property Data, tax account ' + acct }; }
+      if (p) { owners.push({ id, ...p.own }); if (rec.parcel) continue; rec.parcel = { acres: p.acres, address: p.address, landUse: p.landUse }; if (!loc) loc = { lat: p.lat, lon: p.lon, precision: 'Parcel record', via: 'MD iMAP Maryland Property Data, tax account ' + acct }; }
     }
     if (!loc && lead['Location query']) { const g = await geocode(lead['Location query']); if (g) loc = { lat: g.lat, lon: g.lon, precision: g.precision, via: `${g.via}: ${lead['Location query']}` }; }
     if (!loc && TOWNS[lead['Town']]) {
@@ -275,6 +278,19 @@ async function main() {
     else rec.precision = 'Not located';
     report.locations[id] = `${lead['Name']}: ${rec.precision}${loc ? ' via ' + loc.via : ''}`;
   }
+  // ----- ownership, from the same MD iMAP parcel records -----
+  // A company is recognised from data/builder-entities.csv or from a "care of" line. Then every tracked parcel with the same mailing address gets the same owner.
+  const entities = parseCsv(read('data/builder-entities.csv'));
+  const learned = owners.filter(o => o.company && o.key).map(o => ({ Entity: findEntity(o, entities).entity, Role: findEntity(o, entities).role, Builder: findEntity(o, entities).builder, 'Name match': '', 'Mailing address key': o.key }));
+  for (const o of owners) {
+    const rec = out[o.id]; const sale = { saleDate: o.saleDate, salePrice: o.salePrice, account: o.account, dataDate: o.dataDate };
+    const e = findEntity(o, [...entities, ...learned]);
+    const newer = !rec.ownership || (o.saleDate || '') > (rec.ownership.saleDate || '');
+    if (e && (newer || !rec.ownership.entity)) rec.ownership = { ...sale, ...e };
+    else if (!rec.ownership) rec.ownership = sale;
+  }
+  report.steps.ownership = { parcelsRead: owners.length, withCompany: Object.values(out).filter(r => r.ownership?.entity).map(r => `${r.name}: ${r.ownership.entity}`) };
+
   // ----- locations for listings -----
   const leadByName = Object.fromEntries(leads.map(l => [l['Name'], l]));
   const findLead = sub => leadByName[sub] || leads.find(l => l['Name'].startsWith(sub) || sub.startsWith(l['Name'].split(',')[0]));

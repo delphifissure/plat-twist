@@ -116,6 +116,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
             {(p.water || p.sewer) && <tr><th>Water and sewer</th><td>{[p.water, p.sewer].filter(Boolean).join(', ')}</td></tr>}
             {p.schools && <tr><th>Schools</th><td>{p.schools}</td></tr>}
             {p.owner && <tr><th>Landowner or developer</th><td>{p.owner}</td></tr>}
+            {p.sale && <tr><th>Land last changed hands</th><td>{p.sale.date}{p.sale.price ? ` for ${money(p.sale.price)}` : ', price not recorded'}. From the MD iMAP Maryland Property Data.</td></tr>}
             {p.files && <tr><th>County file numbers</th><td>{p.files}</td></tr>}
           </tbody></table>
           {p.summary && <p>{p.summary}</p>}

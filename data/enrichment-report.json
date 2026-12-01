@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T22:56:00.738Z",
+ "ranAt": "2026-12-01T23:00:15.604Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -47,6 +47,14 @@
       "Shape.STLength()"
      ]
     }
+   ]
+  },
+  "ownership": {
+   "parcelsRead": 12,
+   "withCompany": [
+    "Lake Linganore Westridge: Elm Street Communities Inc",
+    "Lake Linganore Creekside (Hamptons East): Elm Street Communities Inc",
+    "Cherry Run (Casey PUD): Elm Street Communities Inc"
    ]
   },
   "parcelFields": [
@@ -250,7 +258,7 @@
     "status": 200,
     "type": "image/jpeg",
     "allowOrigin": "https://plat-twist.vercel.app",
-    "bytes": 7795
+    "bytes": 118949
    }
   },
   "mdServices": {
@@ -367,8 +375,8 @@
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1121425257'&outFields=*&returnGeometry=true&o",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2521425257'%20AND%20JURSCODE%20%3D%20'FRED'",
   "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
-  "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
-  "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
+  "TypeError: fetch failed for https://lidar.geodata.md.gov/imap/rest/services?f=json",
+  "TypeError: fetch failed for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
  ],
  "locations": {
   "L-001": "Rosehaven: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",

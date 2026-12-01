@@ -1,0 +1,10 @@
+Entity,Role,Builder,Name match,Mailing address key,Source,Notes
+Elm Street Communities Inc,developer,,ELM STREET,1355 BEVERLY RD|22101,"MD iMAP Maryland Property Data, tax account 09-242341|https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%3D%271109242341%27&outFields=ACCTID,OWNADD1,OWNADD2,OWNCITY,OWNERZIP,TRADATE,CONSIDR1&returnGeometry=false&f=html",The parcel record is addressed in care of this company at this office address.
+NVR Inc,builder,NVHomes or Ryan Homes,NVR,,NVR Inc|https://nvrinc.com/,"NVR says it is the parent company of Ryan Homes, NVHomes and Heartland Homes."
+Ryan Homes,builder,Ryan Homes,RYAN HOMES,,NewHomeSource|https://www.newhomesource.com/communitydetail/builder-11733/community-219016,The company name is the brand name.
+NVHomes,builder,NVHomes,NVHOMES,,Livabl|https://www.livabl.com/frederick-md/lake-linganore-westridge/house-plan--freemont,The company name is the brand name.
+D.R. Horton,builder,D.R. Horton,D R HORTON,,Trulia|https://www.trulia.com/builder-community-plan/summervale-jade-462695210,The company name is the brand name.
+K. Hovnanian,builder,K. Hovnanian,HOVNANIAN,,NewHomeSource|https://www2.newhomesource.com/community/md/adamstown/the-enclave-at-carrollton-manor-by-k-hovnanian-homes/207420,The company name is the brand name.
+DRB Homes,builder,DRB Homes,DRB,,Trulia|https://www.trulia.com/builder-community-plan/Brunswick-Crossing-New-Haven-Ii-2054421826,The company name is the brand name.
+Wormald Homes,builder,Wormald Homes,WORMALD,,NewHomeSource|https://www.newhomesource.com/basiccommunity/community-206713/rosehaven-frederick-md-21701,The company name is the brand name.
+Keystone Custom Homes,builder,Keystone Custom Homes,KEYSTONE CUSTOM,,NewHomeSource|https://www.newhomesource.com/plan/arcadia-heritage-frederick-md/2426458,The company name is the brand name.

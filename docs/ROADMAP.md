@@ -23,6 +23,8 @@ Add `scripts/apply.mjs`, which takes a JSON file of findings from the research s
 
 ## 2. Ownership and builder inference from bulk data
 
+Done 2026-12-01. The public MD iMAP data has no owner name field, so the rule works from the last sale and the owner's mailing address. See `scripts/rules/builder.mjs`. Still open: add more companies to `data/builder-entities.csv` as sources for their office addresses are found.
+
 Download owner and last-sale fields for tracked tax accounts from the MD iMAP Maryland Property Data service in `scripts/enrich.mjs`. Keep company names only. Flag a sale to a known builder or developer company. Build `data/builder-entities.csv` mapping company names to builders. Use it to set "Likely builder" with a stated basis and confidence.
 
 ## 3. Calibrate timing

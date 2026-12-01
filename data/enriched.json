@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T22:56:00.738Z",
+ "generatedAt": "2026-12-01T23:00:15.604Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -1316,6 +1316,16 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-829W;Westridge|13-301247|7325 Dolomite Rd, Frederick, MD 21701|Lake Linganore",
+   "ownership": {
+    "saleDate": "2024-02-05",
+    "salePrice": null,
+    "account": "13-301247",
+    "dataDate": "2026AUG",
+    "entity": "Elm Street Communities Inc",
+    "role": "developer",
+    "builder": "",
+    "basis": "the owner's mailing address on the parcel record is the office of Elm Street Communities Inc"
+   },
    "terrain": {
     "elevFt": 487,
     "heightAboveFt": 46,
@@ -1977,6 +1987,16 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
    "locKey": "||Hamptons East;Creekside|27-591657||Lake Linganore",
+   "ownership": {
+    "saleDate": null,
+    "salePrice": null,
+    "account": "27-591657",
+    "dataDate": "2026AUG",
+    "entity": "Elm Street Communities Inc",
+    "role": "developer",
+    "builder": "",
+    "basis": "the owner's mailing address on the parcel record is the office of Elm Street Communities Inc"
+   },
    "terrain": {
     "elevFt": 417,
     "heightAboveFt": -35,
@@ -6557,6 +6577,16 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-1167;Casey;Cherry Run|09-242341|6102 Green Valley Rd, New Market, MD 21774|New Market",
+   "ownership": {
+    "saleDate": "2026-02-10",
+    "salePrice": 11330000,
+    "account": "09-242341",
+    "dataDate": "2026AUG",
+    "entity": "Elm Street Communities Inc",
+    "role": "developer",
+    "builder": "",
+    "basis": "the parcel record is addressed in care of Elm Street Communities Inc"
+   },
    "terrain": {
     "elevFt": 406,
     "heightAboveFt": -22,
@@ -7232,6 +7262,12 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
    "locKey": "||S-1170;Blentlinger;Gordon Mill|09-223576||New Market",
+   "ownership": {
+    "saleDate": "2018-06-06",
+    "salePrice": 5545000,
+    "account": "09-223576",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 442,
     "heightAboveFt": 5,
@@ -9253,6 +9289,12 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-1169;Ratley;Long Branch|09-221395|Quinn Rd, Monrovia, MD|New Market",
+   "ownership": {
+    "saleDate": "2018-09-25",
+    "salePrice": 850000,
+    "account": "09-221395",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 427,
     "heightAboveFt": 9,
@@ -18672,6 +18714,12 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-084;Longview|09-230270||New Market",
+   "ownership": {
+    "saleDate": "2008-01-07",
+    "salePrice": 300000,
+    "account": "09-230270",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 505,
     "heightAboveFt": 18,
@@ -20708,6 +20756,12 @@
    "precision": "Parcel record",
    "locatedBy": "MD iMAP Maryland Property Data, tax account 16-349038",
    "locKey": "|||16-349038|10865 Pleasant Walk Rd, Myersville, MD 21773|Myersville",
+   "ownership": {
+    "saleDate": "2021-11-10",
+    "salePrice": 427000,
+    "account": "16-349038",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 951,
     "heightAboveFt": -38,
@@ -21389,6 +21443,12 @@
    "precision": "Parcel record",
    "locatedBy": "MD iMAP Maryland Property Data, tax account 06-178502",
    "locKey": "|||06-178502|10630 Church Hill Rd, Myersville, MD 21773|Myersville",
+   "ownership": {
+    "saleDate": "2025-07-22",
+    "salePrice": 900000,
+    "account": "06-178502",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 1077,
     "heightAboveFt": 20,
@@ -22077,6 +22137,12 @@
    "precision": "Parcel record",
    "locatedBy": "MD iMAP Maryland Property Data, tax account 13-300895",
    "locKey": "|||13-300895|11201 Old Annapolis Rd, Frederick, MD 21701|",
+   "ownership": {
+    "saleDate": "2021-05-12",
+    "salePrice": 2500000,
+    "account": "13-300895",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 462,
     "heightAboveFt": 39,
@@ -22758,6 +22824,12 @@
    "precision": "Parcel record",
    "locatedBy": "MD iMAP Maryland Property Data, tax account 17-366947",
    "locKey": "|||17-366947||",
+   "ownership": {
+    "saleDate": "2021-09-01",
+    "salePrice": 2210000,
+    "account": "17-366947",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 595,
     "heightAboveFt": -2,
@@ -23440,6 +23512,12 @@
    "precision": "Parcel record",
    "locatedBy": "MD iMAP Maryland Property Data, tax account 18-379635",
    "locKey": "|||18-379635||",
+   "ownership": {
+    "saleDate": "2013-01-08",
+    "salePrice": null,
+    "account": "18-379635",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 615,
     "heightAboveFt": 12,
@@ -24113,6 +24191,12 @@
    "precision": "Parcel record",
    "locatedBy": "MD iMAP Maryland Property Data, tax account 19-390888",
    "locKey": "|||19-390888||",
+   "ownership": {
+    "saleDate": "2023-06-29",
+    "salePrice": null,
+    "account": "19-390888",
+    "dataDate": "2026AUG"
+   },
    "terrain": {
     "elevFt": 552,
     "heightAboveFt": -23,

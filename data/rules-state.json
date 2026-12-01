@@ -1,5 +1,27 @@
 {
- "prov": {},
+ "prov": {
+  "L-003": {
+   "Landowner or developer": {
+    "kind": "county",
+    "date": "2026-12-01",
+    "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0"
+   }
+  },
+  "L-004": {
+   "Landowner or developer": {
+    "kind": "county",
+    "date": "2026-12-01",
+    "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0"
+   }
+  },
+  "L-011": {
+   "Landowner or developer": {
+    "kind": "county",
+    "date": "2026-12-01",
+    "url": "https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0"
+   }
+  }
+ },
  "misses": {},
  "missDate": {},
  "held": {},

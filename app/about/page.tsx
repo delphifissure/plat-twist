@@ -67,6 +67,10 @@ export default function About() {
         <li><b>Alerts.</b> Raised when the fit score is at least {settings.alerts.minFit} and sales open, a builder is named or a price drops. A new place also needs a view score of at least {settings.alerts.highViewScore}.</li>
       </ul>
 
+      <h2>Who owns the land</h2>
+      <p>For places with a tax account number, the service reads the parcel record in the MD iMAP Maryland Property Data. That public data has no owner name. It has the last sale date and price and the owner's mailing address. The mailing address is used only to recognise companies, from a short sourced list in <code>data/builder-entities.csv</code> or from a "care of" company on the record. Names and addresses of private people are never kept.</p>
+      <p>When the land belongs to a builder, that builder is shown as the likely builder with high confidence. When it belongs to a developer, the likely builders are the ones selling at that developer's other tracked places, with medium confidence. The place page states the basis each time.</p>
+
       <h2>How timing is estimated</h2>
       <p>Each stage has a rule of thumb for the months until first home sales, counted from the stage date. These are starting guesses and have not been checked against how long past Frederick County projects took.</p>
       <table className="kv"><tbody>{Object.entries(lag).map(([k, v]) => <tr key={k}><th>{k}</th><td>{v[0]} to {v[1]} months</td></tr>)}</tbody></table>

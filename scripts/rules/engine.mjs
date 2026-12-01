@@ -9,9 +9,11 @@ import { priceChange, confirmHeld } from './believable.mjs';
 import { nextCheck, isDue, checkEveryDays } from './schedule.mjs';
 import { isCompanyName } from './names.mjs';
 import { fileNumbers, isBlank, isDate, squash } from './text.mjs';
+import { inferBuilder, moreConfident } from './builder.mjs';
 
 const RULE_SOURCE = 'Plat Twist rules|https://github.com/delphifissure/plat-twist/tree/main/scripts/rules';
 const PIPELINE_SOURCE = 'Frederick County pipeline map|https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/ResidentialDevelopmentPipeline/MapServer';
+const PARCEL_SOURCE = 'MD iMAP Maryland Property Data|https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0';
 const T = {
   place: { file: 'leads', idCol: 'Lead ID', prefix: 'L-', nameCol: 'Name', stamp: 'Last checked', stageCol: 'Stage', sourceCol: 'Source' },
   listing: { file: 'listings', idCol: 'Listing ID', prefix: 'FL-', nameCol: 'Address', stamp: 'Last updated', stageCol: 'Status', sourceCol: 'Sources' },
@@ -252,6 +254,22 @@ export function createEngine({ leads, listings, plans, state, settings, enriched
         alerts.splice(i, 1); // a count change on a project that is not tracked needs no action
       } else if (/^Project removed/.test(a.kind) && !row) alerts.splice(i, 1);
       else if (/^New project/.test(a.kind) && (row || state.skipped.some(s => s.files.includes(squash(a.id || '-'))))) alerts.splice(i, 1);
+    }
+    // Ownership read from parcel records by scripts/enrich.mjs. Company names only.
+    const owned = leads.rows.map(r => ({ r, own: enriched[r['Lead ID']]?.ownership })).filter(x => x.own?.entity);
+    for (const { r, own } of owned) {
+      const id = r['Lead ID']; const src = { kind: 'county', date: today, link: PARCEL_SOURCE, url: PARCEL_SOURCE.split('|')[1] };
+      const sale = own.saleDate ? ` The parcel last changed hands on ${own.saleDate}${own.salePrice ? ' for $' + own.salePrice.toLocaleString('en-US') : ''}.` : '';
+      const role = own.role === 'builder' ? 'builder' : own.role === 'developer' ? 'developer' : 'company';
+      if (!String(r['Landowner or developer']).startsWith(own.entity) && setFact('place', r, 'Landowner or developer', `${own.entity} (${role}). In the MD iMAP property data, ${own.basis}.${sale}`, src)) touchEvidence(id, own.saleDate && own.saleDate > (state.lastEvidence[id] || '') ? own.saleDate : state.lastEvidence[id] || today);
+      if (!isBlank(r['Builder'])) continue;
+      const peers = owned.filter(x => x.r !== r && x.own.entity === own.entity && !isBlank(x.r['Builder'])).map(x => ({ name: x.r['Name'], builder: x.r['Builder'] }));
+      const guess = inferBuilder(own, peers);
+      if (!guess || guess.name === r['Likely builder'] || !(isBlank(r['Likely builder']) || moreConfident(guess.confidence, r['Likely builder confidence']))) continue;
+      log(id, r['Name'], 'Likely builder', r['Likely builder'], `${guess.name} (${guess.confidence.toLowerCase()} confidence)`, PARCEL_SOURCE);
+      Object.assign(r, { 'Likely builder': guess.name, 'Likely builder confidence': guess.confidence, 'Likely builder basis': guess.basis });
+      if (guess.confidence === 'High') out.events.push({ date: today, id, type: 'builder named', detail: `The land is held by ${own.entity}, which builds as ${guess.name}.` });
+      out.notes.push(`${id} ${r['Name']}: likely builder ${guess.name}, ${guess.confidence.toLowerCase()} confidence.`);
     }
     for (const r of leads.rows) {
       const id = r['Lead ID']; if (r['Stage'] === 'Builder only') { r['Next check'] = ''; continue; }
