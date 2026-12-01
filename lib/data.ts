@@ -32,7 +32,7 @@ export function loadData() {
   const E = (id: string) => enriched.places?.[id] ?? {};
   const listedSubs = new Set(listings.map(l => l['Subdivision or lead']));
   const places: Place[] = []; const builders: Builder[] = [];
-  const blank = { leadId: '', leadName: '', lot: '', plan: '', sqft: null, planBase: null, acres: null, water: '', sewer: '', schools: '', listingViewType: '', listingViewFeature: '' };
+  const blank = { likelyBuilder: null, nearbyBuilders: [] as { builder: string; community: string; miles: number }[], leadId: '', leadName: '', lot: '', plan: '', sqft: null, planBase: null, acres: null, water: '', sewer: '', schools: '', listingViewType: '', listingViewFeature: '' };
   for (const l of leads) {
     if (l['Stage'] === 'Builder only') { builders.push({ name: l['Name'], area: l['Area'], links: links(l['Builder website']), contact: l['Sales contact'], summary: l['Price and stage'], nextStep: l['Next step'] }); continue; }
     if (l['Kind'] === 'Lot for sale' && listedSubs.has(l['Name'].split(',')[0])) continue; // shown as its listing instead
@@ -47,6 +47,7 @@ export function loadData() {
       priceModel: low ? null : e.price ?? null, timing: e.timing ?? null,
       lat: e.lat ?? null, lon: e.lon ?? null, precision: e.precision ?? 'Not located yet', locatedBy: e.locatedBy ?? '', approx: /approximate/i.test(e.precision ?? ''),
       terrain: e.terrain ?? null, parcelAcres: e.parcel?.acres ?? null,
+      likelyBuilder: l['Likely builder'] ? { name: l['Likely builder'], confidence: l['Likely builder confidence'], basis: l['Likely builder basis'] } : null,
     });
   }
   const leadByName = (sub: string) => leads.find(l => l['Name'] === sub) ?? leads.find(l => l['Name'].startsWith(sub) || sub.startsWith(l['Name'].split(',')[0]));
@@ -59,10 +60,16 @@ export function loadData() {
       sources: links(f['Sources']), files: '', owner: '', lastChecked: f['Last updated'], approved: null, built: null, sfLeft: null,
       price: num(f['Listed price']), priceHigh: null, priceKind: num(f['Listed price']) ? 'listed' : null, priceCovers: f['Price covers'], priceModel: null, timing: null,
       lat: e.lat ?? null, lon: e.lon ?? null, precision: e.precision ?? 'Not located yet', locatedBy: e.locatedBy ?? '', approx: /approximate|not pinpointed/i.test(e.precision ?? ''),
-      terrain: e.terrain ?? null, parcelAcres: null,
+      terrain: e.terrain ?? null, parcelAcres: null, likelyBuilder: null, nearbyBuilders: [],
       leadId: lead && !(lead['Kind'] === 'Lot for sale') ? lead['Lead ID'] : '', leadName: f['Subdivision or lead'], lot: f['Lot or homesite'], plan: f['Plan name'], sqft: num(f['Home sq ft']), planBase: num(f['Plan base price']),
       acres: num(f['Lot acres']), water: f['Water'], sewer: f['Sewer'], schools: f['Schools (elementary, middle, high)'], listingViewType: f['View type'], listingViewFeature: f['View feature'],
     });
+  }
+  // For communities with no builder named, list the builders selling at the nearest communities. Evidence only.
+  const sellers = places.filter(x => x.kind === 'community' && x.group === 'market' && x.lat != null && !x.approx && x.builder && !/^Not |^Your/.test(x.builder));
+  for (const p of places) {
+    if (p.kind !== 'community' || p.lat == null || !/^Not /.test(p.builder) || p.group === 'market' || p.group === 'soldout') continue;
+    p.nearbyBuilders = sellers.map(s => ({ builder: s.builder, community: s.name, miles: Math.round(Math.hypot((s.lat! - p.lat!) * 69, (s.lon! - p.lon!) * 53.4) * 10) / 10 })).filter(s => s.miles <= 6).sort((a, b) => a.miles - b.miles).slice(0, 3);
   }
   const plans: Plan[] = parseCsv(file('plans.csv')).map(r => ({ builder: r['Builder'], community: r['Community'], leadName: r['Lead name'], plan: r['Plan'], type: r['Home type'], beds: num(r['Beds']), baths: num(r['Baths']), garage: num(r['Garage']), sqft: num(r['Sq ft']), price: num(r['From price']), tour: r['3D tour listed'] === 'Yes', source: links(r['Source'])[0] ?? null }));
   cache = { places, builders, plans, generatedAt: enriched.generatedAt ?? null, settings };
@@ -75,6 +82,10 @@ export function plansFor(p: Place): { title: string; note: string; plans: Plan[]
   const leadName = p.kind === 'community' ? p.name : (places.find(x => x.id === p.leadId)?.name ?? p.leadName);
   const own = plans.filter(pl => pl.leadName === leadName);
   if (own.length) return [{ title: `Plans offered at ${leadName}`, note: 'Published plans with starting prices. Lot premiums and options are extra.', plans: own }];
+  if (p.likelyBuilder) {
+    const lb = plans.filter(pl => p.likelyBuilder!.name.includes(pl.builder));
+    if (lb.length) return [{ title: `Plans from the likely builders: ${p.likelyBuilder.name}`, note: `No builder is announced here. ${p.likelyBuilder.basis} These are their current plans at ${[...new Set(lb.map(s => s.community))].join(' and ')}.`, plans: lb }];
+  }
   const known = p.builder && !/^Not |^Your/.test(p.builder);
   if (known) {
     const same = plans.filter(pl => p.builder.includes(pl.builder));

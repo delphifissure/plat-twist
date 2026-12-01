@@ -93,6 +93,8 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
             {p.approved != null && <tr><th>Approved homes</th><td>{p.approved}{p.built != null ? `, ${p.built} built or permitted` : ''}</td></tr>}
             {p.sfLeft != null && <tr><th>Single-family left</th><td>{p.sfLeft}</td></tr>}
             <tr><th>Builder</th><td>{/^Not (found|announced)$/.test(p.builder) || !p.builder ? 'Not announced or not found' : p.builder}{p.builderBasis && p.builder ? ` (${p.builderBasis.toLowerCase()})` : ''}</td></tr>
+            {p.likelyBuilder && <tr><th>Likely builder</th><td>{p.likelyBuilder.name} ({p.likelyBuilder.confidence.toLowerCase()} confidence). {p.likelyBuilder.basis}</td></tr>}
+            {!p.likelyBuilder && p.nearbyBuilders.length > 0 && <tr><th>Builders selling nearby</th><td>{p.nearbyBuilders.map(n => `${n.builder} at ${n.community}, ${n.miles} mi`).join('. ')}. No public record names a builder for this site, so this is context and not a prediction.</td></tr>}
             {p.plan && <tr><th>Plan</th><td>{p.plan}{p.planBase ? `, base ${money(p.planBase)}` : ''}</td></tr>}
             {p.sqft && <tr><th>Size</th><td>{p.sqft.toLocaleString()} sq ft</td></tr>}
             {(p.acres ?? p.parcelAcres) && <tr><th>{p.acres ? 'Lot' : 'Parcel on record'}</th><td>{p.acres ?? p.parcelAcres} acres</td></tr>}
