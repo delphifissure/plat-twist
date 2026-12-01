@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T20:17:57.056Z",
+ "generatedAt": "2026-12-01T20:33:01.977Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -27374,8 +27374,8 @@
   "L-046": {
    "id": "L-046",
    "name": "Jesse Smith Rd",
-   "lat": 39.38348,
-   "lon": -77.23098,
+   "lat": 39.39464,
+   "lon": -77.2121,
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
   },
@@ -33134,8 +33134,8 @@
    "id": "FL-012",
    "name": "Jesse Smith Rd, Frederick, MD",
    "leadId": "L-046",
-   "lat": 39.38348,
-   "lon": -77.23098,
+   "lat": 39.39464,
+   "lon": -77.2121,
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
   },

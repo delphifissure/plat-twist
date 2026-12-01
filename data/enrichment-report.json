@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T20:17:57.056Z",
+ "ranAt": "2026-12-01T20:33:01.977Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -240,13 +240,119 @@
     "allowOrigin": "*",
     "bytes": 29471
    }
+  },
+  "mdServices": {
+   "https://geodata.md.gov/imagery/rest/services": "no answer",
+   "https://mdgeodata.md.gov/imagery/rest/services": {
+    "folders": [
+     "DOQs",
+     "Downloads",
+     "Historical",
+     "NAIP",
+     "SixInch",
+     "Storm",
+     "ThreeInch",
+     "Utilities"
+    ],
+    "services": [],
+    "NAIP": [
+     "NAIP/HistoricNAIPImageryGrid FeatureServer",
+     "NAIP/HistoricNAIPImageryGrid MapServer",
+     "NAIP/MD_NAIPImagery ImageServer",
+     "NAIP/MD_NAIPImagery MapServer",
+     "NAIP/NAIPImagery2005 ImageServer",
+     "NAIP/NAIPImagery2006 ImageServer",
+     "NAIP/NAIPImagery2007 ImageServer",
+     "NAIP/NAIPImagery2009 ImageServer",
+     "NAIP/NAIPImagery2011 ImageServer",
+     "NAIP/NAIPImagery2013 ImageServer",
+     "NAIP/NAIPImagery2015 ImageServer",
+     "NAIP/NAIPImagery2017 ImageServer",
+     "NAIP/NAIPImagery2018 ImageServer",
+     "NAIP/NAIPImagery2021 ImageServer"
+    ],
+    "SixInch": [
+     "SixInch/SixInchFlightInformation FeatureServer",
+     "SixInch/SixInchFlightInformation MapServer",
+     "SixInch/SixInchImagery2010_2011 MapServer",
+     "SixInch/SixInchImagery2011_2013 MapServer",
+     "SixInch/SixInchImagery2013_2014 MapServer",
+     "SixInch/SixInchImagery2014_2016 MapServer",
+     "SixInch/SixInchImagery2016_2017 MapServer",
+     "SixInch/SixInchImagery2017_2019 MapServer",
+     "SixInch/SixInchImagery2019_2020 MapServer",
+     "SixInch/SixInchImagery2020_2022 MapServer",
+     "SixInch/SixInchImagery2022_2023 MapServer",
+     "SixInch/SixInchImagery2023_2024_2025 MapServer",
+     "SixInch/SixInchImagery2023_2024 MapServer",
+     "SixInch/SixInchImagery ImageServer",
+     "SixInch/SixInchImagery MapServer"
+    ]
+   },
+   "https://lidar.geodata.md.gov/imap/rest/services": "no answer",
+   "https://mdgeodata.md.gov/lidar/rest/services": {
+    "folders": [
+     "Allegany",
+     "AnneArundel",
+     "Baltimore",
+     "BaltimoreCity",
+     "Calvert",
+     "Caroline",
+     "Carroll",
+     "Cecil",
+     "Charles",
+     "Dorchester",
+     "Frederick",
+     "Garrett",
+     "Harford",
+     "Howard",
+     "Kent",
+     "Montgomery",
+     "PrinceGeorges",
+     "QueenAnnes",
+     "Somerset",
+     "Statewide",
+     "Status",
+     "StMarys",
+     "Talbot",
+     "Utilities",
+     "Washington",
+     "WashingtonDC",
+     "Wicomico",
+     "Worcester"
+    ],
+    "services": [],
+    "Frederick": [
+     "Frederick/MD_frederick_aspect_m ImageServer",
+     "Frederick/MD_frederick_dem_ft ImageServer",
+     "Frederick/MD_frederick_dem_m ImageServer",
+     "Frederick/MD_frederick_hillshade_m ImageServer",
+     "Frederick/MD_frederick_shadedRelief_RGB ImageServer",
+     "Frederick/MD_frederick_slope_m ImageServer"
+    ],
+    "Statewide": [
+     "Statewide/MD_statewide_aspect_m ImageServer",
+     "Statewide/MD_statewide_aspect_RGB ImageServer",
+     "Statewide/MD_statewide_dem_ft ImageServer",
+     "Statewide/MD_statewide_dem_m ImageServer",
+     "Statewide/MD_statewide_hillshade_m ImageServer",
+     "Statewide/MD_statewide_multiHS_m ImageServer",
+     "Statewide/MD_statewide_shadedRelief_RGB ImageServer",
+     "Statewide/MD_statewide_slope_m ImageServer",
+     "Statewide/MD_statewide_slope_RGB ImageServer"
+    ]
+   },
+   "https://lidar.geodata.md.gov/arcgis/rest/services": "no answer"
   }
  },
  "errors": [
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1108217033'&outFields=*&returnGeometry=true&o",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2508217033'%20AND%20JURSCODE%20%3D%20'FRED'",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1121425257'&outFields=*&returnGeometry=true&o",
-  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2521425257'%20AND%20JURSCODE%20%3D%20'FRED'"
+  "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2521425257'%20AND%20JURSCODE%20%3D%20'FRED'",
+  "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
+  "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
+  "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
  ],
  "locations": {
   "L-001": "Rosehaven: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
