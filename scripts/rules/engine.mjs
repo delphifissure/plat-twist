@@ -10,6 +10,7 @@ import { nextCheck, isDue, checkEveryDays } from './schedule.mjs';
 import { isCompanyName } from './names.mjs';
 import { fileNumbers, isBlank, isDate, squash } from './text.mjs';
 import { inferBuilder, moreConfident } from './builder.mjs';
+import { timingSamples, calibrate } from './timing.mjs';
 
 const RULE_SOURCE = 'Plat Twist rules|https://github.com/delphifissure/plat-twist/tree/main/scripts/rules';
 const PIPELINE_SOURCE = 'Frederick County pipeline map|https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/ResidentialDevelopmentPipeline/MapServer';
@@ -27,7 +28,7 @@ const isLink = v => String(v).split(';;').every(s => /^[^|]+\|https?:\/\/\S+$/.t
 
 export function newState() { return { prov: {}, misses: {}, missDate: {}, held: {}, lastEvidence: {}, discovery: {}, skipped: [] }; }
 
-export function createEngine({ leads, listings, plans, state, settings, enriched = {}, alerts = [], today }) {
+export function createEngine({ leads, listings, plans, state, settings, enriched = {}, alerts = [], history = {}, changelog = [], today }) {
   const R = settings.rules || {};
   const out = { changes: [], added: [], held: [], conflicts: [], skipped: [], errors: [], events: [], notes: [], checked: 0 };
   const tables = { leads, listings, plans };
@@ -277,6 +278,15 @@ export function createEngine({ leads, listings, plans, state, settings, enriched
       if (!['Sold out', 'Stalled'].includes(r['Stage']) && isBuiltOut(r['Approved units'], r['Built or permitted'])) setStage(r, 'Sold out', today, `Built or permitted homes (${r['Built or permitted']}) equal approved homes (${r['Approved units']}).`, RULE_SOURCE);
       else if (isStalled(r['Stage'], state.lastEvidence[id], today, R.stalledAfterMonths)) setStage(r, 'Stalled', today, `No new evidence since ${state.lastEvidence[id]}.`, RULE_SOURCE);
       r['Next check'] = nextCheck(r['Stage'], r['Last checked'] || today, R.checkEveryDays);
+    }
+    // Timing: replace a guessed range with a measured one once enough projects have reached their first permit.
+    const lag = settings.timing?.monthsToFirstSales || {}; const samples = timingSamples(leads.rows, history, [...changelog, ...out.changes]);
+    for (const [stage, guess] of Object.entries(lag)) {
+      const c = calibrate(guess, samples[stage], R.timingMinSamples);
+      if (!c.measured || (c.range[0] === guess[0] && c.range[1] === guess[1])) continue;
+      log('', 'Model settings', `timing.monthsToFirstSales.${stage}`, guess.join(' to '), c.range.join(' to '), RULE_SOURCE);
+      lag[stage] = c.range; (settings.timing.measured = settings.timing.measured || {})[stage] = { projects: c.n, asOf: today }; out.settingsChanged = true;
+      out.notes.push(`Timing for "${stage}" is now measured from ${c.n} projects: ${c.range.join(' to ')} months.`);
     }
     for (const r of listings.rows) r['Next check'] = nextCheck(r['Status'], r['Last updated'] || today, R.checkEveryDays);
     return out;

@@ -115,6 +115,14 @@ test('sweep records a company owner and guesses the builder from the developer\'
   assert.equal(out.events.length, 0); const n = out.changes.length; e.sweep(); assert.equal(out.changes.length, n); // a second sweep changes nothing
 });
 test('a parcel with no company owner sets nothing', () => { const w = world(); createEngine({ ...w, settings, today: '2026-12-01', enriched: { 'L-001': { ownership: { saleDate: '2021-01-01', salePrice: 5 } } } }).sweep(); assert.equal(w.leads.rows[0]['Landowner or developer'], ''); });
+test('sweep replaces a timing guess once eight projects have been measured', () => {
+  const w = world(); const s = { ...settings, timing: { monthsToFirstSales: { 'Coming soon': [0, 6] } } };
+  const rows = Array.from({ length: 8 }, (_, i) => row(LH, { 'Lead ID': `L-1${i}`, Name: `P${i}`, Stage: 'Selling', 'County file and plan numbers': `S-90${i}`, 'Last checked': '2026-11-30', Source: 'c|https://www.frederickcountymd.gov/x' }));
+  w.leads.rows.push(...rows); const history = Object.fromEntries(rows.map((r, i) => [`S-90${i}`, { firstPermit: '2026-11-01' }]));
+  const changelog = rows.map((r, i) => ({ ID: r['Lead ID'], 'What changed': 'Stage', To: 'Coming soon', Date: `2026-0${i % 4 + 3}-01` }));
+  const out = createEngine({ ...w, settings: s, history, changelog, today: '2026-12-01' }).sweep();
+  assert.deepEqual(s.timing.monthsToFirstSales['Coming soon'], [6, 7]); assert.equal(s.timing.measured['Coming soon'].projects, 8); assert.ok(out.settingsChanged);
+});
 test('the weekly and monthly search lists come due and are marked done', () => {
   const w = world(); assert.deepEqual(w.engine.due().discover.map(d => d.list), ['weekly', 'monthly']);
   w.engine.markDone(['weekly']); assert.deepEqual(w.engine.due().discover.map(d => d.list), ['monthly']);

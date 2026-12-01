@@ -14,6 +14,7 @@ import { parseCsv } from './lib/csv.mjs';
 import { fitScore } from './rules/fit.mjs';
 import { worthAlert } from './rules/alert.mjs';
 import { pinMove } from './rules/believable.mjs';
+import { recordPipeline } from './rules/timing.mjs';
 import { mailKey, careOfCompany, findEntity } from './rules/builder.mjs';
 import { TileDem, Mask, ringMetrics, slopeAt, viewshed, horizon, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
 
@@ -255,6 +256,7 @@ async function main() {
       fs.writeFileSync(path.join(ROOT, 'data/alerts.json'), JSON.stringify(alerts, null, 1) + '\n');
     }
   } catch (e) { report.errors.push('pipeline watch: ' + e.message); }
+  if (feats.length) fs.writeFileSync(path.join(ROOT, 'data/pipeline-history.json'), JSON.stringify(recordPipeline(readJson('data/pipeline-history.json', {}), feats, TODAY), null, 1) + '\n');
   if (feats.length) fs.writeFileSync(path.join(ROOT, 'data/pipeline-features.json'), JSON.stringify(feats.map(f => ({ ...f, lat: round(f.lat, 5), lon: round(f.lon, 5) })), null, 1));
   const townCount = {}; const owners = [];
   for (const lead of leads) {

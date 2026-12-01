@@ -72,7 +72,7 @@ export default function About() {
       <p>When the land belongs to a builder, that builder is shown as the likely builder with high confidence. When it belongs to a developer, the likely builders are the ones selling at that developer's other tracked places, with medium confidence. The place page states the basis each time.</p>
 
       <h2>How timing is estimated</h2>
-      <p>Each stage has a rule of thumb for the months until first home sales, counted from the stage date. These are starting guesses and have not been checked against how long past Frederick County projects took.</p>
+      <p>Each stage has a rule of thumb for the months until first home sales, counted from the stage date. These are starting guesses. The county does not publish past editions of its pipeline, so they could not be checked against history. The service now records the day each project on the county pipeline map first shows recorded lots and first shows permits. Once {r.timingMinSamples} tracked projects have gone from a stage to their first permit, that stage's guess is replaced by the measured range. {Object.keys(settings.timing.measured ?? {}).length ? `Measured so far: ${Object.keys(settings.timing.measured).join(', ')}.` : 'None is measured yet.'}</p>
       <table className="kv"><tbody>{Object.entries(lag).map(([k, v]) => <tr key={k}><th>{k}</th><td>{v[0]} to {v[1]} months</td></tr>)}</tbody></table>
 
       <h2>How prices are estimated</h2>

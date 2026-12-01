@@ -23,7 +23,7 @@
     "maxPipelineProjectsCounted": 3
   },
   "timing": {
-    "note": "Months from the stage date to first home sales, low and high. Starting guesses, not measured from Frederick County history yet.",
+    "note": "Months from the stage date to first homes, low and high. Starting guesses. A stage is replaced by a measured range once 8 tracked projects have gone from that stage to their first permit on the county pipeline map. Measured stages are listed under measured.",
     "monthsToFirstSales": {
       "Proposed": [
         36,
@@ -57,7 +57,8 @@
         0,
         6
       ]
-    }
+    },
+    "measured": {}
   },
   "price": {
     "compsToUse": 3,
@@ -102,7 +103,8 @@
       "Stalled": 90,
       "Off the market": 90,
       "Sold": 90
-    }
+    },
+    "timingMinSamples": 8
   },
   "criteria": {
     "note": "What the owners are looking for. The fit score is built from these. houseBudgetOnALot is a guess at the least a house costs to build on a bought lot.",

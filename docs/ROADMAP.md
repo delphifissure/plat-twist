@@ -29,6 +29,8 @@ Download owner and last-sale fields for tracked tax accounts from the MD iMAP Ma
 
 ## 3. Calibrate timing
 
+Partly done 2026-12-01. The county archive holds no past pipeline editions, and its monthly Permit Report has county totals only. So history could not be measured. Instead `scripts/enrich.mjs` now records milestone dates in `data/pipeline-history.json`, and `scripts/rules/timing.mjs` replaces each guess once 8 projects are measured. Still open: find past editions elsewhere, such as the county planning office or the Internet Archive.
+
 Use the county Residential Development Pipeline editions over several years to measure months from each stage to first permits. Replace the guesses in `data/settings.json` under `timing`.
 
 ## 4. Fit score and criteria
