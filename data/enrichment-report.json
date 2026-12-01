@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-01T21:22:39.435Z",
+ "ranAt": "2026-12-01T22:56:00.738Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -250,7 +250,7 @@
     "status": 200,
     "type": "image/jpeg",
     "allowOrigin": "https://plat-twist.vercel.app",
-    "bytes": 118949
+    "bytes": 7795
    }
   },
   "mdServices": {
@@ -355,6 +355,10 @@
     ]
    },
    "https://lidar.geodata.md.gov/arcgis/rest/services": "no answer"
+  },
+  "alerts": {
+   "eventsRead": 0,
+   "alertsNow": 0
   }
  },
  "errors": [
@@ -1041,6 +1045,10 @@
    ]
   }
  },
+ "heldPins": [
+  "FL-008: the pin would move 1693 m with no change to its inputs. Kept the old pin. Seen on 1 of 3 days."
+ ],
+ "keptOldPins": [],
  "summary": {
   "leads": 53,
   "listings": 15,
@@ -1057,6 +1065,7 @@
   "withTerrain": 52,
   "withTiming": 29,
   "withPrice": 25,
+  "withFit": 63,
   "byPrecision": {
    "County pipeline map": 32,
    "Town center (approximate)": 5,
