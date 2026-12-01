@@ -13,6 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   return { title: p ? `${p.name} | Plat Twist` : 'Plat Twist' };
 }
 
+const FIT_LABEL: Record<string, string> = { price: 'Price, out of 40', view: 'View, out of 30', kind: 'Kind of opportunity, out of 20', area: 'Area, out of 10' };
 const PART_LABEL: Record<string, string> = {
   base: 'Starting score', dropOff: 'Drop-off near the house site', downslopeGrade: 'Downhill grade toward the view',
   protectedInView: 'Protected land in view', steepForeground: 'Steep ground nearby that is hard to build on', pipelineInView: 'Planned projects in view',
@@ -85,6 +86,19 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           {p.viewsText && !/^Not stated\.?$/.test(p.viewsText) && <p className="quote"><b>From the listing or builder:</b> {p.viewsText}</p>}
         </section>
 
+        {p.fit && (
+          <section className="panel">
+            <h2>Fit</h2>
+            <p className="score-line"><Score value={p.fit.score} /> <span>fit score, 0 to 100</span></p>
+            <p className="muted">How well this place matches the search: a single-family home or lot near {money(settings.criteria.targetPrice)}, no more than {money(settings.criteria.ceilingPrice)}, with a view, ideally early in a new community or in a small subdivision.</p>
+            <table className="kv parts"><tbody>
+              {Object.entries(p.fit.parts).map(([k, v]) => <tr key={k}><th>{FIT_LABEL[k] ?? k}</th><td>{v}</td></tr>)}
+              <tr className="total"><th>Fit score</th><td>{p.fit.score}</td></tr>
+            </tbody></table>
+            <ul className="plain">{p.fit.basis.map(b => <li key={b}>{b}</li>)}</ul>
+          </section>
+        )}
+
         <section className="panel">
           <h2>{p.kind === 'community' ? 'Status' : 'Home'}</h2>
           <table className="kv"><tbody>
@@ -151,7 +165,8 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
           <ul className="plain">{missing.map(m => <li key={m}>{m}</li>)}</ul>
           <h3>Sources</h3>
           <p className="links">{p.sources.map(l => <a key={l.url} href={l.url} target="_blank" rel="noreferrer">{l.label}</a>)}</p>
-          <p className="muted">Last checked {p.lastChecked}.</p>
+          {p.conflicts.length > 0 && (<><h3>Sources that disagreed</h3><ul className="plain">{p.conflicts.map(c => <li key={c}>{c}</li>)}</ul></>)}
+          <p className="muted">Last checked {p.lastChecked}.{p.nextCheck ? ` Next check due ${p.nextCheck}.` : ''}</p>
         </section>
       </div>
     </main>

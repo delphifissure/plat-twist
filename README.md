@@ -17,9 +17,12 @@ A map of homes near Frederick, Maryland that are not listed yet. A plat is the r
 
 ## Updating the data
 
-1. Edit `data/leads.csv` or `data/listings.csv`, or replace them with a fresh export. Keep the column names.
-2. Push to `main`.
-3. The "Enrich data" GitHub Action runs the script and commits the results. Vercel then redeploys the site.
+1. Write what you found to a findings file. The form is in `docs/FINDINGS.md`.
+2. Run `node scripts/apply.mjs findings.json`. Fixed rules in `scripts/rules/` decide what changes. Every change is logged with its source.
+3. Run `npm test`, then push to `main`.
+4. The "Enrich data" GitHub Action runs the tests and the script and commits the results. Vercel then redeploys the site.
+
+`RUNBOOK.md` has the full daily procedure.
 
 To set a pin by hand, fill in the Latitude and Longitude columns for that row. The script uses them as given.
 

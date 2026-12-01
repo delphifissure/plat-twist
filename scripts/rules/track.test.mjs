@@ -1,0 +1,11 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { shouldTrack } from './track.mjs';
+const ok = { county: 'Frederick', singleFamilyLots: 12, ageRestricted: false, townhomeOnly: false };
+test('single-family lots in Frederick County are tracked', () => assert.equal(shouldTrack(ok).track, true));
+test('one lot is enough', () => assert.equal(shouldTrack({ ...ok, singleFamilyLots: 1 }).track, true));
+test('another county is not tracked', () => assert.equal(shouldTrack({ ...ok, county: 'Carroll' }).track, false));
+test('a missing county is not tracked', () => assert.equal(shouldTrack({ ...ok, county: undefined }).track, false));
+test('age-restricted is not tracked', () => assert.equal(shouldTrack({ ...ok, ageRestricted: true }).track, false));
+test('townhome-only is not tracked', () => assert.equal(shouldTrack({ ...ok, townhomeOnly: true }).track, false));
+test('no single-family lots is not tracked', () => assert.equal(shouldTrack({ ...ok, singleFamilyLots: 0 }).track, false));
+test('an unstated lot count is not tracked, and says why', () => assert.match(shouldTrack({ ...ok, singleFamilyLots: undefined }).reason, /not stated/));

@@ -1,0 +1,16 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { fitScore } from './fit.mjs';
+const c = { targetPrice: 1000000, ceilingPrice: 1300000, minViewScore: 55, greatViewScore: 80, smallSubdivisionMaxLots: 25, houseBudgetOnALot: 500000, areas: [] };
+const base = { kind: 'community', stage: 'Plat filed', priceLow: 900000, priceHigh: 1100000, priceKind: 'projected', viewScore: 80, approved: 12, built: 0, town: 'Middletown' };
+test('a small subdivision near the target with a great view scores 100', () => assert.equal(fitScore(base, c).score, 100));
+test('a price above the ceiling earns no price points', () => assert.equal(fitScore({ ...base, priceLow: 1400000, priceHigh: 1600000 }, c).parts.price, 0));
+test('price points fall between the target and the ceiling', () => { const p = fitScore({ ...base, priceLow: 1150000, priceHigh: 1200000 }, c).parts.price; assert.ok(p > 15 && p < 40); });
+test('a lot adds the house budget before the price is judged', () => { assert.equal(fitScore({ ...base, kind: 'lot', priceLow: 900000, priceHigh: null }, c).parts.price, 0); assert.equal(fitScore({ ...base, kind: 'lot', priceLow: 400000, priceHigh: null }, c).parts.price, 40); });
+test('an unknown price is neutral and says so', () => { const f = fitScore({ ...base, priceLow: null, priceHigh: null }, c); assert.equal(f.parts.price, 20); assert.match(f.basis[0], /not known/); });
+test('a view under the minimum scores low', () => assert.ok(fitScore({ ...base, viewScore: 40 }, c).parts.view < 10));
+test('an unmeasured view is not treated as a good view', () => assert.equal(fitScore({ ...base, viewScore: null }, c).parts.view, 10));
+test('a big community well into selling scores lower on kind', () => assert.equal(fitScore({ ...base, stage: 'Selling', approved: 400, built: 300 }, c).parts.kind, 8));
+test('a big community not yet selling keeps the first-house points', () => assert.equal(fitScore({ ...base, approved: 400 }, c).parts.kind, 20));
+test('sold out, stalled and off the market score 0', () => { for (const stage of ['Sold out', 'Stalled', 'Off the market']) assert.equal(fitScore({ ...base, stage }, c).score, 0); });
+test('preferred areas are used when set', () => { assert.equal(fitScore(base, { ...c, areas: ['Myersville'] }).parts.area, 0); assert.equal(fitScore(base, { ...c, areas: ['middletown'] }).parts.area, 10); });
+test('every part has a line of basis', () => assert.equal(fitScore(base, c).basis.length, 4));

@@ -38,7 +38,7 @@ function leadRow(l) {
   };
 }
 
-const LISTING_COLS = readTable('listings.csv').header;
+const LISTING_COLS = readTable('listings.csv').header.filter(c => !['Conflicts', 'Next check'].includes(c)); // these two are for the service, not the sheet
 function listingRow(f) {
   const e = E[f['Listing ID']] || {}, t = e.terrain, h = human[f['Listing ID']] || {};
   const r = { 'My status': h.status || 'To look into', 'My notes': h.notes || '', ...f };

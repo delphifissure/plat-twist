@@ -1,0 +1,11 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { listingAfterCheck, isBuiltOut, isStalled } from './alive.mjs';
+test('one miss keeps a listing listed', () => assert.deepEqual(listingAfterCheck('Listed', 0, false), { misses: 1, status: 'Listed' }));
+test('two misses in a row take it off the market', () => assert.deepEqual(listingAfterCheck('Listed', 1, false), { misses: 2, status: 'Off the market' }));
+test('being found resets the count', () => assert.deepEqual(listingAfterCheck('Listed', 1, true), { misses: 0, status: 'Listed' }));
+test('found again after going off the market lists it again', () => assert.equal(listingAfterCheck('Off the market', 2, true).status, 'Listed'));
+test('a sold listing stays sold when missing', () => assert.equal(listingAfterCheck('Sold', 5, false).status, 'Sold'));
+test('built equals approved means built out', () => { assert.ok(isBuiltOut('103', '103')); assert.ok(isBuiltOut(5, 6)); assert.ok(!isBuiltOut('103', '67')); });
+test('blank counts are never built out', () => { assert.ok(!isBuiltOut('', '')); assert.ok(!isBuiltOut('3', '')); assert.ok(!isBuiltOut('0', '0')); });
+test('24 months with no evidence means stalled', () => { assert.ok(isStalled('Preliminary plan filed', '2024-12-01', '2026-12-01')); assert.ok(!isStalled('Preliminary plan filed', '2024-12-02', '2026-12-01')); });
+test('a place that is selling cannot stall', () => assert.ok(!isStalled('Selling', '2020-01-01', '2026-12-01')));

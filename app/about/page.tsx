@@ -7,6 +7,7 @@ export default function About() {
   const byBuilder = [...new Set(plans.map(p => p.builder))].map(b => { const ps = plans.filter(p => p.builder === b && p.sqft && p.price); return { b, n: plans.filter(p => p.builder === b).length, sq: [Math.min(...ps.map(p => p.sqft!)), Math.max(...ps.map(p => p.sqft!))], pr: [Math.min(...ps.map(p => p.price!)), Math.max(...ps.map(p => p.price!))], where: [...new Set(plans.filter(p => p.builder === b).map(p => p.community))].join(', ') }; });
   const pinned = places.filter(p => p.lat != null).length, measured = places.filter(p => p.terrain).length;
   const lag = settings.timing.monthsToFirstSales as Record<string, [number, number]>;
+  const c = settings.criteria, r = settings.rules; const money = (n: number) => '$' + n.toLocaleString('en-US');
   return (
     <main className="prose">
       <h1>How Plat Twist works</h1>
@@ -42,6 +43,29 @@ export default function About() {
       </ul>
       <p>The view longevity score starts at {settings.score.base}. It adds up to {settings.score.dropOff} points for the drop-off, {settings.score.downslopeGrade} for the grade, {settings.score.protectedInView} for protected land in view and {settings.score.unbuildableForeground} for steep ground nearby. It subtracts {-settings.score.perPipelineProjectInView} points for each planned project in view, up to {settings.score.maxPipelineProjectsCounted}. Every weight is a starting guess and lives in <code>data/settings.json</code>.</p>
       <p><b>Limits.</b> The elevation data is bare ground. Trees and buildings are not in it, so a wooded lot can score well and still have no view. Large communities are measured at one point near the center, and individual lots will differ. Floodplain, wetlands, water table, zoning and tree cover are not included yet.</p>
+
+      <h2>How the fit score works</h2>
+      <p>The fit score says how well a place matches the search. It runs from 0 to 100 and the list is sorted by it. Each place page shows how its score adds up.</p>
+      <ul>
+        <li><b>Price, up to 40 points.</b> Full points when homes near {money(c.targetPrice)} are in the price range. Fewer points between {money(c.targetPrice)} and the {money(c.ceilingPrice)} ceiling. None above the ceiling. A lot has {money(c.houseBudgetOnALot)} added for building a house, which is a guess. An unknown price gets 20.</li>
+        <li><b>View, up to 30 points.</b> From the view longevity score. A score under {c.minViewScore} earns little. A view that is not measured gets 10.</li>
+        <li><b>Kind of opportunity, up to 20 points.</b> Full points for a lot, a subdivision of {c.smallSubdivisionMaxLots} lots or fewer, or a community that is not selling yet. Fewer for a community that is well into selling or a single finished home.</li>
+        <li><b>Area, up to 10 points.</b> {c.areas.length ? `Full points in ${c.areas.join(', ')}.` : 'Every place in Frederick County gets these until preferred areas are set.'}</li>
+      </ul>
+      <p>A place that is sold out, stalled or off the market scores 0.</p>
+
+      <h2>How routine decisions are made</h2>
+      <p>Research gathers findings. Fixed rules in the code decide what to do with them. Every rule has tests.</p>
+      <ul>
+        <li><b>New or already tracked.</b> Matched by county file number, then tax account, then street address, then a similar name within {r.nameMatchMeters} meters.</li>
+        <li><b>Tracked or not.</b> It must create at least one single-family lot in Frederick County. Age-restricted and townhome-only projects are left out.</li>
+        <li><b>Which source wins.</b> A county record beats a builder page, which beats a listing site, which beats news. The newest wins within a kind. The losing value is kept and shown on the place page.</li>
+        <li><b>Stage.</b> Each stage needs a named piece of evidence from a source that can prove it. A stage only moves forward, unless a county record shows a plan expired or was withdrawn.</li>
+        <li><b>Still alive.</b> A listing not found on {r.missesBeforeOffMarket} checks in a row goes off the market. A community whose built homes equal its approved homes is sold out. No new evidence for {r.stalledAfterMonths} months means stalled.</li>
+        <li><b>Believable.</b> A price change over {r.priceChangeHoldPct}% or a pin move over {r.pinMoveHoldMeters / 1000} km is held back. The old value stays until the new one is seen again on a later day.</li>
+        <li><b>How often.</b> Places close to selling are checked daily, approved places weekly and early proposals monthly.</li>
+        <li><b>Alerts.</b> Raised when the fit score is at least {settings.alerts.minFit} and sales open, a builder is named or a price drops. A new place also needs a view score of at least {settings.alerts.highViewScore}.</li>
+      </ul>
 
       <h2>How timing is estimated</h2>
       <p>Each stage has a rule of thumb for the months until first home sales, counted from the stage date. These are starting guesses and have not been checked against how long past Frederick County projects took.</p>

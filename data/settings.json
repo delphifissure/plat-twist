@@ -74,5 +74,50 @@
     "clearingPerWoodedAcre": null,
     "forestFeeInLieuPerSqFt": null,
     "countyImpactFeeSingleFamily": null
+  },
+  "rules": {
+    "note": "Fixed rules the service uses to make routine decisions. See scripts/rules/.",
+    "nameMatchMeters": 300,
+    "priceChangeHoldPct": 25,
+    "pinMoveHoldMeters": 1000,
+    "pinMoveRunsToAccept": 3,
+    "missesBeforeOffMarket": 2,
+    "stalledAfterMonths": 24,
+    "confirmationsToAccept": 2,
+    "maxChecksPerRun": 20,
+    "checkEveryDays": {
+      "Listed": 1,
+      "Pending": 1,
+      "Coming soon": 1,
+      "Plat filed": 1,
+      "Site work started": 1,
+      "Selling": 7,
+      "Lot listed": 7,
+      "Preliminary plan approved": 7,
+      "Approved, stage unknown": 7,
+      "Proposed": 30,
+      "Rezoned or annexed": 30,
+      "Preliminary plan filed": 30,
+      "Sold out": 90,
+      "Stalled": 90,
+      "Off the market": 90,
+      "Sold": 90
+    }
+  },
+  "criteria": {
+    "note": "What the owners are looking for. The fit score is built from these. houseBudgetOnALot is a guess at the least a house costs to build on a bought lot.",
+    "targetPrice": 1000000,
+    "ceilingPrice": 1300000,
+    "minViewScore": 55,
+    "greatViewScore": 80,
+    "smallSubdivisionMaxLots": 25,
+    "houseBudgetOnALot": 500000,
+    "areas": []
+  },
+  "alerts": {
+    "note": "An alert is raised only when the fit score is at least minFit. A new place also needs a view score of at least highViewScore.",
+    "minFit": 70,
+    "highViewScore": 70,
+    "priceDropPct": 2
   }
 }

@@ -17,7 +17,7 @@ export default function Explorer({ places }: { places: Place[] }) {
   const [minScore, setMinScore] = useState(0);
   const [view, setView] = useState('any');
   const [q, setQ] = useState('');
-  const [sort, setSort] = useState('score');
+  const [sort, setSort] = useState('fit');
   const [selected, setSelected] = useState<string | null>(null);
   const [showMap, setShowMap] = useState(false);
   const [hideRuledOut, setHideRuledOut] = useState(true);
@@ -34,6 +34,7 @@ export default function Explorer({ places }: { places: Place[] }) {
       (view === 'any' || viewTypes(p).includes(view)) &&
       (!text || `${p.name} ${p.area} ${p.builder} ${p.leadName}`.toLowerCase().includes(text)));
     const key: Record<string, (p: Place) => number> = {
+      fit: p => -(p.fit?.score ?? -1),
       score: p => -(p.terrain?.score ?? -1),
       price: p => p.price ?? Infinity,
       soon: p => (p.group === 'market' ? 0 : p.timing ? Date.parse(p.timing.start) : Infinity),
@@ -58,7 +59,7 @@ export default function Explorer({ places }: { places: Place[] }) {
               <i />{GROUP_LABEL[g]} <b>{places.filter(p => p.group === g).length}</b>
             </button>
           ))}
-          <button className={`chip soldout${groups.has('soldout') ? ' on' : ''}`} onClick={() => toggle('soldout')} aria-pressed={groups.has('soldout')}><i />Sold out</button>
+          <button className={`chip soldout${groups.has('soldout') ? ' on' : ''}`} onClick={() => toggle('soldout')} aria-pressed={groups.has('soldout')}><i />Sold out or stalled</button>
         </div>
         <input className="search" placeholder="Search name, area or builder" value={q} onChange={e => setQ(e.target.value)} />
         <select value={kind} onChange={e => setKind(e.target.value)} aria-label="Type">
@@ -74,7 +75,7 @@ export default function Explorer({ places }: { places: Place[] }) {
           <option value="any">Any view</option>{allViews.map(v => <option key={v}>{v}</option>)}
         </select>
         <select value={sort} onChange={e => setSort(e.target.value)} aria-label="Sort">
-          <option value="score">Sort: best view score</option><option value="price">Sort: lowest price</option><option value="soon">Sort: soonest</option>
+          <option value="fit">Sort: best fit</option><option value="score">Sort: best view score</option><option value="price">Sort: lowest price</option><option value="soon">Sort: soonest</option>
         </select>
         {places.some(p => p.myStatus === 'Ruled out') && <label className="check"><input type="checkbox" checked={hideRuledOut} onChange={e => setHideRuledOut(e.target.checked)} /> Hide ruled out</label>}
       </div>
@@ -106,12 +107,12 @@ function Card({ p, on, onHover }: { p: Place; on: boolean; onHover: () => void }
       </div>
       <div className="card-body">
         <div className="card-top">
-          <span className={`tag ${p.group}`}>{p.group === 'market' ? (p.kind === 'lot' ? 'Lot for sale' : p.kind === 'home' ? 'Home for sale' : p.stage === 'Lot listed' ? 'Lots for sale' : 'Selling') : p.group === 'soldout' ? 'Sold out' : p.stage}</span>
+          <span className={`tag ${p.group}`}>{p.group === 'market' ? (p.kind === 'lot' ? 'Lot for sale' : p.kind === 'home' ? 'Home for sale' : p.stage === 'Lot listed' ? 'Lots for sale' : 'Selling') : p.stage}</span>
           <span className="price">{priceLine(p)}</span>
         </div>
         <h3>{p.name}{p.myStatus && <span className="mine">{p.myStatus}</span>}</h3>
         <p className="sub">{p.kind === 'community' ? p.area : p.leadName !== p.name.split(',')[0] ? p.leadName : p.area}{p.builder && !/^Not |^Your/.test(p.builder) ? ` · ${p.builder}` : ''}</p>
-        <p className="facts">{[windowLine(p), ...facts, ...viewTypes(p)].filter(Boolean).join(' · ')}</p>
+        <p className="facts">{[p.fit ? `Fit ${p.fit.score}` : '', windowLine(p), ...facts, ...viewTypes(p)].filter(Boolean).join(' · ')}</p>
       </div>
     </Link>
   );

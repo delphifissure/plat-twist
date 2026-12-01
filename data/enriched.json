@@ -633,6 +633,21 @@
       0
      ]
     ]
+   },
+   "fit": {
+    "score": 67,
+    "parts": {
+     "price": 40,
+     "view": 9,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $780K to $1.03M includes homes near the $1M target.",
+     "View score 47 is under the minimum of 55.",
+     "Selling, with 67 of 103 homes built or permitted.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-002": {
@@ -1268,6 +1283,21 @@
       1.6,
       1.6
      ]
+    ]
+   },
+   "fit": {
+    "score": 71,
+    "parts": {
+     "price": 40,
+     "view": 13,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $700K to $912K includes homes near the $1M target.",
+     "View score 59, measured on bare ground.",
+     "Selling, with 510 of 750 homes built or permitted.",
+     "In Frederick County. No preferred areas are set."
     ]
    }
   },
@@ -1914,6 +1944,21 @@
       -0.1
      ]
     ]
+   },
+   "fit": {
+    "score": 65,
+    "parts": {
+     "price": 40,
+     "view": 7,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $820K to $860K includes homes near the $1M target.",
+     "View score 41 is under the minimum of 55.",
+     "Selling, with 186 of 400 homes built or permitted.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-004": {
@@ -2548,6 +2593,21 @@
     "end": "2027-05-06",
     "overdue": false,
     "basis": "Stage \"Plat filed\" dated 2025-11-06. Rule of thumb: 6 to 18 months from this stage to first sales."
+   },
+   "fit": {
+    "score": 82,
+    "parts": {
+     "price": 40,
+     "view": 12,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The price range $850K to $850K includes homes near the $1M target.",
+     "View score 57, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-005": {
@@ -3190,6 +3250,21 @@
     "end": "2027-05-12",
     "overdue": false,
     "basis": "Stage \"Coming soon\" with no stage date, so counted from 2026-11-12. Rule of thumb: 0 to 6 months from this stage to first sales."
+   },
+   "fit": {
+    "score": 95,
+    "parts": {
+     "price": 40,
+     "view": 25,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The price range $790K to $790K includes homes near the $1M target.",
+     "View score 74, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-006": {
@@ -3853,6 +3928,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 73,
+    "parts": {
+     "price": 40,
+     "view": 9,
+     "kind": 14,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 52 is under the minimum of 55.",
+     "Selling, with 63 of 296 homes built or permitted. Early lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-007": {
@@ -4492,6 +4582,21 @@
       1.5,
       1.3
      ]
+    ]
+   },
+   "fit": {
+    "score": 60,
+    "parts": {
+     "price": 30,
+     "view": 6,
+     "kind": 14,
+     "area": 10
+    },
+    "basis": [
+     "The price tops out at $630K, well under the $1M target.",
+     "View score 34 is under the minimum of 55.",
+     "Selling, with 15 of 274 homes built or permitted. Early lots are still open.",
+     "In Frederick County. No preferred areas are set."
     ]
    }
   },
@@ -5133,6 +5238,13 @@
       1
      ]
     ]
+   },
+   "fit": {
+    "score": 0,
+    "parts": {},
+    "basis": [
+     "Sold out. Nothing to buy here."
+    ]
    }
   },
   "L-009": {
@@ -5769,6 +5881,21 @@
       1
      ]
     ]
+   },
+   "fit": {
+    "score": 72,
+    "parts": {
+     "price": 40,
+     "view": 14,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $639K to $770K includes homes near the $1M target.",
+     "View score 60, measured on bare ground.",
+     "Selling, with 25 of 39 homes built or permitted.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-010": {
@@ -6389,6 +6516,21 @@
       1.7,
       1.5
      ]
+    ]
+   },
+   "fit": {
+    "score": 67,
+    "parts": {
+     "price": 30,
+     "view": 19,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price tops out at $735K, well under the $1M target.",
+     "View score 66, measured on bare ground.",
+     "Selling, with 1347 of 1423 homes built or permitted.",
+     "In Frederick County. No preferred areas are set."
     ]
    }
   },
@@ -7049,6 +7191,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 82,
+    "parts": {
+     "price": 40,
+     "view": 12,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $780K to $1.03M includes homes near the $1M target.",
+     "View score 57, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-012": {
@@ -7706,6 +7863,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 92,
+    "parts": {
+     "price": 40,
+     "view": 22,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $780K to $1.03M includes homes near the $1M target.",
+     "View score 70, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-013": {
@@ -8358,6 +8530,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 90,
+    "parts": {
+     "price": 40,
+     "view": 20,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $780K to $1.03M includes homes near the $1M target.",
+     "View score 68, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-014": {
@@ -9022,6 +9209,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 80,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $780K to $1.03M includes homes near the $1M target.",
+     "View score 53 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-015": {
@@ -9689,6 +9891,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 84,
+    "parts": {
+     "price": 40,
+     "view": 14,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $780K to $1.03M includes homes near the $1M target.",
+     "View score 60, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-016": {
@@ -10360,6 +10577,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 76,
+    "parts": {
+     "price": 40,
+     "view": 6,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 32 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-017": {
@@ -11023,6 +11255,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 79,
+    "parts": {
+     "price": 40,
+     "view": 9,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 50 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-018": {
@@ -11677,6 +11924,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 80,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $820K to $1.25M includes homes near the $1M target.",
+     "View score 55, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-019": {
@@ -12339,6 +12601,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 86,
+    "parts": {
+     "price": 40,
+     "view": 16,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $820K to $1.25M includes homes near the $1M target.",
+     "View score 62, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-020": {
@@ -12993,6 +13270,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 84,
+    "parts": {
+     "price": 40,
+     "view": 14,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $820K to $1.25M includes homes near the $1M target.",
+     "View score 60, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-021": {
@@ -13665,6 +13957,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 77,
+    "parts": {
+     "price": 40,
+     "view": 7,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 40 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-022": {
@@ -14336,6 +14643,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 77,
+    "parts": {
+     "price": 40,
+     "view": 7,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 41 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-023": {
@@ -15005,6 +15327,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 83,
+    "parts": {
+     "price": 40,
+     "view": 13,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 59, measured on bare ground.",
+     "A small subdivision of 18 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-024": {
@@ -15672,6 +16009,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 65,
+    "parts": {
+     "price": 40,
+     "view": 7,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 39 is under the minimum of 55.",
+     "Selling, with 254 of 306 homes built or permitted.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-025": {
@@ -16302,6 +16654,21 @@
     "end": "2030-11-12",
     "overdue": false,
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "fit": {
+    "score": 59,
+    "parts": {
+     "price": 20,
+     "view": 9,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "View score 50 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-026": {
@@ -16931,6 +17298,21 @@
     "end": "2030-11-12",
     "overdue": false,
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "fit": {
+    "score": 60,
+    "parts": {
+     "price": 20,
+     "view": 10,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "View score 54 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-027": {
@@ -17560,6 +17942,21 @@
     "end": "2030-11-12",
     "overdue": false,
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "fit": {
+    "score": 60,
+    "parts": {
+     "price": 20,
+     "view": 10,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "View score 54 is under the minimum of 55.",
+     "A small subdivision of 11 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-028": {
@@ -17574,6 +17971,21 @@
     "end": "2032-11-12",
     "overdue": false,
     "basis": "Stage \"Proposed\" with no stage date, so counted from 2026-11-12. Rule of thumb: 36 to 72 months from this stage to first sales."
+   },
+   "fit": {
+    "score": 60,
+    "parts": {
+     "price": 20,
+     "view": 10,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "The view is not measured yet. Scored low until it is.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-029": {
@@ -18201,6 +18613,21 @@
     "end": "2030-11-12",
     "overdue": false,
     "basis": "Stage \"Approved, stage unknown\" with no stage date, so counted from 2026-11-12. Rule of thumb: 12 to 48 months from this stage to first sales."
+   },
+   "fit": {
+    "score": 69,
+    "parts": {
+     "price": 20,
+     "view": 19,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "View score 66, measured on bare ground.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-030": {
@@ -18877,6 +19304,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 77,
+    "parts": {
+     "price": 40,
+     "view": 7,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $780K to $1.03M includes homes near the $1M target.",
+     "View score 39 is under the minimum of 55.",
+     "A small subdivision of 6 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-031": {
@@ -19549,6 +19991,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 77,
+    "parts": {
+     "price": 40,
+     "view": 7,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $912K includes homes near the $1M target.",
+     "View score 36 is under the minimum of 55.",
+     "Not selling yet, so the first homes and the best lots are still open.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-032": {
@@ -20189,6 +20646,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 1 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 91,
+    "parts": {
+     "price": 40,
+     "view": 21,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $850K to $850K includes homes near the $1M target.",
+     "View score 69, measured on bare ground.",
+     "A small subdivision of 5 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-033": {
@@ -20854,6 +21326,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 90,
+    "parts": {
+     "price": 40,
+     "view": 20,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $700K to $1.2M includes homes near the $1M target.",
+     "View score 67, measured on bare ground.",
+     "A small subdivision of 4 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-034": {
@@ -21526,6 +22013,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 98,
+    "parts": {
+     "price": 40,
+     "view": 28,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $700K to $1.2M includes homes near the $1M target.",
+     "View score 77, measured on bare ground.",
+     "A small subdivision of 4 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-035": {
@@ -22191,6 +22693,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 95,
+    "parts": {
+     "price": 40,
+     "view": 25,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $820K to $1.25M includes homes near the $1M target.",
+     "View score 74, measured on bare ground.",
+     "A small subdivision of 3 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-036": {
@@ -22857,6 +23374,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 2 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 91,
+    "parts": {
+     "price": 40,
+     "view": 21,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $850K to $1.25M includes homes near the $1M target.",
+     "View score 69, measured on bare ground.",
+     "A small subdivision of 4 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-037": {
@@ -23514,6 +24046,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 94,
+    "parts": {
+     "price": 40,
+     "view": 24,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $820K to $1.25M includes homes near the $1M target.",
+     "View score 72, measured on bare ground.",
+     "A small subdivision of 5 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-038": {
@@ -24159,6 +24706,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 1 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 82,
+    "parts": {
+     "price": 40,
+     "view": 12,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $850K to $850K includes homes near the $1M target.",
+     "View score 58, measured on bare ground.",
+     "A small subdivision of 7 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-039": {
@@ -24797,6 +25359,21 @@
       1.6
      ]
     ]
+   },
+   "fit": {
+    "score": 71,
+    "parts": {
+     "price": 23,
+     "view": 18,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.2M, between the $1M target and the $1.3M ceiling.",
+     "View score 65, measured on bare ground.",
+     "A small subdivision of 5 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-040": {
@@ -24805,7 +25382,22 @@
    "lat": 39.38488,
    "lon": -77.26245,
    "precision": "Town center (approximate)",
-   "locatedBy": "Exact site not found. Placed near the center of New Market."
+   "locatedBy": "Exact site not found. Placed near the center of New Market.",
+   "fit": {
+    "score": 40,
+    "parts": {
+     "price": 0,
+     "view": 10,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.92M, above the $1.3M ceiling.",
+     "The view is not measured yet. Scored low until it is.",
+     "A small subdivision of 3 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "L-041": {
    "id": "L-041",
@@ -25440,6 +26032,21 @@
       0.9,
       0.7
      ]
+    ]
+   },
+   "fit": {
+    "score": 66,
+    "parts": {
+     "price": 18,
+     "view": 18,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.26M, between the $1M target and the $1.3M ceiling.",
+     "View score 65, measured on bare ground.",
+     "A small subdivision of 3 lots.",
+     "In Frederick County. No preferred areas are set."
     ]
    }
   },
@@ -26095,6 +26702,21 @@
      }
     ],
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
+   },
+   "fit": {
+    "score": 85,
+    "parts": {
+     "price": 40,
+     "view": 27,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The estimated price range $630K to $1.2M includes homes near the $1M target.",
+     "View score 76, measured on bare ground.",
+     "Already selling.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-043": {
@@ -26734,6 +27356,21 @@
       2.2
      ]
     ]
+   },
+   "fit": {
+    "score": 69,
+    "parts": {
+     "price": 20,
+     "view": 19,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "View score 66, measured on bare ground.",
+     "A lot to build on.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-044": {
@@ -27355,6 +27992,21 @@
       1.2
      ]
     ]
+   },
+   "fit": {
+    "score": 74,
+    "parts": {
+     "price": 40,
+     "view": 16,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $900K to $900K includes homes near the $1M target.",
+     "View score 63, measured on bare ground.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "L-045": {
@@ -27363,7 +28015,22 @@
    "lat": 39.44598,
    "lon": -77.53774,
    "precision": "Town center (approximate)",
-   "locatedBy": "Exact site not found. Placed near the center of Middletown."
+   "locatedBy": "Exact site not found. Placed near the center of Middletown.",
+   "fit": {
+    "score": 68,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $925K to $925K includes homes near the $1M target.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "L-046": {
    "id": "L-046",
@@ -27371,7 +28038,22 @@
    "lat": 39.39464,
    "lon": -77.2121,
    "precision": "Street (approximate)",
-   "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
+   "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
+   "fit": {
+    "score": 68,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $945K to $945K includes homes near the $1M target.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "L-047": {
    "id": "L-047",
@@ -28006,6 +28688,21 @@
       0.6,
       0.8
      ]
+    ]
+   },
+   "fit": {
+    "score": 76,
+    "parts": {
+     "price": 20,
+     "view": 26,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "View score 75, measured on bare ground.",
+     "A lot to build on.",
+     "In Frederick County. No preferred areas are set."
     ]
    }
   },
@@ -28661,6 +29358,21 @@
       0.3
      ]
     ]
+   },
+   "fit": {
+    "score": 82,
+    "parts": {
+     "price": 40,
+     "view": 12,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The price range $870K to $1.25M includes homes near the $1M target.",
+     "View score 57, measured on bare ground.",
+     "A small subdivision of 3 lots.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-001": {
@@ -28670,7 +29382,22 @@
    "lat": 39.39765,
    "lon": -77.36135,
    "precision": "Street (approximate)",
-   "locatedBy": "OpenStreetMap Nominatim: 8785 Helleber Spring Cir, Frederick, MD 21701"
+   "locatedBy": "OpenStreetMap Nominatim: 8785 Helleber Spring Cir, Frederick, MD 21701",
+   "fit": {
+    "score": 66,
+    "parts": {
+     "price": 38,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.03M, between the $1M target and the $1.3M ceiling.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "FL-002": {
    "id": "FL-002",
@@ -28679,7 +29406,22 @@
    "lat": 39.39936,
    "lon": -77.36093,
    "precision": "Street (approximate)",
-   "locatedBy": "OpenStreetMap Nominatim: 8788 Walnut Bottom Ln, Frederick, MD 21701"
+   "locatedBy": "OpenStreetMap Nominatim: 8788 Walnut Bottom Ln, Frederick, MD 21701",
+   "fit": {
+    "score": 68,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $1000K to $1000K includes homes near the $1M target.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "FL-003": {
    "id": "FL-003",
@@ -29319,6 +30061,21 @@
       1.1,
       0.9
      ]
+    ]
+   },
+   "fit": {
+    "score": 55,
+    "parts": {
+     "price": 30,
+     "view": 7,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price tops out at $750K, well under the $1M target.",
+     "View score 37 is under the minimum of 55.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
     ]
    }
   },
@@ -29962,6 +30719,21 @@
       1.8
      ]
     ]
+   },
+   "fit": {
+    "score": 42,
+    "parts": {
+     "price": 17,
+     "view": 7,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.28M, between the $1M target and the $1.3M ceiling.",
+     "View score 41 is under the minimum of 55.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-005": {
@@ -30592,6 +31364,21 @@
       -0.1
      ]
     ]
+   },
+   "fit": {
+    "score": 81,
+    "parts": {
+     "price": 40,
+     "view": 23,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $860K to $860K includes homes near the $1M target.",
+     "View score 71, measured on bare ground.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-006": {
@@ -30601,7 +31388,22 @@
    "lat": 39.30784,
    "lon": -77.47542,
    "precision": "Street (approximate)",
-   "locatedBy": "OpenStreetMap Nominatim: 2721 Pavilion Ln, Adamstown, MD 21710"
+   "locatedBy": "OpenStreetMap Nominatim: 2721 Pavilion Ln, Adamstown, MD 21710",
+   "fit": {
+    "score": 58,
+    "parts": {
+     "price": 30,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price tops out at $639K, well under the $1M target.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "FL-007": {
    "id": "FL-007",
@@ -31231,6 +32033,21 @@
       0.3
      ]
     ]
+   },
+   "fit": {
+    "score": 70,
+    "parts": {
+     "price": 40,
+     "view": 12,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $995K to $995K includes homes near the $1M target.",
+     "View score 57, measured on bare ground.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-008": {
@@ -31240,7 +32057,22 @@
    "lat": 39.49223,
    "lon": -77.32872,
    "precision": "Street (approximate)",
-   "locatedBy": "OpenStreetMap Nominatim: Daysville Rd, Walkersville, MD 21793"
+   "locatedBy": "OpenStreetMap Nominatim: Daysville Rd, Walkersville, MD 21793",
+   "fit": {
+    "score": 68,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $870K to $870K includes homes near the $1M target.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "FL-009": {
    "id": "FL-009",
@@ -31870,6 +32702,21 @@
       1.7
      ]
     ]
+   },
+   "fit": {
+    "score": 69,
+    "parts": {
+     "price": 23,
+     "view": 28,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.2M, between the $1M target and the $1.3M ceiling.",
+     "View score 77, measured on bare ground.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-010": {
@@ -32492,6 +33339,21 @@
       1.2
      ]
     ]
+   },
+   "fit": {
+    "score": 74,
+    "parts": {
+     "price": 40,
+     "view": 16,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $900K to $900K includes homes near the $1M target.",
+     "View score 63, measured on bare ground.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-011": {
@@ -32501,7 +33363,22 @@
    "lat": 39.44703,
    "lon": -77.53805,
    "precision": "Town center (approximate)",
-   "locatedBy": "Placed at its community: 0 Mountain Church Rd"
+   "locatedBy": "Placed at its community: 0 Mountain Church Rd",
+   "fit": {
+    "score": 68,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $925K to $925K includes homes near the $1M target.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "FL-012": {
    "id": "FL-012",
@@ -32510,7 +33387,22 @@
    "lat": 39.39464,
    "lon": -77.2121,
    "precision": "Street (approximate)",
-   "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD"
+   "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
+   "fit": {
+    "score": 68,
+    "parts": {
+     "price": 40,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price range $945K to $945K includes homes near the $1M target.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   },
   "FL-013": {
    "id": "FL-013",
@@ -33150,6 +34042,21 @@
       2.2
      ]
     ]
+   },
+   "fit": {
+    "score": 69,
+    "parts": {
+     "price": 20,
+     "view": 19,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "Price is not known. Scored as neutral.",
+     "View score 66, measured on bare ground.",
+     "A lot to build on.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-014": {
@@ -33787,6 +34694,21 @@
       0.8
      ]
     ]
+   },
+   "fit": {
+    "score": 84,
+    "parts": {
+     "price": 28,
+     "view": 26,
+     "kind": 20,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.15M, between the $1M target and the $1.3M ceiling. This is the lot price plus $500K assumed for building a house.",
+     "View score 75, measured on bare ground.",
+     "A lot to build on.",
+     "In Frederick County. No preferred areas are set."
+    ]
    }
   },
   "FL-015": {
@@ -33796,7 +34718,22 @@
    "lat": 39.38592,
    "lon": -77.26209,
    "precision": "Town center (approximate)",
-   "locatedBy": "Placed at its community: The Farm at McKaig"
+   "locatedBy": "Placed at its community: The Farm at McKaig",
+   "fit": {
+    "score": 28,
+    "parts": {
+     "price": 0,
+     "view": 10,
+     "kind": 8,
+     "area": 10
+    },
+    "basis": [
+     "The price starts at $1.92M, above the $1.3M ceiling.",
+     "The view is not measured yet. Scored low until it is.",
+     "One finished or planned home. The lot and plan are already chosen.",
+     "In Frederick County. No preferred areas are set."
+    ]
+   }
   }
  }
 }

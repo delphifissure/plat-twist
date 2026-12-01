@@ -1,7 +1,7 @@
 import type { Place } from './types';
 export const money = (n: number | null | undefined) => (n == null ? '' : '$' + Math.round(n).toLocaleString('en-US'));
 export const short = (n: number) => (n >= 1e6 ? '$' + (n / 1e6).toFixed(2).replace(/0$/, '') + 'M' : '$' + Math.round(n / 1000) + 'K');
-export const GROUP_LABEL: Record<string, string> = { market: 'On the market', soon: 'Coming soon', predicted: 'Predicted', soldout: 'Sold out' };
+export const GROUP_LABEL: Record<string, string> = { market: 'On the market', soon: 'Coming soon', predicted: 'Predicted', soldout: 'Sold out or stalled' };
 export function priceLine(p: Place): string {
   if (p.price == null) return 'Price not known';
   const range = p.priceHigh && p.priceHigh !== p.price ? `${short(p.price)} to ${short(p.priceHigh)}` : p.priceKind === 'listed' && p.kind === 'community' && !p.priceHigh ? `From ${short(p.price)}` : money(p.price);

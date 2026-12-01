@@ -2,6 +2,8 @@
 //   1. finds a map location for every lead and listing
 //   2. measures the terrain and the view at each exact location
 //   3. estimates a release window and a price range for places that are not selling yet
+//   4. scores how well each place fits what the owners want, and decides which queued events are worth an alert
+//   node scripts/enrich.mjs --offline   redoes step 4 only, with no internet
 // Writes data/enriched.json and data/enrichment-report.json.
 // Needs open internet access, so it runs in GitHub Actions (see .github/workflows/enrich.yml) or on your own machine.
 
@@ -9,6 +11,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseCsv } from './lib/csv.mjs';
+import { fitScore } from './rules/fit.mjs';
+import { worthAlert } from './rules/alert.mjs';
+import { pinMove } from './rules/believable.mjs';
 import { TileDem, Mask, ringMetrics, slopeAt, viewshed, horizon, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -19,7 +24,9 @@ const listings = parseCsv(read('data/listings.csv'));
 const TODAY = new Date().toISOString().slice(0, 10);
 const UA = 'plat-twist/0.1 (+https://github.com/delphifissure/plat-twist)';
 const REGION = { minLat: 39.15, minLon: -77.82, maxLat: 39.80, maxLon: -77.00 };
-const report = { ranAt: new Date().toISOString(), steps: {}, errors: [], locations: {}, pipelineMatches: {} };
+const report = { ranAt: new Date().toISOString(), steps: {}, errors: [], locations: {}, pipelineMatches: {}, heldPins: [], keptOldPins: [] };
+const readJson = (f, fallback) => { try { return JSON.parse(read(f)); } catch { return fallback; } };
+const previous = readJson('data/enriched.json', { places: {} }).places || {};
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const round = (v, n = 0) => (v == null || Number.isNaN(v) ? null : Math.round(v * 10 ** n) / 10 ** n);
 
@@ -175,6 +182,52 @@ const LANDMARKS = [
   { name: 'Lake Linganore', group: 'Lake', pts: [[39.4130, -77.3050]], maxKm: 5, noSummit: true },
 ];
 
+// Believable rule for pins. With the same inputs as last time, a pin does not jump over 1 km or fall back to a rougher location in one run.
+// The old pin is kept. The move is accepted when the same new location comes back on three different days.
+function guardPin(id, loc, key) {
+  const prev = previous[id], R = settings.rules || {};
+  if (!prev || prev.lat == null) return loc ? { ...loc, key } : null;
+  const keep = extra => ({ lat: prev.lat, lon: prev.lon, precision: prev.precision, via: prev.locatedBy, key: prev.locKey ?? key, ...extra });
+  if (!loc) { report.keptOldPins.push(`${id}: no location found this run. Kept the old pin.`); return keep(); }
+  if (prev.locKey != null && prev.locKey !== key) return { ...loc, key };
+  const mv = pinMove(prev, loc, R.pinMoveHoldMeters ?? 1000);
+  const rougher = /approximate|not pinpointed/.test(loc.precision) && !/approximate|not pinpointed/.test(prev.precision || '');
+  if (mv.ok && !rougher) return { ...loc, key };
+  const p = prev.pendingMove, same = p && distMeters(p.lat, p.lon, loc.lat, loc.lon) < 100;
+  const count = same ? p.count + (p.date === TODAY ? 0 : 1) : 1;
+  if (count >= (R.pinMoveRunsToAccept ?? 3)) return { ...loc, key };
+  report.heldPins.push(`${id}: the pin would ${rougher ? 'fall back to a rougher location' : 'move ' + mv.meters + ' m'} with no change to its inputs. Kept the old pin. Seen on ${count} of ${R.pinMoveRunsToAccept ?? 3} days.`);
+  return keep({ pendingMove: { lat: round(loc.lat, 5), lon: round(loc.lon, 5), count, date: TODAY } });
+}
+const place = (rec, loc) => Object.assign(rec, { lat: round(loc.lat, 5), lon: round(loc.lon, 5), precision: loc.precision, locatedBy: loc.via, locKey: loc.key }, loc.pendingMove ? { pendingMove: loc.pendingMove } : {});
+
+// Step 4. Fit score for every place, then the alert rule for events queued by scripts/apply.mjs.
+function finish(out) {
+  const num = v => (Number(v) > 0 ? Number(v) : null);
+  const leadByName = sub => leads.find(l => l['Name'] === sub) || leads.find(l => l['Name'].startsWith(sub) || sub.startsWith(l['Name'].split(',')[0]));
+  for (const lead of leads) {
+    const rec = out[lead['Lead ID']]; if (!rec || lead['Stage'] === 'Builder only') continue;
+    const low = num(lead['Price low']);
+    // A lot row whose listing is priced as home and lot is judged as a home.
+    const own = listings.find(li => li['Subdivision or lead'] === lead['Name'].split(',')[0]);
+    const kind = lead['Kind'] !== 'Lot for sale' ? 'community' : own && own['Price covers'] !== 'Lot only' ? 'home' : 'lot';
+    rec.fit = fitScore({ kind, stage: lead['Stage'], priceLow: low ?? rec.price?.low ?? null, priceHigh: low ? num(lead['Price high']) : rec.price?.high ?? null, priceKind: low ? 'listed' : rec.price ? 'projected' : null,
+      viewScore: rec.terrain?.score ?? null, approved: lead['Approved units'], built: lead['Built or permitted'], town: lead['Town'] }, settings.criteria);
+  }
+  for (const li of listings) {
+    const rec = out[li['Listing ID']]; if (!rec) continue; const lead = leadByName(li['Subdivision or lead']);
+    rec.fit = fitScore({ kind: li['Price covers'] === 'Lot only' ? 'lot' : 'home', stage: li['Status'], priceLow: num(li['Listed price']), priceHigh: null, priceKind: num(li['Listed price']) ? 'listed' : null, viewScore: rec.terrain?.score ?? null, town: lead?.['Town'] ?? '' }, settings.criteria);
+  }
+  const events = readJson('data/events.json', []); const notify = readJson('data/notify.json', []);
+  for (const e of events) {
+    const rec = out[e.id] || {}; const verdict = worthAlert(e, { fit: rec.fit?.score ?? null, viewScore: rec.terrain?.score ?? null }, settings.alerts);
+    if (verdict.alert) notify.push({ date: e.date, id: e.id, name: rec.name || e.id, type: e.type, detail: e.detail, fit: rec.fit.score, viewScore: rec.terrain?.score ?? null });
+  }
+  report.steps.alerts = { eventsRead: events.length, alertsNow: notify.length };
+  fs.writeFileSync(path.join(ROOT, 'data/notify.json'), JSON.stringify(notify.slice(-100), null, 1) + '\n');
+  fs.writeFileSync(path.join(ROOT, 'data/events.json'), '[]\n');
+}
+
 function monthsAdd(dateStr, months) { const d = new Date(dateStr + 'T00:00:00Z'); d.setUTCMonth(d.getUTCMonth() + months); return d.toISOString().slice(0, 10); }
 
 async function main() {
@@ -217,7 +270,8 @@ async function main() {
       const [la, lo] = offset(...TOWNS[lead['Town']], (n * 67) % 360, 500 + 150 * n); // spread so pins do not stack
       loc = { lat: la, lon: lo, precision: 'Town center (approximate)', via: `Exact site not found. Placed near the center of ${lead['Town']}.` };
     }
-    if (loc) Object.assign(rec, { lat: round(loc.lat, 5), lon: round(loc.lon, 5), precision: loc.precision, locatedBy: loc.via });
+    loc = guardPin(id, loc, ['Latitude', 'Longitude', 'Pipeline match', 'Tax account IDs', 'Location query', 'Town'].map(c => lead[c]).join('|'));
+    if (loc) place(rec, loc);
     else rec.precision = 'Not located';
     report.locations[id] = `${lead['Name']}: ${rec.precision}${loc ? ' via ' + loc.via : ''}`;
   }
@@ -235,7 +289,8 @@ async function main() {
       const [la, lo] = offset(L.lat, L.lon, (Number(id.slice(-3)) * 97) % 360, 120);
       loc = { lat: la, lon: lo, precision: L.precision.includes('approximate') ? L.precision : 'Community location (lot not pinpointed)', via: 'Placed at its community: ' + lead['Name'] };
     }
-    if (loc) Object.assign(rec, { lat: round(loc.lat, 5), lon: round(loc.lon, 5), precision: loc.precision, locatedBy: loc.via });
+    loc = guardPin(id, loc, ['Latitude', 'Longitude', 'Address', 'Subdivision or lead'].map(c => li[c]).join('|'));
+    if (loc) place(rec, loc);
     else rec.precision = 'Not located';
     report.locations[id] = `${rec.name}: ${rec.precision}${loc ? ' via ' + loc.via : ''}`;
   }
@@ -380,6 +435,7 @@ async function main() {
     report.steps.mdServices[base] = entry;
   }
 
+  finish(out);
   const recs = Object.values(out);
   report.summary = {
     leads: leads.length, listings: listings.length,
@@ -387,7 +443,7 @@ async function main() {
     exact: recs.filter(exact).length,
     approximate: recs.filter(r => r.lat != null && !exact(r)).length,
     notLocated: recs.filter(r => r.lat == null).map(r => r.name),
-    withTerrain: recs.filter(r => r.terrain).length, withTiming: recs.filter(r => r.timing).length, withPrice: recs.filter(r => r.price).length,
+    withTerrain: recs.filter(r => r.terrain).length, withTiming: recs.filter(r => r.timing).length, withPrice: recs.filter(r => r.price).length, withFit: recs.filter(r => r.fit).length,
     byPrecision: recs.reduce((m, r) => ((m[r.precision] = (m[r.precision] || 0) + 1), m), {}),
   };
   report.errors = report.errors.slice(0, 60);
@@ -415,6 +471,11 @@ if (process.argv.includes('--selftest')) {
   };
   console.log(checks, { top });
   process.exit(Object.values(checks).every(Boolean) ? 0 : 1);
+} else if (process.argv.includes('--offline')) {
+  const e = readJson('data/enriched.json', null); if (!e) throw new Error('No data/enriched.json to work from.');
+  finish(e.places);
+  fs.writeFileSync(path.join(ROOT, 'data/enriched.json'), JSON.stringify(e, null, 1));
+  console.log('fit scores:', Object.values(e.places).filter(r => r.fit).length);
 } else {
   main().catch(e => { console.error(e); process.exit(1); });
 }

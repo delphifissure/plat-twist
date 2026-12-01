@@ -29,13 +29,14 @@ jobs:
         with:
           node-version: 22
       - run: npm ci --ignore-scripts
+      - run: npm test
       - run: node scripts/enrich.mjs --selftest
       - run: node scripts/enrich.mjs
       - name: Commit results
         run: |
           git config user.name "plat-twist-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/enriched.json data/enrichment-report.json data/pipeline-features.json data/alerts.json
+          git add data/enriched.json data/enrichment-report.json data/pipeline-features.json data/alerts.json data/events.json data/notify.json
           git diff --cached --quiet && exit 0
           git commit -m "Update enriched data"
           git pull --rebase

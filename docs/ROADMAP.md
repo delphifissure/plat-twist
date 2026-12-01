@@ -4,6 +4,8 @@ The goal is a service that runs itself. Each item below moves a routine decision
 
 ## 1. Rules engine for routine decisions
 
+Done 2026-12-01. The rules are in `scripts/rules/`, the findings format is in `docs/FINDINGS.md`, and `npm test` runs the tests. The pin and row-count checks live in `scripts/enrich.mjs` and `scripts/data.test.mjs`.
+
 Create `scripts/rules/` with one small module per decision and a test file for each, run by `npm test`.
 
 | Decision | Rule to implement |
@@ -28,6 +30,8 @@ Download owner and last-sale fields for tracked tax accounts from the MD iMAP Ma
 Use the county Residential Development Pipeline editions over several years to measure months from each stage to first permits. Replace the guesses in `data/settings.json` under `timing`.
 
 ## 4. Fit score and criteria
+
+Done 2026-12-01, early, because the alert rule in item 1 needs it. The rule is `scripts/rules/fit.mjs`. The weights are starting guesses.
 
 Add a `criteria` block to `data/settings.json`: target price, ceiling, minimum view score, areas. Compute a fit score per place. Sort the site by it by default.
 

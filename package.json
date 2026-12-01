@@ -8,7 +8,9 @@
     "build": "next build",
     "start": "next start",
     "enrich": "node scripts/enrich.mjs",
-    "selftest": "node scripts/enrich.mjs --selftest"
+    "selftest": "node scripts/enrich.mjs --selftest",
+    "test": "node --test \"scripts/**/*.test.mjs\"",
+    "apply": "node scripts/apply.mjs"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
