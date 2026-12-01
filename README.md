@@ -32,7 +32,9 @@ npm install
 npm run dev
 ```
 
-To deploy, import this repository in Vercel. It is a standard Next.js project and needs no settings or environment variables.
+To deploy, import this repository in Vercel. It is a standard Next.js project and needs no settings.
+
+Optional: to show Google Street View inside each place page, create a Google Maps Platform API key limited to the Maps Embed API and to this site's address, then add it in Vercel as the environment variable `NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY` and redeploy. Without the key the page shows a link to Street View instead.
 
 ## Data sources
 
