@@ -23,7 +23,8 @@ const GROUP: Record<string, Group> = {
   'Selling': 'market', 'Lot listed': 'market', 'Coming soon': 'soon', 'Plat filed': 'soon', 'Site work started': 'soon', 'Sold out': 'soldout',
 };
 
-let cache: { places: Place[]; builders: Builder[]; plans: Plan[]; generatedAt: string | null; settings: any } | null = null;
+export type Change = { date: string; id: string; name: string; what: string; from: string; to: string; source: Link | null };
+let cache: { changes: Change[]; alerts: any[]; places: Place[]; builders: Builder[]; plans: Plan[]; generatedAt: string | null; settings: any } | null = null;
 
 export function loadData() {
   if (cache) return cache;
@@ -32,7 +33,7 @@ export function loadData() {
   const E = (id: string) => enriched.places?.[id] ?? {};
   const listedSubs = new Set(listings.map(l => l['Subdivision or lead']));
   const places: Place[] = []; const builders: Builder[] = [];
-  const blank = { likelyBuilder: null, nearbyBuilders: [] as { builder: string; community: string; miles: number }[], leadId: '', leadName: '', lot: '', plan: '', sqft: null, planBase: null, acres: null, water: '', sewer: '', schools: '', listingViewType: '', listingViewFeature: '' };
+  const blank = { myStatus: '', myNotes: '', likelyBuilder: null, nearbyBuilders: [] as { builder: string; community: string; miles: number }[], leadId: '', leadName: '', lot: '', plan: '', sqft: null, planBase: null, acres: null, water: '', sewer: '', schools: '', listingViewType: '', listingViewFeature: '' };
   for (const l of leads) {
     if (l['Stage'] === 'Builder only') { builders.push({ name: l['Name'], area: l['Area'], links: links(l['Builder website']), contact: l['Sales contact'], summary: l['Price and stage'], nextStep: l['Next step'] }); continue; }
     if (l['Kind'] === 'Lot for sale' && listedSubs.has(l['Name'].split(',')[0])) continue; // shown as its listing instead
@@ -60,11 +61,13 @@ export function loadData() {
       sources: links(f['Sources']), files: '', owner: '', lastChecked: f['Last updated'], approved: null, built: null, sfLeft: null,
       price: num(f['Listed price']), priceHigh: null, priceKind: num(f['Listed price']) ? 'listed' : null, priceCovers: f['Price covers'], priceModel: null, timing: null,
       lat: e.lat ?? null, lon: e.lon ?? null, precision: e.precision ?? 'Not located yet', locatedBy: e.locatedBy ?? '', approx: /approximate|not pinpointed/i.test(e.precision ?? ''),
-      terrain: e.terrain ?? null, parcelAcres: null, likelyBuilder: null, nearbyBuilders: [],
+      terrain: e.terrain ?? null, parcelAcres: null, likelyBuilder: null, nearbyBuilders: [], myStatus: '', myNotes: '',
       leadId: lead && !(lead['Kind'] === 'Lot for sale') ? lead['Lead ID'] : '', leadName: f['Subdivision or lead'], lot: f['Lot or homesite'], plan: f['Plan name'], sqft: num(f['Home sq ft']), planBase: num(f['Plan base price']),
       acres: num(f['Lot acres']), water: f['Water'], sewer: f['Sewer'], schools: f['Schools (elementary, middle, high)'], listingViewType: f['View type'], listingViewFeature: f['View feature'],
     });
   }
+  const human = JSON.parse(file('human.json')) as Record<string, { status?: string; notes?: string }>;
+  for (const p of places) { const h = human[p.id]; if (h) { p.myStatus = h.status && h.status !== 'To look into' ? h.status : ''; p.myNotes = h.notes ?? ''; } }
   // For communities with no builder named, list the builders selling at the nearest communities. Evidence only.
   const sellers = places.filter(x => x.kind === 'community' && x.group === 'market' && x.lat != null && !x.approx && x.builder && !/^Not |^Your/.test(x.builder));
   for (const p of places) {
@@ -72,7 +75,9 @@ export function loadData() {
     p.nearbyBuilders = sellers.map(s => ({ builder: s.builder, community: s.name, miles: Math.round(Math.hypot((s.lat! - p.lat!) * 69, (s.lon! - p.lon!) * 53.4) * 10) / 10 })).filter(s => s.miles <= 6).sort((a, b) => a.miles - b.miles).slice(0, 3);
   }
   const plans: Plan[] = parseCsv(file('plans.csv')).map(r => ({ builder: r['Builder'], community: r['Community'], leadName: r['Lead name'], plan: r['Plan'], type: r['Home type'], beds: num(r['Beds']), baths: num(r['Baths']), garage: num(r['Garage']), sqft: num(r['Sq ft']), price: num(r['From price']), tour: r['3D tour listed'] === 'Yes', source: links(r['Source'])[0] ?? null }));
-  cache = { places, builders, plans, generatedAt: enriched.generatedAt ?? null, settings };
+  const changes: Change[] = parseCsv(file('changelog.csv')).map(r => ({ date: r['Date'], id: r['ID'], name: r['Name'], what: r['What changed'], from: r['From'], to: r['To'], source: links(r['Source'])[0] ?? null })).reverse();
+  const alerts = JSON.parse(file('alerts.json'));
+  cache = { changes, alerts, places, builders, plans, generatedAt: enriched.generatedAt ?? null, settings };
   return cache;
 }
 

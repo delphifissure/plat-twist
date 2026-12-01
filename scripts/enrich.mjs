@@ -181,7 +181,24 @@ async function main() {
   const out = {};
   // ----- locations for leads -----
   const feats = await loadPipeline();
-  fs.writeFileSync(path.join(ROOT, 'data/pipeline-features.json'), JSON.stringify(feats.map(f => ({ ...f, lat: round(f.lat, 5), lon: round(f.lon, 5) })), null, 1));
+  // Watch the county pipeline layer for new projects and changed unit counts. The daily update reads data/alerts.json and clears it.
+  try {
+    const before = JSON.parse(read('data/pipeline-features.json')); const alerts = JSON.parse(read('data/alerts.json'));
+    const key = f => f.attrs.SUBDIVID || f.attrs.Subdivision; const old = new Map(before.map(f => [key(f), f]));
+    const day = new Date().toISOString().slice(0, 10);
+    if (feats.length && before.length) {
+      for (const f of feats) {
+        const o = old.get(key(f)); const name = String(f.attrs.Subdivision || '').trim();
+        if (!o) alerts.push({ date: day, kind: 'New project on the county pipeline map', name, id: f.attrs.SUBDIVID || '', detail: `${f.attrs.A_ApprovedUnits ?? '?'} approved units, ${f.attrs.Planning_Region || ''}`, lat: f.lat, lon: f.lon });
+        else for (const [field, label] of [['A_ApprovedUnits', 'Approved units'], ['B_RecordedLots', 'Recorded lots'], ['C_DevelopedOrPermittedUnits', 'Built or permitted units']])
+          if (o.attrs[field] !== f.attrs[field]) alerts.push({ date: day, kind: `${label} changed on the county pipeline map`, name, id: f.attrs.SUBDIVID || '', detail: `${o.attrs[field] ?? 'blank'} to ${f.attrs[field] ?? 'blank'}` });
+      }
+      const now = new Set(feats.map(key));
+      for (const f of before) if (!now.has(key(f))) alerts.push({ date: day, kind: 'Project removed from the county pipeline map', name: String(f.attrs.Subdivision || '').trim(), id: f.attrs.SUBDIVID || '', detail: 'Often means it is built out.' });
+      fs.writeFileSync(path.join(ROOT, 'data/alerts.json'), JSON.stringify(alerts, null, 1) + '\n');
+    }
+  } catch (e) { report.errors.push('pipeline watch: ' + e.message); }
+  if (feats.length) fs.writeFileSync(path.join(ROOT, 'data/pipeline-features.json'), JSON.stringify(feats.map(f => ({ ...f, lat: round(f.lat, 5), lon: round(f.lon, 5) })), null, 1));
   const townCount = {};
   for (const lead of leads) {
     const id = lead['Lead ID']; const rec = { id, name: lead['Name'] }; out[id] = rec;
@@ -320,7 +337,7 @@ async function main() {
   }
 
   // ----- price range from the nearest priced new-home communities -----
-  const comps = leads.filter(l => Number(l['Price low']) > 0 && out[l['Lead ID']].lat != null && l['Kind'] !== 'Lot for sale')
+  const comps = leads.filter(l => Number(l['Price low']) > 0 && exact(out[l['Lead ID']]) && l['Kind'] !== 'Lot for sale')
     .map(l => ({ name: l['Name'], low: Number(l['Price low']), high: Number(l['Price high']) || Number(l['Price low']), o: out[l['Lead ID']] }));
   for (const lead of leads) {
     const rec = out[lead['Lead ID']];

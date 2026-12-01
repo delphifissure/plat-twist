@@ -125,3 +125,11 @@ h1, h2, h3 { margin: 0; line-height: 1.2; }
 .plan { display: flex; flex-direction: column; gap: 2px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; background: #fff; font-size: 13px; }
 .plan:hover { border-color: var(--ink); }
 .plan b { font-size: 15px; } .plan strong { margin-top: 4px; }
+
+.mine { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 999px; background: var(--ink); color: #fff; font: 600 11px/1.6 system-ui, sans-serif; vertical-align: middle; }
+.mine-line { margin: 2px 0; } .mine-line .mine { margin-left: 0; }
+.check { font-size: 13px; display: inline-flex; gap: 5px; align-items: center; }
+.stale { background: #fff3cd; border: 1px solid #e0c36a; border-radius: 8px; padding: 8px 12px; }
+.feed { list-style: none; padding: 0; margin: 0; }
+.feed li { padding: 10px 0; border-top: 1px solid var(--line); }
+.feed time { color: var(--muted); font-size: 13px; margin-right: 8px; }

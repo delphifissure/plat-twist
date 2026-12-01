@@ -16,6 +16,7 @@ export type Place = {
   timing: { start: string; end: string; overdue: boolean; basis: string } | null;
   lat: number | null; lon: number | null; precision: string; locatedBy: string; approx: boolean;
   terrain: Terrain | null; parcelAcres: number | null;
+  myStatus: string; myNotes: string;
   likelyBuilder: { name: string; confidence: string; basis: string } | null; nearbyBuilders: { builder: string; community: string; miles: number }[];
   // home and lot details
   leadId: string; leadName: string; lot: string; plan: string; sqft: number | null; planBase: number | null; acres: number | null;

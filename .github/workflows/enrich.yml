@@ -3,11 +3,14 @@ name: Enrich data
 # Runs when the CSV data, the settings or the scripts change, or when started by hand.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '50 8 * * *' # every day at 08:50 UTC, before the daily update
   push:
     branches: [main]
     paths:
       - data/leads.csv
       - data/listings.csv
+      - data/plans.csv
       - data/settings.json
       - scripts/**
       - .github/workflows/enrich.yml
@@ -32,7 +35,7 @@ jobs:
         run: |
           git config user.name "plat-twist-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/enriched.json data/enrichment-report.json data/pipeline-features.json
+          git add data/enriched.json data/enrichment-report.json data/pipeline-features.json data/alerts.json
           git diff --cached --quiet && exit 0
           git commit -m "Update enriched data"
           git pull --rebase

@@ -40,6 +40,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
         <div>
           <span className={`tag ${p.group}`}>{GROUP_LABEL[p.group]}{p.kind === 'community' ? ` · ${p.stage}` : p.kind === 'lot' ? ' · Lot only' : ' · Home and lot'}</span>
           <h1>{p.name}</h1>
+          {(p.myStatus || p.myNotes) && <p className="mine-line">{p.myStatus && <span className="mine">{p.myStatus}</span>} {p.myNotes}</p>}
           <p className="sub">{[p.kind !== 'community' && p.leadName !== p.name.split(',')[0] ? p.leadName : '', p.lot, p.area].filter(Boolean).join(' · ')}</p>
         </div>
         <div className="detail-price">

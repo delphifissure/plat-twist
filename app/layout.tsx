@@ -20,7 +20,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <span>Plat Twist</span>
           </Link>
           <span className="tagline">Homes near Frederick, MD before they are listed</span>
-          <nav><Link href="/">Map</Link><Link href="/about">How it works</Link></nav>
+          <nav><Link href="/">Map</Link><Link href="/updates">Updates</Link><Link href="/about">How it works</Link></nav>
         </header>
         {children}
       </body>
