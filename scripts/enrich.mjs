@@ -16,6 +16,7 @@ import { worthAlert } from './rules/alert.mjs';
 import { pinMove } from './rules/believable.mjs';
 import { recordPipeline } from './rules/timing.mjs';
 import { mailKey, careOfCompany, findEntity } from './rules/builder.mjs';
+import { recordPoints, replayDem } from './lib/terrain.mjs';
 import { TileDem, Mask, ringMetrics, slopeAt, viewshed, horizon, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -253,6 +254,41 @@ function finish(out) {
   fs.writeFileSync(path.join(ROOT, 'data/events.json'), '[]\n');
 }
 
+// ---------- Sharper ground and tree cover near the site ----------
+// Maryland 1 m LiDAR bare-earth elevation, and the statewide 30 m tree canopy cover layer (NASA CMS and UMD, 2011 to 2013). Both from MD iMAP.
+const LIDAR = ['https://mdgeodata.md.gov/lidar/rest/services/Frederick/MD_frederick_dem_m/ImageServer', 'https://mdgeodata.md.gov/lidar/rest/services/Statewide/MD_statewide_dem_m/ImageServer'];
+const CANOPY = 'https://mdgeodata.md.gov/imap/rest/services/Biota/MD_CanopyCover/ImageServer';
+async function samplePoints(base, points) {
+  const body = new URLSearchParams({ geometry: JSON.stringify({ points: points.map(p => [p[1], p[0]]), spatialReference: { wkid: 4326 } }), geometryType: 'esriGeometryMultipoint', returnFirstValueOnly: 'true', interpolation: 'RSP_BilinearInterpolation', f: 'json' });
+  for (let t = 0; t < 2; t++) {
+    try {
+      const res = await fetch(base + '/getSamples', { method: 'POST', body, headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(45000) });
+      const j = await res.json(); if (!res.ok || !j.samples) throw new Error('HTTP ' + res.status + ' ' + JSON.stringify(j.error || '').slice(0, 120));
+      const out = new Array(points.length).fill(NaN); for (const s of j.samples) out[s.locationId] = Number(s.value);
+      return out;
+    } catch (e) { if (t === 1) report.errors.push(`${e.message || e} for ${base.slice(0, 120)}`); else await sleep(1500); }
+  }
+  return null;
+}
+let fineOff = 0; // stop asking after repeated failures, so a server outage does not slow the whole run
+async function fineGround(lat, lon, V) {
+  if (fineOff >= 3) return {};
+  const measure = d => { const ring = ringMetrics(d, lat, lon, V.ringMeters, V.steepSlopePct); return { ring, sl: slopeAt(d, lat, lon) }; };
+  const points = recordPoints(measure); const out = {};
+  for (const base of LIDAR) {
+    const v = await samplePoints(base, points); if (!v) { fineOff++; break; }
+    if (v.some(Number.isNaN)) continue; // outside this layer
+    Object.assign(out, measure(replayDem(points, v))); fineOff = 0; break;
+  }
+  const c = await samplePoints(CANOPY, points);
+  if (c && !c.every(Number.isNaN)) {
+    const cover = replayDem(points, c); const ok = c.filter(x => !Number.isNaN(x));
+    out.canopyPct = ok.reduce((s, x) => s + x, 0) / ok.length;
+    out.canopyAlong = az => { let s = 0, n = 0; for (let d = 30; d <= V.ringMeters; d += 30) { const x = cover.sample(...offset(lat, lon, az, d)); if (!Number.isNaN(x)) { s += x; n++; } } return n ? s / n : null; };
+  }
+  return out;
+}
+
 function monthsAdd(dateStr, months) { const d = new Date(dateStr + 'T00:00:00Z'); d.setUTCMonth(d.getUTCMonth() + months); return d.toISOString().slice(0, 10); }
 
 async function main() {
@@ -370,9 +406,11 @@ async function main() {
   for (const rec of Object.values(out)) {
     if (!haveDem || !exact(rec)) continue;
     const { lat, lon } = rec;
-    const ring = ringMetrics(dem, lat, lon, V.ringMeters, V.steepSlopePct);
+    let ring = ringMetrics(dem, lat, lon, V.ringMeters, V.steepSlopePct);
     if (Number.isNaN(ring.siteM)) continue;
-    const sl = slopeAt(dem, lat, lon);
+    let sl = slopeAt(dem, lat, lon);
+    const fine = await fineGround(lat, lon, V);
+    if (fine.ring) { ring = fine.ring; sl = fine.sl; }
     let visProt = 0, visAll = 0;
     const vs = viewshed(dem, lat, lon, V.eyeHeightMeters, V.viewshedRadiusKm * 1000, (la, lo, d) => { visAll += d; if (haveMask && mask.has(la, lo)) visProt += d; });
     const seen = [];
@@ -391,11 +429,14 @@ async function main() {
       return d > 250 && d <= V.pipelineInViewRadiusKm * 1000 && lineOfSight(dem, lat, lon, V.eyeHeightMeters, o.lat, o.lon, 9);
     }).map(l => l['Name']);
     const openPct = vs.openShare * 100;
+    const viewAz = vs.sectorShare.indexOf(Math.max(...vs.sectorShare)) * 22.5;
+    const canopyViewPct = fine.canopyAlong ? fine.canopyAlong(viewAz) : null;
     const types = [];
     if (seen.some(s => s.group === 'Mountains' && s.distMi <= V.mountainViewMaxMi)) types.push('Mountains');
     if (seen.some(s => s.group === 'Lake')) types.push('Lake');
     if (openPct >= V.longViewOpenPct && ring.heightAboveM > 3) types.push('Long valley view');
     if (!types.length) types.push(openPct < V.enclosedOpenPct ? 'Enclosed' : 'Rolling hills');
+    if (canopyViewPct != null && canopyViewPct >= V.woodedCanopyPct) types.push('Wooded');
     const protShare = haveMask && visAll ? visProt / visAll : null;
     const parts = {
       base: S.base,
@@ -404,6 +445,7 @@ async function main() {
       protectedInView: protShare == null ? null : round(S.protectedInView * protShare, 1),
       steepForeground: round(S.unbuildableForeground * ring.steepShare, 1),
       pipelineInView: S.perPipelineProjectInView * Math.min(S.maxPipelineProjectsCounted, pipelineInView.length),
+      treeCover: canopyViewPct == null ? null : round(S.treesTowardView * canopyViewPct / 100, 1),
     };
     const score = Math.max(0, Math.min(100, Math.round(Object.values(parts).reduce((s, v) => s + (v || 0), 0))));
     rec.terrain = {
@@ -412,7 +454,8 @@ async function main() {
       openPct: round(openPct, 1), sectors: vs.sectorShare.map(v => round(v, 3)), sectorFarMi: vs.sectorFarM.map(v => round(v / 1609.34, 1)),
       protectedPct: protShare == null ? null : round(protShare * 100), landmarks: seen, viewTypes: types, pipelineInView,
       score, scoreParts: parts,
-      elevM: round(ring.siteM, 1), viewAz: vs.sectorShare.indexOf(Math.max(...vs.sectorShare)) * 22.5, dropAz: ring.dropAz,
+      groundSource: fine.ring ? 'Maryland 1 m LiDAR' : '30 m terrain tiles', canopyPct: fine.canopyPct == null ? null : round(fine.canopyPct), canopyViewPct: canopyViewPct == null ? null : round(canopyViewPct),
+      elevM: round(ring.siteM, 1), viewAz, dropAz: ring.dropAz,
       horizon: horizon(dem, lat, lon, V.eyeHeightMeters),
     };
   }
@@ -481,7 +524,7 @@ async function main() {
     exact: recs.filter(exact).length,
     approximate: recs.filter(r => r.lat != null && !exact(r)).length,
     notLocated: recs.filter(r => r.lat == null).map(r => r.name),
-    withTerrain: recs.filter(r => r.terrain).length, withTiming: recs.filter(r => r.timing).length, withPrice: recs.filter(r => r.price).length, withFit: recs.filter(r => r.fit).length,
+    withTerrain: recs.filter(r => r.terrain).length, withLidar: recs.filter(r => r.terrain?.groundSource === 'Maryland 1 m LiDAR').length, withCanopy: recs.filter(r => r.terrain?.canopyViewPct != null).length, withTiming: recs.filter(r => r.timing).length, withPrice: recs.filter(r => r.price).length, withFit: recs.filter(r => r.fit).length,
     byPrecision: recs.reduce((m, r) => ((m[r.precision] = (m[r.precision] || 0) + 1), m), {}),
   };
   report.errors = report.errors.slice(0, 60);
@@ -504,6 +547,7 @@ if (process.argv.includes('--selftest')) {
     lowGroundBlockedEast: lowV.sectorShare[4] < lowV.sectorShare[12],
     losOverHillBlocked: lineOfSight(hill, bl, bo, 5, ...offset(39.4, -77.4, 90, 1500), 0) === false,
     losOnFlat: lineOfSight(hill, bl, bo, 5, ...offset(bl, bo, 270, 2000), 0) === true,
+    replaySameAsDirect: (() => { const m = d => ringMetrics(d, 39.4, -77.4, 300, 25); const pts = recordPoints(m); const r = m(replayDem(pts, pts.map(p => hill.sample(p[0], p[1])))); return Math.abs(r.dropM - top.dropM) < 1e-9 && r.steepShare === top.steepShare; })(),
     addressForms: parcelAddressForms('9702 Mount Tabor Road, Middletown, MD 21769').exact === '9702 MOUNT TABOR RD' && parcelAddressForms('0 Mountain Church Rd') === null && parcelAddressForms('Jesse Smith Rd, Frederick') === null,
     maskFill: m.has(39.32, -77.48) && !m.has(39.4, -77.4) && !m.has(39.6, -77.4),
     slopeFacesEast: dirName(slopeAt(hill, ...offset(39.4, -77.4, 90, 300)).faces) === 'E',

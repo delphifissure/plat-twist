@@ -3,7 +3,7 @@ export type Terrain = {
   elevFt: number; heightAboveFt: number; slopePct: number; faces: string; dropFt: number; dropDir: string; gradePct: number; steepPct: number;
   openPct: number; sectors: number[]; sectorFarMi: number[]; protectedPct: number | null;
   landmarks: { name: string; group: string; distMi: number; dir: string; az?: number }[]; elevM?: number; viewAz?: number; dropAz?: number; horizon?: number[][]; viewTypes: string[]; pipelineInView: string[];
-  score: number; scoreParts: Record<string, number | null>;
+  score: number; scoreParts: Record<string, number | null>; groundSource?: string; canopyPct?: number | null; canopyViewPct?: number | null;
 };
 export type Group = 'market' | 'soon' | 'predicted' | 'soldout';
 export type Place = {

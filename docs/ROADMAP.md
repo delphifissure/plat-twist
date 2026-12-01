@@ -48,8 +48,8 @@ Add favorite and rule-out buttons stored in the browser first. Move to a small h
 ## 6. Better views
 
 - Done 2026-12-01. Checked the 3D view in a browser. "From the site" was about 200 m in the air. It now stands 17 m above the ground at the pin. The Maryland six-inch imagery loads and now covers the whole view.
-- Use the Maryland 1 m LiDAR bare-earth elevation for the ring measurements.
-- Tree cover from a public canopy layer, so a wooded lot does not score as an open view.
+- Done 2026-12-01. The ring measurements use the Maryland 1 m LiDAR bare-earth elevation from MD iMAP, with the 30 m tiles as a fallback.
+- Done 2026-12-01. Tree cover toward the view comes from the MD iMAP canopy cover layer and lowers the view score. The layer is from 2011 to 2013 at 30 m. Still open: a newer or sharper canopy source.
 - Google Photorealistic 3D Tiles is the only route to true 3D with trees and buildings. It needs a billing account. Do not add it without asking.
 
 ## 7. Site development cost

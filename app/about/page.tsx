@@ -35,7 +35,8 @@ export default function About() {
       <h2>How the view is measured</h2>
       <p>Elevation comes from AWS Terrain Tiles, which are built from USGS 3DEP data, at about 30 meters per pixel. From each exact pin the site measures:</p>
       <ul>
-        <li>How high the site sits above the ground {settings.view.ringMeters} meters away.</li>
+        <li>How high the site sits above the ground {settings.view.ringMeters} meters away. This and the next two measures use the Maryland 1 meter LiDAR bare-earth elevation from MD iMAP where it answers.</li>
+        <li>How much of the first {settings.view.ringMeters} meters toward the most open view is under trees, from the Maryland canopy cover layer (NASA and the University of Maryland, mapped 2011 to 2013 at 30 meters). Full tree cover takes {-settings.score.treesTowardView} points off the score, and {settings.view.woodedCanopyPct}% or more adds the label Wooded.</li>
         <li>The biggest drop within {settings.view.ringMeters} meters and the grade in that direction. A steep drop makes it less likely that something is built in front of the view.</li>
         <li>How much ground within {settings.view.viewshedRadiusKm} km is in line of sight from {settings.view.eyeHeightMeters} meters above the ground, about a second-floor window.</li>
         <li>Whether Sugarloaf Mountain, South Mountain, Catoctin Mountain or Lake Linganore is in line of sight.</li>

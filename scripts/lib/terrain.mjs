@@ -239,3 +239,16 @@ export class Mask {
     return this.data[r * this.w + c] === 1;
   }
 }
+
+// Sharper data comes from a web service that answers a list of points, not one point at a time.
+// recordPoints runs a measurement once to learn which points it reads. replayDem then serves the fetched values to the same measurement.
+const pointKey = (lat, lon) => lat.toFixed(6) + ',' + lon.toFixed(6);
+export function recordPoints(measure) {
+  const pts = new Map();
+  measure({ sample: (lat, lon) => { pts.set(pointKey(lat, lon), [lat, lon]); return 0; } });
+  return [...pts.values()];
+}
+export function replayDem(points, values) {
+  const m = new Map(points.map((p, i) => [pointKey(p[0], p[1]), values[i]]));
+  return { sample: (lat, lon) => m.get(pointKey(lat, lon)) ?? NaN };
+}

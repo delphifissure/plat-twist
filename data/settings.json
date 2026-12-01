@@ -10,7 +10,8 @@
     "landmarkMaxKm": 30,
     "longViewOpenPct": 12,
     "enclosedOpenPct": 3,
-    "mountainViewMaxMi": 8
+    "mountainViewMaxMi": 8,
+    "woodedCanopyPct": 60
   },
   "score": {
     "base": 50,
@@ -20,7 +21,8 @@
     "unbuildableForeground": 15,
     "buildableInView": -25,
     "perPipelineProjectInView": -10,
-    "maxPipelineProjectsCounted": 3
+    "maxPipelineProjectsCounted": 3,
+    "treesTowardView": -20
   },
   "timing": {
     "note": "Months from the stage date to first homes, low and high. Starting guesses. A stage is replaced by a measured range once 8 tracked projects have gone from that stage to their first permit on the county pipeline map. Measured stages are listed under measured.",

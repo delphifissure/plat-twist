@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 const FIT_LABEL: Record<string, string> = { price: 'Price, out of 40', view: 'View, out of 30', kind: 'Kind of opportunity, out of 20', area: 'Area, out of 10' };
 const PART_LABEL: Record<string, string> = {
   base: 'Starting score', dropOff: 'Drop-off near the house site', downslopeGrade: 'Downhill grade toward the view',
-  protectedInView: 'Protected land in view', steepForeground: 'Steep ground nearby that is hard to build on', pipelineInView: 'Planned projects in view',
+  protectedInView: 'Protected land in view', steepForeground: 'Steep ground nearby that is hard to build on', pipelineInView: 'Planned projects in view', treeCover: 'Tree cover toward the view',
 };
 
 export default async function PlacePage({ params }: { params: Promise<{ id: string }> }) {
@@ -32,7 +32,7 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
     t && t.protectedPct == null && 'Protected land in view.',
     'Buildable land in view. This needs county zoning data.',
     'Site development cost. The cost inputs are still blank.',
-    'Trees and buildings. Views are measured on bare ground.',
+    t && t.canopyViewPct != null ? 'Trees today. Tree cover is from 2011 to 2013, and the wider view is still measured on bare ground. Buildings are not included.' : 'Trees and buildings. Views are measured on bare ground.',
     p.kind === 'community' && t && 'Individual lots. Terrain is measured at one point near the center of the site.',
   ].filter(Boolean) as string[];
   return (
@@ -75,9 +75,11 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
                 <tr><th>Grade in that direction</th><td>{t.gradePct}%</td></tr>
                 <tr><th>Slope at the site</th><td>{t.slopePct}%, facing {t.faces}</td></tr>
                 <tr><th>Open view within {settings.view.viewshedRadiusKm} km</th><td>{t.openPct}% of the ground</td></tr>
+                {t.canopyViewPct != null && <tr><th>Tree cover toward the view, within {settings.view.ringMeters} m</th><td>{t.canopyViewPct}%{t.canopyPct != null ? `. All around the site: ${t.canopyPct}%` : ''}</td></tr>}
                 <tr><th>Protected land in view</th><td>{t.protectedPct == null ? 'Not calculated' : t.protectedPct + '%'}</td></tr>
                 <tr><th>Planned projects in view</th><td>{t.pipelineInView.length ? t.pipelineInView.join(', ') : 'None of the tracked projects'}</td></tr>
               </tbody></table>
+              <p className="muted">Ground near the site: {t.groundSource ?? '30 m terrain tiles'}. The wider view uses 30 m terrain tiles.{t.canopyViewPct != null ? ' Tree cover is from the Maryland canopy cover layer, mapped 2011 to 2013 at 30 m.' : ''}</p>
               <h3>How the score adds up</h3>
               <table className="kv parts"><tbody>
                 {Object.entries(t.scoreParts).map(([k, v]) => <tr key={k}><th>{PART_LABEL[k] ?? k}</th><td>{v == null ? 'not included' : (k !== 'base' && v > 0 ? '+' : '') + v}</td></tr>)}
