@@ -1,1 +1,714 @@
-{}
+{
+ "S-1145": {
+  "name": "Estates at Rosehaven Manor",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 67,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR13": {
+  "name": "Cannon Hill",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "R-1403": {
+  "name": "Gordon Mill",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR9": {
+  "name": "Bloomfields (Age Restricted)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 477,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-EM2": {
+  "name": "Southgate",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 40,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1153": {
+  "name": "Carroll Manor PUD",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 25,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "SP-13-18": {
+  "name": "Libertytown Gardens",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 2,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-ALL": {
+  "name": "Municipal Totals(Non-City of Fred.)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 1389,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR": {
+  "name": "City of Frederick Totals",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 5246,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR23": {
+  "name": "Kellerton",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 508,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-NM6": {
+  "name": "Marley Commons",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 11,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR27": {
+  "name": "Renn Quarter",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 640,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829": {
+  "name": "Eaglehead Subtotal",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 2634,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-EM1": {
+  "name": "Brookfield Phase 5",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1169": {
+  "name": "Ridges at Long Branch (Ratley)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 1,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR39": {
+  "name": "Waverly View",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 644,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR32": {
+  "name": "Sycamore Springs",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 9,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-077": {
+  "name": "Kidwiler Park/Farms",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 18,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1123": {
+  "name": "Mill Creek",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 6,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1157": {
+  "name": "Mayne Property",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-MY3": {
+  "name": "Quail Run",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-BR1": {
+  "name": "Brunswick Crossing",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 1335,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR25": {
+  "name": "Monocacy Center",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 449,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "ALL": {
+  "name": "County Total (Not-Municipal, Majors)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 3049,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1167": {
+  "name": "Casey PUD (Cherry Run)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "R-1404": {
+  "name": "Daysville Glen PUD*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-NM1": {
+  "name": "Calumet",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-TH2": {
+  "name": "Mechanicstown",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-TH4": {
+  "name": "Mountain Brooke",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1143": {
+  "name": "Park Place at Ballenger",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 22,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "R-1901": {
+  "name": "Cromwell PUD (Age Restricted)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 153,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-TH7": {
+  "name": "The Meadows",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1113": {
+  "name": "KnowledgeFarmsMXD (Age Res.)*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "SP-89-19": {
+  "name": "Jefferson Village (Age Restricted)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-TH1": {
+  "name": "Eyler Road Property",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-NM4": {
+  "name": "Jabez Property",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-MY2": {
+  "name": "Meadowridge Knoll Section II",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 1,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-NM2": {
+  "name": "E Main St",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR11": {
+  "name": "Brickworks",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR1": {
+  "name": "226 W South Street",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR19": {
+  "name": "Grove Hill",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR43": {
+  "name": "Wormans Mill Court Apartments",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR20": {
+  "name": "Hamilton Place",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR26": {
+  "name": "Parkview",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 57,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR37": {
+  "name": "Visitation Academy",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 17,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR14": {
+  "name": "Christoff Annexation*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR5": {
+  "name": "57 Thomas Johnson Drive",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR21": {
+  "name": "Highland Trail",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR38": {
+  "name": "W All Saints Street Habitat",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 6,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR29": {
+  "name": "Rock Hill",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR30": {
+  "name": "Summers Farm",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 34,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR16": {
+  "name": "East Pat Lofts",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR6": {
+  "name": "404-420 E Patrick Street",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR22": {
+  "name": "Homewood",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 254,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-MI1": {
+  "name": "Foxfield Section 6(Active Adult)*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR7": {
+  "name": "800 E Patrick Street",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR8": {
+  "name": "Birdseye",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-MA1": {
+  "name": "Dennis Subdivision",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 2,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR10": {
+  "name": "Bowers",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-NM3": {
+  "name": "England Woods (Age Res.)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-EM3": {
+  "name": "Emmit Ridge II",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "M-3282": {
+  "name": "Daisey's Ridge",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR17": {
+  "name": "Frederick Health Village",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR24": {
+  "name": "Lucas Village",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR18": {
+  "name": "Galleria",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1173": {
+  "name": "Enclave at Clover Hill",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 1,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR42": {
+  "name": "Winpenny Tell*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR35": {
+  "name": "Courtyards at Overlook",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 10,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-084": {
+  "name": "Longview",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-BR2": {
+  "name": "Springdale Summit (Age Restri.)*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-BR3": {
+  "name": "Vista Pointe (Age Restricted)*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR3": {
+  "name": "220 N East Street",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR36": {
+  "name": "Tuscarora Creek",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 813,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR34": {
+  "name": "Corner at Willowdale",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR41": {
+  "name": "Westridge Square",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "MUN-FR33": {
+  "name": "Cascades of Frederick",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 151,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-1065": {
+  "name": "Villages of Urbana Town Center",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 33,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829E": {
+  "name": "Balmoral",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 73,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829B": {
+  "name": "Pinehurst",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 678,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829F": {
+  "name": "Coldstream",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 226,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829H": {
+  "name": "Aspen North",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 108,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829I": {
+  "name": "Alpine",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829T": {
+  "name": "Town Center",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 1098,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829W": {
+  "name": "Westridge",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 186,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829R": {
+  "name": "Lake Anita Louise",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 122,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829N": {
+  "name": "Hamptons East (Creekside)",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 13,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829J": {
+  "name": "Nightingale",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 22,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829Q": {
+  "name": "Bell Farm (Age Restricted)*",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 0,
+  "firstRecorded": null,
+  "firstPermit": null
+ },
+ "S-829G": {
+  "name": "Aspen",
+  "firstSeen": "2026-12-01",
+  "lotsAtFirstSeen": 0,
+  "permitsAtFirstSeen": 146,
+  "firstRecorded": null,
+  "firstPermit": null
+ }
+}
