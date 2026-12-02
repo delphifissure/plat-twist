@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 const FIT_LABEL: Record<string, string> = { price: 'Price, out of 30', view: 'View, out of 45', kind: 'Kind of opportunity, out of 15', area: 'Area, out of 10' };
 const PART_LABEL: Record<string, string> = {
   base: 'Starting score', dropOff: 'Drop-off near the house site', downslopeGrade: 'Downhill grade toward the view',
-  protectedInView: 'Protected land in view', steepForeground: 'Steep ground nearby that is hard to build on', pipelineInView: 'Planned projects in view', treeCover: 'Tree cover toward the view',
+  protectedInView: 'Protected land in view', steepForeground: 'Steep ground nearby that is hard to build on', pipelineInView: 'Planned projects in view', treeCover: 'Trees toward the view that cannot be cleared',
 };
 
 export default async function PlacePage({ params }: { params: Promise<{ id: string }> }) {
@@ -76,11 +76,12 @@ export default async function PlacePage({ params }: { params: Promise<{ id: stri
                 <tr><th>Grade in that direction</th><td>{t.gradePct}%</td></tr>
                 <tr><th>Slope at the site</th><td>{t.slopePct}%, facing {t.faces}</td></tr>
                 <tr><th>Open view within {settings.view.viewshedRadiusKm} km</th><td>{t.openPct}% of the ground</td></tr>
-                {t.canopyViewPct != null && <tr><th>Tree cover toward the view, within {settings.view.ringMeters} m</th><td>{t.canopyViewPct}%{t.canopyPct != null ? `. All around the site: ${t.canopyPct}%` : ''}</td></tr>}
+                {t.canopyViewPct != null && <tr><th>Tree cover toward the view, within {settings.view.ringMeters} m</th><td>{t.canopyViewPct}% today{t.canopyViewClearedPct != null ? `. ${t.canopyViewClearedPct}% if this parcel were cleared` : ''}</td></tr>}
+                {t.viewOnParcelPct != null && <tr><th>How much of that stretch is on this parcel</th><td>{t.viewOnParcelPct}%{t.canopyOnParcelPct != null ? `. Tree cover on the parcel near the site: ${t.canopyOnParcelPct}%` : ''}</td></tr>}
                 <tr><th>Protected land in view</th><td>{t.protectedPct == null ? 'Not calculated' : t.protectedPct + '%'}</td></tr>
                 <tr><th>Planned projects in view</th><td>{t.pipelineInView.length ? t.pipelineInView.join(', ') : 'None of the tracked projects'}</td></tr>
               </tbody></table>
-              <p className="muted">Ground near the site: {t.groundSource ?? '30 m terrain tiles'}. The wider view uses 30 m terrain tiles.{t.canopyViewPct != null ? ' Tree cover is from the Maryland canopy cover layer, mapped 2011 to 2013 at 30 m.' : ''}</p>
+              <p className="muted">Ground near the site: {t.groundSource ?? '30 m terrain tiles'}. The wider view uses 30 m terrain tiles.{t.canopyViewPct != null ? ' Tree cover is from the Maryland canopy cover layer, mapped 2011 to 2013 at 30 m. Trees on this parcel can be cleared, so only trees beyond it count against the score. The parcel outline is from Frederick County GIS.' : ''}</p>
               <h3>How the score adds up</h3>
               <table className="kv parts"><tbody>
                 {Object.entries(t.scoreParts).map(([k, v]) => <tr key={k}><th>{PART_LABEL[k] ?? k}</th><td>{v == null ? 'not included' : (k !== 'base' && v > 0 ? '+' : '') + v}</td></tr>)}

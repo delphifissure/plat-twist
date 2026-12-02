@@ -35,7 +35,7 @@ export function loadData() {
   const E = (id: string) => enriched.places?.[id] ?? {};
   const listedSubs = new Set(listings.map(l => l['Subdivision or lead']));
   const places: Place[] = []; const builders: Builder[] = [];
-  const blank = { site: null, sale: null, fit: null, conflicts: [] as string[], nextCheck: '', myStatus: '', myNotes: '', likelyBuilder: null, nearbyBuilders: [] as { builder: string; community: string; miles: number }[], leadId: '', leadName: '', lot: '', plan: '', sqft: null, planBase: null, acres: null, water: '', sewer: '', schools: '', listingViewType: '', listingViewFeature: '' };
+  const blank = { outline: null, site: null, sale: null, fit: null, conflicts: [] as string[], nextCheck: '', myStatus: '', myNotes: '', likelyBuilder: null, nearbyBuilders: [] as { builder: string; community: string; miles: number }[], leadId: '', leadName: '', lot: '', plan: '', sqft: null, planBase: null, acres: null, water: '', sewer: '', schools: '', listingViewType: '', listingViewFeature: '' };
   for (const l of leads) {
     if (l['Stage'] === 'Builder only') { builders.push({ name: l['Name'], area: l['Area'], links: links(l['Builder website']), contact: l['Sales contact'], summary: l['Price and stage'], nextStep: l['Next step'] }); continue; }
     if (l['Kind'] === 'Lot for sale' && listedSubs.has(l['Name'].split(',')[0])) continue; // shown as its listing instead
@@ -51,7 +51,7 @@ export function loadData() {
       lat: e.lat ?? null, lon: e.lon ?? null, precision: e.precision ?? 'Not located yet', locatedBy: e.locatedBy ?? '', approx: /approximate/i.test(e.precision ?? ''),
       terrain: e.terrain ?? null, parcelAcres: e.parcel?.acres ?? null,
       likelyBuilder: l['Likely builder'] ? { name: l['Likely builder'], confidence: l['Likely builder confidence'], basis: l['Likely builder basis'] } : null,
-      fit: e.fit ?? null, conflicts: split(l['Conflicts']), nextCheck: l['Next check'] ?? '', site: e.site ?? null, sale: e.ownership?.saleDate ? { date: e.ownership.saleDate, price: e.ownership.salePrice ?? null } : null,
+      fit: e.fit ?? null, conflicts: split(l['Conflicts']), nextCheck: l['Next check'] ?? '', outline: e.outline?.rings ?? null, site: e.site ?? null, sale: e.ownership?.saleDate ? { date: e.ownership.saleDate, price: e.ownership.salePrice ?? null } : null,
     });
   }
   const leadByName = (sub: string) => leads.find(l => l['Name'] === sub) ?? leads.find(l => l['Name'].startsWith(sub) || sub.startsWith(l['Name'].split(',')[0]));
@@ -66,7 +66,7 @@ export function loadData() {
       lat: e.lat ?? null, lon: e.lon ?? null, precision: e.precision ?? 'Not located yet', locatedBy: e.locatedBy ?? '', approx: /approximate|not pinpointed/i.test(e.precision ?? ''),
       terrain: e.terrain ?? null, parcelAcres: null, likelyBuilder: null, nearbyBuilders: [], myStatus: '', myNotes: '',
       leadId: lead && !(lead['Kind'] === 'Lot for sale') ? lead['Lead ID'] : '', leadName: f['Subdivision or lead'], lot: f['Lot or homesite'], plan: f['Plan name'], sqft: num(f['Home sq ft']), planBase: num(f['Plan base price']),
-      fit: e.fit ?? null, conflicts: split(f['Conflicts']), nextCheck: f['Next check'] ?? '', site: e.site ?? null, sale: null,
+      fit: e.fit ?? null, conflicts: split(f['Conflicts']), nextCheck: f['Next check'] ?? '', outline: e.outline?.rings ?? null, site: e.site ?? null, sale: null,
       acres: num(f['Lot acres']), water: f['Water'], sewer: f['Sewer'], schools: f['Schools (elementary, middle, high)'], listingViewType: f['View type'], listingViewFeature: f['View feature'],
     });
   }

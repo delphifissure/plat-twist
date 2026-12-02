@@ -2,14 +2,14 @@
 import { useEffect, useRef, useState } from 'react';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
-type Props = { lat: number; lon: number; elevM: number; eyeM: number; viewAz: number; dropAz?: number };
+type Props = { lat: number; lon: number; elevM: number; eyeM: number; viewAz: number; dropAz?: number; outline?: number[][][] | null };
 const D2R = Math.PI / 180;
 const LOWEST_M = 8; // tested at 3, 5 and 8 m. Only 8 m drew correctly on every test site.
 const ahead = (lat: number, lon: number, az: number, m: number): [number, number] =>
   [lon + (m * Math.sin(az * D2R)) / (111320 * Math.cos(lat * D2R)), lat + (m * Math.cos(az * D2R)) / 111320];
 
 // A 3D look from the house site. Ground shape comes from AWS Terrain Tiles. The picture is Maryland six-inch aerial imagery over USGS imagery.
-export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Props) {
+export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz, outline }: Props) {
   const el = useRef<HTMLDivElement>(null);
   const mapRef = useRef<any>(null);
   const [az, setAz] = useState(viewAz);
@@ -55,7 +55,12 @@ export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Pro
         m.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'top-right');
         new maplibregl.Marker({ color: '#d9541e' }).setLngLat([lon, lat]).addTo(m);
         m.on('error', (e: any) => { if (/webgl/i.test(String(e?.error?.message ?? ''))) setFailed(true); });
-        m.once('load', () => { mapRef.current = m; look(m, viewAz, 'eye'); });
+        m.once('load', () => {
+          if (outline?.length) {
+            m.addSource('parcel', { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'MultiLineString', coordinates: outline } } });
+            m.addLayer({ id: 'parcel', type: 'line', source: 'parcel', paint: { 'line-color': '#ff7a1a', 'line-width': 3 } });
+          }
+          mapRef.current = m; look(m, viewAz, 'eye'); });
         // Sharper terrain arrives after the first draw. Set the camera on the ground once more when it has.
         m.once('idle', () => { if (!cancelled) look(m, viewAz, 'eye'); });
       } catch { setFailed(true); }

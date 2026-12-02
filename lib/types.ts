@@ -3,7 +3,7 @@ export type Terrain = {
   elevFt: number; heightAboveFt: number; slopePct: number; faces: string; dropFt: number; dropDir: string; gradePct: number; steepPct: number;
   openPct: number; sectors: number[]; sectorFarMi: number[]; protectedPct: number | null;
   landmarks: { name: string; group: string; distMi: number; dir: string; az?: number }[]; elevM?: number; viewAz?: number; dropAz?: number; horizon?: number[][]; viewTypes: string[]; pipelineInView: string[];
-  score: number; scoreParts: Record<string, number | null>; groundSource?: string; canopyPct?: number | null; canopyViewPct?: number | null;
+  score: number; scoreParts: Record<string, number | null>; groundSource?: string; canopyPct?: number | null; canopyViewPct?: number | null; canopyViewClearedPct?: number | null; viewOnParcelPct?: number | null; canopyOnParcelPct?: number | null;
 };
 export type Group = 'market' | 'soon' | 'predicted' | 'soldout';
 export type Place = {
@@ -18,6 +18,7 @@ export type Place = {
   terrain: Terrain | null; parcelAcres: number | null;
   myStatus: string; myNotes: string;
   site: { waterType: string | null; sewerType: string | null; roadFt: number | null; cost: { total: number; items: { label: string; amount: number; basis: string }[]; missing: string[]; complete: boolean } } | null;
+  outline: number[][][] | null;
   sale: { date: string; price: number | null } | null;
   fit: { score: number; parts: Record<string, number>; basis: string[] } | null; conflicts: string[]; nextCheck: string;
   likelyBuilder: { name: string; confidence: string; basis: string } | null; nearbyBuilders: { builder: string; community: string; miles: number }[];

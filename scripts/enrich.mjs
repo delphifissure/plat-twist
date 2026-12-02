@@ -16,6 +16,7 @@ import { worthAlert } from './rules/alert.mjs';
 import { pinMove } from './rules/believable.mjs';
 import { recordPipeline } from './rules/timing.mjs';
 import { siteCost } from './rules/cost.mjs';
+import { splitTrees, treesAgainstView, insideParcel } from './rules/trees.mjs';
 import { mailKey, careOfCompany, findEntity } from './rules/builder.mjs';
 import { recordPoints, replayDem } from './lib/terrain.mjs';
 import { TileDem, Mask, ringMetrics, slopeAt, viewshed, horizon, lineOfSight, localMax, distMeters, bearing, dirName, offset, M2FT } from './lib/terrain.mjs';
@@ -285,9 +286,17 @@ async function fineGround(lat, lon, V) {
   if (c && !c.every(Number.isNaN)) {
     const cover = replayDem(points, c); const ok = c.filter(x => !Number.isNaN(x));
     out.canopyPct = ok.reduce((s, x) => s + x, 0) / ok.length;
-    out.canopyAlong = az => { let s = 0, n = 0; for (let d = 30; d <= V.ringMeters; d += 30) { const x = cover.sample(...offset(lat, lon, az, d)); if (!Number.isNaN(x)) { s += x; n++; } } return n ? s / n : null; };
+    out.canopyLine = az => { const line = []; for (let d = 30; d <= V.ringMeters; d += 30) { const [la, lo] = offset(lat, lon, az, d); line.push({ lat: la, lon: lo, cover: cover.sample(la, lo) }); } return line; };
+    out.canopyOn = rings => { const on = points.map((p, i) => (insideParcel(p[0], p[1], rings) ? c[i] : NaN)).filter(x => !Number.isNaN(x)); return on.length ? on.reduce((s, x) => s + x, 0) / on.length : null; };
   }
   return out;
+}
+
+// The outline of the parcel the pin sits on, from the Frederick County parcel layer. Used to tell the owner's trees from the neighbours'.
+async function parcelOutline(lat, lon) {
+  const j = await getJson(`${FC}/Basemap/Parcels/MapServer/0/query?` + atPoint(lat, lon, { outFields: 'TAX_ACCT,GIS_ACRES', returnGeometry: 'true', outSR: 4326, geometryPrecision: 5, maxAllowableOffset: 0.00003 }), { tries: 2 });
+  const f = j?.features?.[0]; if (!f?.geometry?.rings) return null;
+  return { rings: f.geometry.rings, acres: Number(f.attributes.GIS_ACRES) || null };
 }
 
 // ---------- Site facts from Frederick County GIS: water and sewer category, and distance to the nearest road ----------
@@ -462,13 +471,17 @@ async function main() {
     }).map(l => l['Name']);
     const openPct = vs.openShare * 100;
     const viewAz = vs.sectorShare.indexOf(Math.max(...vs.sectorShare)) * 22.5;
-    const canopyViewPct = fine.canopyAlong ? fine.canopyAlong(viewAz) : null;
+    const outline = fine.canopyLine ? await parcelOutline(lat, lon) : null;
+    const trees = fine.canopyLine ? splitTrees(fine.canopyLine(viewAz), outline?.rings) : null;
+    const canopyViewPct = trees ? trees.todayPct : null, treesBlocking = treesAgainstView(trees);
+    if (outline) rec.outline = { rings: outline.rings, acres: outline.acres };
     const types = [];
     if (seen.some(s => s.group === 'Mountains' && s.distMi <= V.mountainViewMaxMi)) types.push('Mountains');
     if (seen.some(s => s.group === 'Lake')) types.push('Lake');
     if (openPct >= V.longViewOpenPct && ring.heightAboveM > 3) types.push('Long valley view');
     if (!types.length) types.push(openPct < V.enclosedOpenPct ? 'Enclosed' : 'Rolling hills');
-    if (canopyViewPct != null && canopyViewPct >= V.woodedCanopyPct) types.push('Wooded');
+    if (treesBlocking != null && treesBlocking >= V.woodedCanopyPct) types.push('Wooded');
+    else if (canopyViewPct != null && canopyViewPct >= V.woodedCanopyPct) types.push('Wooded lot');
     const protShare = haveMask && visAll ? visProt / visAll : null;
     const parts = {
       base: S.base,
@@ -477,7 +490,7 @@ async function main() {
       protectedInView: protShare == null ? null : round(S.protectedInView * protShare, 1),
       steepForeground: round(S.unbuildableForeground * ring.steepShare, 1),
       pipelineInView: S.perPipelineProjectInView * Math.min(S.maxPipelineProjectsCounted, pipelineInView.length),
-      treeCover: canopyViewPct == null ? null : round(S.treesTowardView * canopyViewPct / 100, 1),
+      treeCover: treesBlocking == null ? null : round(S.treesTowardView * treesBlocking / 100, 1),
     };
     const score = Math.max(0, Math.min(100, Math.round(Object.values(parts).reduce((s, v) => s + (v || 0), 0))));
     rec.terrain = {
@@ -487,6 +500,7 @@ async function main() {
       protectedPct: protShare == null ? null : round(protShare * 100), landmarks: seen, viewTypes: types, pipelineInView,
       score, scoreParts: parts,
       groundSource: fine.ring ? 'Maryland 1 m LiDAR' : '30 m terrain tiles', canopyPct: fine.canopyPct == null ? null : round(fine.canopyPct), canopyViewPct: canopyViewPct == null ? null : round(canopyViewPct),
+      canopyViewClearedPct: trees?.clearedPct == null ? null : round(trees.clearedPct), viewOnParcelPct: trees?.onParcelPct == null ? null : round(trees.onParcelPct), canopyOnParcelPct: outline && fine.canopyOn ? (v => (v == null ? null : round(v)))(fine.canopyOn(outline.rings)) : null,
       elevM: round(ring.siteM, 1), viewAz, dropAz: ring.dropAz,
       horizon: horizon(dem, lat, lon, V.eyeHeightMeters),
     };
@@ -499,7 +513,7 @@ async function main() {
     const waterType = await serviceType(rec.lat, rec.lon, [0, 1]), sewerType = await serviceType(rec.lat, rec.lon, [2, 3]);
     if (waterType === undefined || sewerType === undefined) { siteDown++; if (previous[rec.id]?.site) rec.site = previous[rec.id].site; continue; }
     const roadFt = await nearestRoadFt(rec.lat, rec.lon);
-    rec.site = { waterType, sewerType, roadFt, cost: siteCost({ waterType, sewerType, roadFt, canopyPct: rec.terrain?.canopyPct ?? null, acres: rec.parcel?.acres ?? null }, settings.cost) };
+    rec.site = { waterType, sewerType, roadFt, cost: siteCost({ waterType, sewerType, roadFt, canopyPct: rec.terrain?.canopyOnParcelPct ?? rec.terrain?.canopyPct ?? null, acres: rec.outline?.acres ?? rec.parcel?.acres ?? null }, settings.cost) };
   }
   report.steps.site = { withSiteFacts: Object.values(out).filter(r => r.site).length };
 

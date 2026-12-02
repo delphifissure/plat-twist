@@ -14,8 +14,8 @@ export default function LikelyView({ p, eyeM }: { p: Place; eyeM: number }) {
   return (
     <section className="panel wide">
       <h2>Likely view from the site</h2>
-      <Terrain3D lat={p.lat} lon={p.lon} elevM={elevM} eyeM={eyeM} viewAz={az} dropAz={t.dropAz} />
-      <p className="muted">A 3D model of the ground with Maryland's six-inch aerial photos laid over it. The low view is about 8 meters above the ground, because this model is too coarse to stand in. Trees and buildings are flat in it, so real trees can block more than it shows. Drag to look around.</p>
+      <Terrain3D lat={p.lat} lon={p.lon} elevM={elevM} eyeM={eyeM} viewAz={az} dropAz={t.dropAz} outline={p.outline} />
+      <p className="muted">A 3D model of the ground with Maryland's six-inch aerial photos laid over it. The low view is about 8 meters above the ground, because this model is too coarse to stand in. Trees and buildings are flat in it, so real trees can block more than it shows. Drag to look around.{p.outline ? ' The orange line is the parcel. Trees inside it could be cleared. Trees outside it stay.' : ''}</p>
       {t.horizon && <><h3>Skyline in every direction, from eye level</h3><Panorama horizon={t.horizon} centerAz={az} landmarks={t.landmarks} /></>}
       {embed && <><h3>Nearest Google Street View</h3><iframe className="sv" src={embed} loading="lazy" allowFullScreen referrerPolicy="no-referrer-when-downgrade" title="Google Street View near this site" /></>}
       <p className="links">
