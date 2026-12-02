@@ -4,6 +4,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 
 type Props = { lat: number; lon: number; elevM: number; eyeM: number; viewAz: number; dropAz?: number };
 const D2R = Math.PI / 180;
+const LOWEST_M = 8; // tested at 3, 5 and 8 m. Only 8 m drew correctly on every test site.
 const ahead = (lat: number, lon: number, az: number, m: number): [number, number] =>
   [lon + (m * Math.sin(az * D2R)) / (111320 * Math.cos(lat * D2R)), lat + (m * Math.cos(az * D2R)) / 111320];
 
@@ -17,12 +18,15 @@ export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Pro
 
   const look = (m: any, bearing: number, how: 'eye' | 'above') => {
     try {
-      // "eye" stands at the site a little above a second-floor window and looks almost level. "above" backs up and rises for context.
+      // "eye" is as low as this model allows. Its ground mesh is coarse, and a camera under about 8 m ends up inside it.
+      // True eye level needs a finer 3D model. The skyline chart under the map is drawn at eye level. "above" backs up and rises for context.
+      // The ground height comes from the map's own terrain, so the camera sits on the ground that is drawn.
       // The look-at point is kept close and only a little lower than the camera. A far, low target makes the map tilt past its limit and lift the camera.
-      const camAlt = how === 'eye' ? elevM + eyeM + 12 : elevM + 320;
-      const from = how === 'eye' ? ahead(lat, lon, bearing + 180, 15) : ahead(lat, lon, bearing + 180, 700);
+      const ground = m.queryTerrainElevation({ lng: lon, lat }) ?? elevM;
+      const camAlt = how === 'eye' ? ground + Math.max(eyeM, LOWEST_M) : ground + 320;
+      const from = how === 'eye' ? [lon, lat] : ahead(lat, lon, bearing + 180, 700);
       const to = ahead(lat, lon, bearing, how === 'eye' ? 1200 : 600);
-      const cam = m.calculateCameraOptionsFromTo({ lng: from[0], lat: from[1] }, camAlt, { lng: to[0], lat: to[1] }, how === 'eye' ? camAlt - 45 : elevM);
+      const cam = m.calculateCameraOptionsFromTo({ lng: from[0], lat: from[1] }, camAlt, { lng: to[0], lat: to[1] }, how === 'eye' ? camAlt - 25 : ground);
       m.jumpTo(cam); // jumpTo, because easeTo ignores the look-at height
     } catch { m.easeTo({ center: [lon, lat], zoom: 14.5, pitch: 75, bearing, duration: 900 }); }
   };
@@ -52,6 +56,8 @@ export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Pro
         new maplibregl.Marker({ color: '#d9541e' }).setLngLat([lon, lat]).addTo(m);
         m.on('error', (e: any) => { if (/webgl/i.test(String(e?.error?.message ?? ''))) setFailed(true); });
         m.once('load', () => { mapRef.current = m; look(m, viewAz, 'eye'); });
+        // Sharper terrain arrives after the first draw. Set the camera on the ground once more when it has.
+        m.once('idle', () => { if (!cancelled) look(m, viewAz, 'eye'); });
       } catch { setFailed(true); }
     })();
     return () => { cancelled = true; mapRef.current = null; m?.remove(); };
@@ -69,7 +75,7 @@ export default function Terrain3D({ lat, lon, elevM, eyeM, viewAz, dropAz }: Pro
         {dropAz != null && dropAz !== viewAz && <button className={az === dropAz ? 'on' : ''} onClick={() => go(dropAz)}>Toward the drop-off</button>}
         {dirs.map(([d, b]) => <button key={d} className={az === b ? 'on' : ''} onClick={() => go(b)}>{d}</button>)}
         <span className="gap" />
-        <button className={mode === 'eye' ? 'on' : ''} onClick={() => go(az, 'eye')}>From the site</button>
+        <button className={mode === 'eye' ? 'on' : ''} onClick={() => go(az, 'eye')}>Low, from the site</button>
         <button className={mode === 'above' ? 'on' : ''} onClick={() => go(az, 'above')}>From above</button>
       </div>
     </div>

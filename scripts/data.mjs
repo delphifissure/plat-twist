@@ -43,7 +43,7 @@ if (cmd === 'set') {
   const [key, raw] = args; const s = readJson('settings.json', {}); const parts = key.split('.'); let o = s; for (const k of parts.slice(0, -1)) o = o[k];
   const last = parts[parts.length - 1]; if (!(last in o)) throw new Error('No setting ' + key);
   const value = raw === '' || raw === 'null' ? null : Number(raw); if (o[last] === value) { console.log('unchanged'); process.exit(0); }
-  logChange({ ID: '', Name: 'Model settings', 'What changed': key, From: o[last] ?? '', To: value ?? '', Source: 'Model settings sheet' });
+  logChange({ ID: '', Name: 'Model settings', 'What changed': key, From: o[last] ?? '', To: value ?? '', Source: flag('source') || 'Model settings sheet' });
   o[last] = value; writeJson('settings.json', s); console.log(key, '=', value);
 } else if (cmd === 'runlog') {
   const t = readTable('runlog.csv'); const head = ['Date', 'Kind', 'Checked', 'Changes', 'Problems'];

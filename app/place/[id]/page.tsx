@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   return { title: p ? `${p.name} | Plat Twist` : 'Plat Twist' };
 }
 
-const FIT_LABEL: Record<string, string> = { price: 'Price, out of 40', view: 'View, out of 30', kind: 'Kind of opportunity, out of 20', area: 'Area, out of 10' };
+const FIT_LABEL: Record<string, string> = { price: 'Price, out of 30', view: 'View, out of 45', kind: 'Kind of opportunity, out of 15', area: 'Area, out of 10' };
 const PART_LABEL: Record<string, string> = {
   base: 'Starting score', dropOff: 'Drop-off near the house site', downslopeGrade: 'Downhill grade toward the view',
   protectedInView: 'Protected land in view', steepForeground: 'Steep ground nearby that is hard to build on', pipelineInView: 'Planned projects in view', treeCover: 'Tree cover toward the view',

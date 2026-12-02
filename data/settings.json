@@ -1,134 +1,134 @@
 {
-  "note": "Every value here is a starting guess to tune. The site and the enrichment script both read this file.",
-  "view": {
-    "ringMeters": 300,
-    "dropThresholdMeters": 15,
-    "viewshedRadiusKm": 10,
-    "eyeHeightMeters": 5,
-    "steepSlopePct": 25,
-    "pipelineInViewRadiusKm": 5,
-    "landmarkMaxKm": 30,
-    "longViewOpenPct": 12,
-    "enclosedOpenPct": 3,
-    "mountainViewMaxMi": 8,
-    "woodedCanopyPct": 60
+ "note": "Every value here is a starting guess to tune. The site and the enrichment script both read this file.",
+ "view": {
+  "ringMeters": 300,
+  "dropThresholdMeters": 15,
+  "viewshedRadiusKm": 10,
+  "eyeHeightMeters": 1.7,
+  "steepSlopePct": 25,
+  "pipelineInViewRadiusKm": 5,
+  "landmarkMaxKm": 30,
+  "longViewOpenPct": 12,
+  "enclosedOpenPct": 3,
+  "mountainViewMaxMi": 8,
+  "woodedCanopyPct": 60
+ },
+ "score": {
+  "base": 50,
+  "dropOff": 15,
+  "downslopeGrade": 10,
+  "protectedInView": 20,
+  "unbuildableForeground": 15,
+  "buildableInView": -25,
+  "perPipelineProjectInView": -10,
+  "maxPipelineProjectsCounted": 3,
+  "treesTowardView": -20
+ },
+ "timing": {
+  "note": "Months from the stage date to first homes, low and high. Starting guesses. A stage is replaced by a measured range once 8 tracked projects have gone from that stage to their first permit on the county pipeline map. Measured stages are listed under measured.",
+  "monthsToFirstSales": {
+   "Proposed": [
+    36,
+    72
+   ],
+   "Rezoned or annexed": [
+    30,
+    60
+   ],
+   "Preliminary plan filed": [
+    24,
+    48
+   ],
+   "Preliminary plan approved": [
+    18,
+    36
+   ],
+   "Approved, stage unknown": [
+    12,
+    48
+   ],
+   "Plat filed": [
+    6,
+    18
+   ],
+   "Site work started": [
+    4,
+    12
+   ],
+   "Coming soon": [
+    0,
+    6
+   ]
   },
-  "score": {
-    "base": 50,
-    "dropOff": 15,
-    "downslopeGrade": 10,
-    "protectedInView": 20,
-    "unbuildableForeground": 15,
-    "buildableInView": -25,
-    "perPipelineProjectInView": -10,
-    "maxPipelineProjectsCounted": 3,
-    "treesTowardView": -20
-  },
-  "timing": {
-    "note": "Months from the stage date to first homes, low and high. Starting guesses. A stage is replaced by a measured range once 8 tracked projects have gone from that stage to their first permit on the county pipeline map. Measured stages are listed under measured.",
-    "monthsToFirstSales": {
-      "Proposed": [
-        36,
-        72
-      ],
-      "Rezoned or annexed": [
-        30,
-        60
-      ],
-      "Preliminary plan filed": [
-        24,
-        48
-      ],
-      "Preliminary plan approved": [
-        18,
-        36
-      ],
-      "Approved, stage unknown": [
-        12,
-        48
-      ],
-      "Plat filed": [
-        6,
-        18
-      ],
-      "Site work started": [
-        4,
-        12
-      ],
-      "Coming soon": [
-        0,
-        6
-      ]
-    },
-    "measured": {}
-  },
-  "price": {
-    "compsToUse": 3,
-    "compsMaxKm": 15
-  },
-  "cost": {
-    "note": "A blank value means no reliable source has been found yet. The site shows that cost as not included. It is never guessed.",
-    "drivewayPerFt": null,
-    "well": null,
-    "septic": null,
-    "publicWaterTap": 7489,
-    "publicSewerTap": 9755,
-    "powerExtensionPerFt": null,
-    "clearingPerWoodedAcre": null,
-    "forestFeeInLieuPerSqFt": null,
-    "countyImpactFeeSingleFamily": 20111,
-    "sources": {
-      "countyImpactFeeSingleFamily": "Frederick County, Current Impact Fees effective July 1, 2026. Schools $19,109 plus libraries $1,002|https://www.frederickcountymd.gov/DocumentCenter/View/373101/Current-Impact-Fee-FY27",
-      "publicWaterTap": "Frederick County Division of Water and Sewer Utilities, Capacity Fees as of 7/1/26. Water capacity $6,989 plus $500 meter|https://www.frederickcountymd.gov/DocumentCenter/View/1477/Capacity-Fees",
-      "publicSewerTap": "Frederick County Division of Water and Sewer Utilities, Capacity Fees as of 7/1/26|https://www.frederickcountymd.gov/DocumentCenter/View/1477/Capacity-Fees",
-      "waterSewerCategories": "Frederick County Water and Sewerage Plan|https://www.frederickcountymd.gov/DocumentCenter/View/331948",
-      "forestFeeInLieuPerSqFt": "Left blank. An undated county sheet gives $0.43 per sq ft inside a priority funding area and $0.54 outside, but the rate is now set by resolution and the current one was not found|https://www.frederickcountymd.gov/DocumentCenter/View/333765"
-    }
-  },
-  "rules": {
-    "note": "Fixed rules the service uses to make routine decisions. See scripts/rules/.",
-    "nameMatchMeters": 300,
-    "priceChangeHoldPct": 25,
-    "pinMoveHoldMeters": 1000,
-    "pinMoveRunsToAccept": 3,
-    "missesBeforeOffMarket": 2,
-    "stalledAfterMonths": 24,
-    "confirmationsToAccept": 2,
-    "maxChecksPerRun": 20,
-    "checkEveryDays": {
-      "Listed": 1,
-      "Pending": 1,
-      "Coming soon": 1,
-      "Plat filed": 1,
-      "Site work started": 1,
-      "Selling": 7,
-      "Lot listed": 7,
-      "Preliminary plan approved": 7,
-      "Approved, stage unknown": 7,
-      "Proposed": 30,
-      "Rezoned or annexed": 30,
-      "Preliminary plan filed": 30,
-      "Sold out": 90,
-      "Stalled": 90,
-      "Off the market": 90,
-      "Sold": 90
-    },
-    "timingMinSamples": 8
-  },
-  "criteria": {
-    "note": "What the owners are looking for. The fit score is built from these. houseBudgetOnALot is a guess at the least a house costs to build on a bought lot.",
-    "targetPrice": 1000000,
-    "ceilingPrice": 1300000,
-    "minViewScore": 55,
-    "greatViewScore": 80,
-    "smallSubdivisionMaxLots": 25,
-    "houseBudgetOnALot": 500000,
-    "areas": []
-  },
-  "alerts": {
-    "note": "An alert is raised only when the fit score is at least minFit. A new place also needs a view score of at least highViewScore.",
-    "minFit": 70,
-    "highViewScore": 70,
-    "priceDropPct": 2
+  "measured": {}
+ },
+ "price": {
+  "compsToUse": 3,
+  "compsMaxKm": 15
+ },
+ "cost": {
+  "note": "A blank value means no reliable source has been found yet. The site shows that cost as not included. It is never guessed.",
+  "drivewayPerFt": null,
+  "well": null,
+  "septic": null,
+  "publicWaterTap": 7489,
+  "publicSewerTap": 9755,
+  "powerExtensionPerFt": null,
+  "clearingPerWoodedAcre": null,
+  "forestFeeInLieuPerSqFt": null,
+  "countyImpactFeeSingleFamily": 20111,
+  "sources": {
+   "countyImpactFeeSingleFamily": "Frederick County, Current Impact Fees effective July 1, 2026. Schools $19,109 plus libraries $1,002|https://www.frederickcountymd.gov/DocumentCenter/View/373101/Current-Impact-Fee-FY27",
+   "publicWaterTap": "Frederick County Division of Water and Sewer Utilities, Capacity Fees as of 7/1/26. Water capacity $6,989 plus $500 meter|https://www.frederickcountymd.gov/DocumentCenter/View/1477/Capacity-Fees",
+   "publicSewerTap": "Frederick County Division of Water and Sewer Utilities, Capacity Fees as of 7/1/26|https://www.frederickcountymd.gov/DocumentCenter/View/1477/Capacity-Fees",
+   "waterSewerCategories": "Frederick County Water and Sewerage Plan|https://www.frederickcountymd.gov/DocumentCenter/View/331948",
+   "forestFeeInLieuPerSqFt": "Left blank. An undated county sheet gives $0.43 per sq ft inside a priority funding area and $0.54 outside, but the rate is now set by resolution and the current one was not found|https://www.frederickcountymd.gov/DocumentCenter/View/333765"
   }
+ },
+ "rules": {
+  "note": "Fixed rules the service uses to make routine decisions. See scripts/rules/.",
+  "nameMatchMeters": 300,
+  "priceChangeHoldPct": 25,
+  "pinMoveHoldMeters": 1000,
+  "pinMoveRunsToAccept": 3,
+  "missesBeforeOffMarket": 2,
+  "stalledAfterMonths": 24,
+  "confirmationsToAccept": 2,
+  "maxChecksPerRun": 20,
+  "checkEveryDays": {
+   "Listed": 1,
+   "Pending": 1,
+   "Coming soon": 1,
+   "Plat filed": 1,
+   "Site work started": 1,
+   "Selling": 7,
+   "Lot listed": 7,
+   "Preliminary plan approved": 7,
+   "Approved, stage unknown": 7,
+   "Proposed": 30,
+   "Rezoned or annexed": 30,
+   "Preliminary plan filed": 30,
+   "Sold out": 90,
+   "Stalled": 90,
+   "Off the market": 90,
+   "Sold": 90
+  },
+  "timingMinSamples": 8
+ },
+ "criteria": {
+  "note": "What the owners are looking for. The fit score is built from these. houseBudgetOnALot is a guess at the least a house costs to build on a bought lot.",
+  "targetPrice": 1000000,
+  "ceilingPrice": 1300000,
+  "minViewScore": 55,
+  "greatViewScore": 80,
+  "smallSubdivisionMaxLots": 25,
+  "houseBudgetOnALot": 500000,
+  "areas": []
+ },
+ "alerts": {
+  "note": "An alert is raised only when the fit score is at least minFit. A new place also needs a view score of at least highViewScore.",
+  "minFit": 70,
+  "highViewScore": 70,
+  "priceDropPct": 2
+ }
 }

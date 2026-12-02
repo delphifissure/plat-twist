@@ -38,7 +38,7 @@ export default function About() {
         <li>How high the site sits above the ground {settings.view.ringMeters} meters away. This and the next two measures use the Maryland 1 meter LiDAR bare-earth elevation from MD iMAP where it answers.</li>
         <li>How much of the first {settings.view.ringMeters} meters toward the most open view is under trees, from the Maryland canopy cover layer (NASA and the University of Maryland, mapped 2011 to 2013 at 30 meters). Full tree cover takes {-settings.score.treesTowardView} points off the score, and {settings.view.woodedCanopyPct}% or more adds the label Wooded.</li>
         <li>The biggest drop within {settings.view.ringMeters} meters and the grade in that direction. A steep drop makes it less likely that something is built in front of the view.</li>
-        <li>How much ground within {settings.view.viewshedRadiusKm} km is in line of sight from {settings.view.eyeHeightMeters} meters above the ground, about a second-floor window.</li>
+        <li>How much ground within {settings.view.viewshedRadiusKm} km is in line of sight from {settings.view.eyeHeightMeters} meters above the ground, which is standing eye level.</li>
         <li>Whether Sugarloaf Mountain, South Mountain, Catoctin Mountain or Lake Linganore is in line of sight.</li>
         <li>How much of the visible ground is protected land in the MD iMAP Maryland Protected Lands layers. These include farm preservation easements, forest conservation easements, parks and federal land.</li>
         <li>Which other tracked projects with at least 10 homes still to build are in line of sight within {settings.view.pipelineInViewRadiusKm} km.</li>
@@ -49,9 +49,9 @@ export default function About() {
       <h2>How the fit score works</h2>
       <p>The fit score says how well a place matches the search. It runs from 0 to 100 and the list is sorted by it. Each place page shows how its score adds up.</p>
       <ul>
-        <li><b>Price, up to 40 points.</b> Full points when homes near {money(c.targetPrice)} are in the price range. Fewer points between {money(c.targetPrice)} and the {money(c.ceilingPrice)} ceiling. None above the ceiling. A lot has {money(c.houseBudgetOnALot)} added for building a house, which is a guess. An unknown price gets 20.</li>
-        <li><b>View, up to 30 points.</b> From the view longevity score. A score under {c.minViewScore} earns little. A view that is not measured gets 10.</li>
-        <li><b>Kind of opportunity, up to 20 points.</b> Full points for a lot, a subdivision of {c.smallSubdivisionMaxLots} lots or fewer, or a community that is not selling yet. Fewer for a community that is well into selling or a single finished home.</li>
+        <li><b>Price, up to 30 points.</b> Full points when homes near {money(c.targetPrice)} are in the price range. Fewer points between {money(c.targetPrice)} and the {money(c.ceilingPrice)} ceiling. None above the ceiling. A lot has {money(c.houseBudgetOnALot)} added for building a house, which is a guess. An unknown price gets 15.</li>
+        <li><b>View, up to 45 points.</b> The largest part. From the view longevity score. A score under {c.minViewScore} earns 8 points at most, so a place with a weak view cannot score well. A view that is not measured gets 10.</li>
+        <li><b>Kind of opportunity, up to 15 points.</b> Full points for a lot, a subdivision of {c.smallSubdivisionMaxLots} lots or fewer, or a community that is not selling yet. Fewer for a community that is well into selling or a single finished home.</li>
         <li><b>Area, up to 10 points.</b> {c.areas.length ? `Full points in ${c.areas.join(', ')}.` : 'Every place in Frederick County gets these until preferred areas are set.'}</li>
       </ul>
       <p>A place that is sold out, stalled or off the market scores 0.</p>

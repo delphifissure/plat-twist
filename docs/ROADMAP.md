@@ -50,7 +50,8 @@ Add favorite and rule-out buttons stored in the browser first. Move to a small h
 - Done 2026-12-01. Checked the 3D view in a browser. "From the site" was about 200 m in the air. It now stands 17 m above the ground at the pin. The Maryland six-inch imagery loads and now covers the whole view.
 - Done 2026-12-01. The ring measurements use the Maryland 1 m LiDAR bare-earth elevation from MD iMAP, with the 30 m tiles as a fallback.
 - Done 2026-12-01. Tree cover toward the view comes from the MD iMAP canopy cover layer and lowers the view score. The layer is from 2011 to 2013 at 30 m. Still open: a newer or sharper canopy source.
-- Google Photorealistic 3D Tiles is the only route to true 3D with trees and buildings. It needs a billing account. Do not add it without asking.
+- Google Photorealistic 3D Tiles is the only route to true 3D with trees and buildings, and to a view from standing eye level. The free model cannot go below about 8 m. It needs a Google Cloud billing account and an API key from the owners. Do not add it without that.
+- Next: show a wooded site two ways. As it is today, and with the trees on its own parcel cleared. Trees on neighbouring land stay. Use the county parcel outlines to split the tree cover, and count only the trees beyond the parcel against the view score.
 
 ## 7. Site development cost
 
