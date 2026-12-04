@@ -1,6 +1,6 @@
 # Homecoming
 
-A map of homes near Frederick, Maryland that are not listed yet. New communities show up in county plans and land records years before their first home reaches Zillow or Redfin. Plat Twist tracks those records and estimates what will be for sale, when, for how much, and with what view.
+A map of homes near Frederick, Maryland that are not listed yet. New communities show up in county plans and land records years before their first home reaches Zillow or Redfin. Homecoming tracks those records and estimates what will be for sale, when, for how much, and with what view.
 
 ## What is in the repository
 
