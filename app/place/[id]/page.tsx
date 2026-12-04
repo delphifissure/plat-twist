@@ -11,7 +11,7 @@ import MarkButtons from '@/components/MarkButtons';
 export function generateStaticParams() { return loadData().places.map(p => ({ id: p.id })); }
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params; const p = loadData().places.find(x => x.id === id);
-  return { title: p ? `${p.name} | Plat Twist` : 'Plat Twist' };
+  return { title: p ? `${p.name} | Homecoming` : 'Homecoming' };
 }
 
 const FIT_LABEL: Record<string, string> = { price: 'Price, out of 30', view: 'View, out of 45', kind: 'Kind of opportunity, out of 15', area: 'Area, out of 10' };

@@ -1,6 +1,6 @@
 import { loadData } from '@/lib/data';
 
-export const metadata = { title: 'How it works | Plat Twist' };
+export const metadata = { title: 'How it works | Homecoming' };
 
 export default function About() {
   const { places, builders, plans, generatedAt, settings } = loadData();
@@ -10,8 +10,8 @@ export default function About() {
   const c = settings.criteria, r = settings.rules; const money = (n: number) => '$' + n.toLocaleString('en-US');
   return (
     <main className="prose">
-      <h1>How Plat Twist works</h1>
-      <p>Plat Twist is a map of homes near Frederick, Maryland that are not listed yet. A plat is the recorded map of a new subdivision. A new community shows up in county plans and land records years before its first home reaches Zillow or Redfin. This site tracks those early records and estimates what will be for sale, when, for how much, and with what view.</p>
+      <h1>How Homecoming works</h1>
+      <p>Homecoming is a map of homes near Frederick, Maryland that are not listed yet. A new community shows up in county plans and land records years before its first home reaches Zillow or Redfin. This site tracks those early records and estimates what will be for sale, when, for how much, and with what view.</p>
       <p>It shows {places.length} places. {pinned} are on the map and {measured} have a measured view. {generatedAt ? `The location and terrain data was last rebuilt on ${generatedAt.slice(0, 10)}.` : 'The location and terrain data has not been built yet.'}</p>
 
       <h2>The three groups</h2>

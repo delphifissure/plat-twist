@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { loadData } from '@/lib/data';
 
-export const metadata = { title: 'Updates | Plat Twist' };
+export const metadata = { title: 'Updates | Homecoming' };
 
 export default function Updates() {
   const { changes, alerts, notices, generatedAt, places } = loadData();

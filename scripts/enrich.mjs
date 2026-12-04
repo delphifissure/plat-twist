@@ -1,4 +1,4 @@
-// Plat Twist enrichment. Reads data/leads.csv and data/listings.csv, then:
+// Homecoming enrichment. Reads data/leads.csv and data/listings.csv, then:
 //   1. finds a map location for every lead and listing
 //   2. measures the terrain and the view at each exact location
 //   3. estimates a release window and a price range for places that are not selling yet

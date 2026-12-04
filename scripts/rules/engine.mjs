@@ -12,7 +12,7 @@ import { fileNumbers, isBlank, isDate, squash } from './text.mjs';
 import { inferBuilder, moreConfident } from './builder.mjs';
 import { timingSamples, calibrate } from './timing.mjs';
 
-const RULE_SOURCE = 'Plat Twist rules|https://github.com/delphifissure/plat-twist/tree/main/scripts/rules';
+const RULE_SOURCE = 'Homecoming rules|https://github.com/delphifissure/plat-twist/tree/main/scripts/rules';
 const PIPELINE_SOURCE = 'Frederick County pipeline map|https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/ResidentialDevelopmentPipeline/MapServer';
 const PARCEL_SOURCE = 'MD iMAP Maryland Property Data|https://mdgeodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0';
 const T = {
