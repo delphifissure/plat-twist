@@ -1,6 +1,6 @@
 # Homecoming
 
-The product is called Homecoming. It was first called Plat Twist. The repository, the Vercel address, the scheduled task and the browser storage key still use the old name `plat-twist`. Leave those alone unless the owners ask.
+The product is called Homecoming. It was first called Plat Twist. The repository, the Vercel address, and the browser storage key still use the old name `plat-twist`. Leave those alone unless the owners ask.
 
 A map of homes near Frederick, Maryland that are not for sale yet. It tracks communities that are proposed, approved or coming soon, plus new homes and lots on the market, and estimates timing, price and view. Live at https://plat-twist.vercel.app. Built for Dane Gobel and his fiancée, who are looking for a single-family home or lot around $1M (ceiling $1.3M), ideally with a view, ideally before it is listed.
 
@@ -36,7 +36,7 @@ The owners do not want to manage data by hand. Everything routine should be deci
 - `node scripts/enrich.mjs --selftest` checks the terrain maths with no internet.
 - `node scripts/enrich.mjs --offline` recomputes fit scores and alerts from the existing data with no internet.
 - `node scripts/apply.mjs --due` lists what to check today. `node scripts/apply.mjs findings.json` applies findings.
-- `node scripts/enrich.mjs` needs open internet. It normally runs in the "Enrich data" GitHub Action, on every data push and daily at 08:50 UTC. The Action commits its results, so `git pull --rebase` after it finishes.
+- `node scripts/enrich.mjs` needs open internet. It normally runs in the "Enrich data" GitHub Action, on every data push and daily at 08:50 and 15:20 UTC. The Action commits its results, so `git pull --rebase` after it finishes.
 - `node scripts/data.mjs` with no arguments lists its commands.
 - Slash commands: `/update` runs the update procedure. `/add-place` adds a place.
 
@@ -57,7 +57,7 @@ The owners do not want to manage data by hand. Everything routine should be deci
 
 Vercel project `plat-twist` deploys every push to `main`. No environment variables are required. `NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY` is optional and unset.
 
-A scheduled Claude task named "Plat Twist daily update" runs `RUNBOOK.md` every day at 5:13 AM Eastern on Claude Haiku. Keep the runbook simple enough for a small model. Prefer moving a decision into code over adding a paragraph to the runbook.
+A scheduled Claude task named "Homecoming daily update" runs `RUNBOOK.md` every day at 5:13 AM Eastern on Claude Haiku. Keep the runbook simple enough for a small model. Prefer moving a decision into code over adding a paragraph to the runbook.
 
 ## Known gaps
 

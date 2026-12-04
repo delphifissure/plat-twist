@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '50 8 * * *' # every day at 08:50 UTC, before the daily update
+    - cron: '20 15 * * *' # a second try. GitHub skips or delays scheduled runs on some days
   push:
     branches: [main]
     paths:
