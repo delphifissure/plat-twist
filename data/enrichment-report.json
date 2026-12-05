@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-04T17:28:18.672Z",
+ "ranAt": "2026-12-05T00:58:58.883Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -254,13 +254,13 @@
    "mdSixInchImageServer": {
     "status": 200,
     "type": "image/jpeg",
-    "allowOrigin": "https://plat-twist.vercel.app",
+    "allowOrigin": "https://homecomings.vercel.app",
     "bytes": 77869
    },
    "mdSixInchMapServer": {
     "status": 200,
     "type": "image/jpeg",
-    "allowOrigin": "https://plat-twist.vercel.app",
+    "allowOrigin": "https://homecomings.vercel.app",
     "bytes": 7795
    }
   },
@@ -1074,7 +1074,9 @@
    ]
   }
  },
- "heldPins": [],
+ "heldPins": [
+  "FL-012: the pin would move 2043 m with no change to its inputs. Kept the old pin. Seen on 1 of 3 days."
+ ],
  "keptOldPins": [],
  "summary": {
   "leads": 53,
