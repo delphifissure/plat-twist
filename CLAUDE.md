@@ -1,8 +1,8 @@
 # Homecoming
 
-The product is called Homecoming. It was first called Plat Twist. The repository, the Vercel address, and the browser storage key still use the old name `plat-twist`. Leave those alone unless the owners ask.
+The product is called Homecoming. It was first called Plat Twist. The site is at https://homecomings.vercel.app. The repository and the browser storage key still use the old name `plat-twist`. Leave those alone unless the owners ask.
 
-A map of homes near Frederick, Maryland that are not for sale yet. It tracks communities that are proposed, approved or coming soon, plus new homes and lots on the market, and estimates timing, price and view. Live at https://plat-twist.vercel.app. Built for Dane Gobel and his fiancée, who are looking for a single-family home or lot around $1M (ceiling $1.3M), ideally with a view, ideally before it is listed.
+A map of homes near Frederick, Maryland that are not for sale yet. It tracks communities that are proposed, approved or coming soon, plus new homes and lots on the market, and estimates timing, price and view. Live at https://homecomings.vercel.app. Built for Dane Gobel and his fiancée, who are looking for a single-family home or lot around $1M (ceiling $1.3M), ideally with a view, ideally before it is listed.
 
 The owners do not want to manage data by hand. Everything routine should be decided by code and fixed rules. Ask them only about their criteria, spending money, or product direction.
 
@@ -55,7 +55,7 @@ The owners do not want to manage data by hand. Everything routine should be deci
 
 ## Deployment
 
-Vercel project `plat-twist` deploys every push to `main`. No environment variables are required. `NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY` is optional and unset.
+The Vercel project deploys every push to `main`. No environment variables are required. `NEXT_PUBLIC_GOOGLE_MAPS_EMBED_KEY` is optional and unset.
 
 A scheduled Claude task named "Homecoming daily update" runs `RUNBOOK.md` every day at 5:13 AM Eastern on Claude Haiku. Keep the runbook simple enough for a small model. Prefer moving a decision into code over adding a paragraph to the runbook.
 

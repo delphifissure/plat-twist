@@ -555,7 +555,7 @@ async function main() {
     mdSixInchMapServer: 'https://mdgeodata.md.gov/imagery/rest/services/SixInch/SixInchImagery/MapServer/export?bbox=-8617500,4781000,-8617000,4781500&bboxSR=3857&imageSR=3857&size=512,512&format=jpg&f=image',
   })) {
     try {
-      const res = await fetch(url, { headers: { 'User-Agent': UA, Origin: 'https://plat-twist.vercel.app', Referer: 'https://plat-twist.vercel.app/' }, signal: AbortSignal.timeout(30000) });
+      const res = await fetch(url, { headers: { 'User-Agent': UA, Origin: 'https://homecomings.vercel.app', Referer: 'https://homecomings.vercel.app/' }, signal: AbortSignal.timeout(30000) });
       report.steps.tileServers[name] = { status: res.status, type: res.headers.get('content-type'), allowOrigin: res.headers.get('access-control-allow-origin'), bytes: (await res.arrayBuffer()).byteLength };
     } catch (e) { report.steps.tileServers[name] = { error: String(e) }; }
   }

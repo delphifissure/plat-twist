@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readTable, readJson, writeJson } from './lib/store.mjs';
 
-const SITE = 'https://plat-twist.vercel.app';
+const SITE = 'https://homecomings.vercel.app';
 const leads = readTable('leads.csv').rows, listings = readTable('listings.csv').rows, plans = readTable('plans.csv');
 const E = readJson('enriched.json', { places: {} }).places || {}, human = readJson('human.json', {});
 const urls = v => (v || '').split(';;').map(s => s.trim()).filter(Boolean).map(s => (s.includes('|') ? s.slice(s.lastIndexOf('|') + 1).trim() : s)).join(' ');

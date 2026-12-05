@@ -19,7 +19,7 @@ You gather findings. The code decides what to do with them. Do not decide whethe
 
 1. Clone `delphifissure/plat-twist` with push access. Run `npm ci`.
 2. Run `npm test`. If it fails, stop and report the failure.
-3. Open https://plat-twist.vercel.app/health.json. Note it in the report if `enrichedAt` is more than 2 days old.
+3. Open https://homecomings.vercel.app/health.json. Note it in the report if `enrichedAt` is more than 2 days old.
 
 ### 2. Get the list
 
@@ -47,7 +47,7 @@ If the output has `errors`, fix those findings and run it again. Everything else
 2. Commit the `data/` changes and push to `main`. End the commit message with the session attribution lines if the session provides them.
 3. Wait for the "Enrich data" GitHub Action to finish. Then run `git pull --rebase`.
 4. Run `npx next build`. If it fails, revert your commit, push, and report.
-5. Open https://plat-twist.vercel.app/health.json and confirm `enrichedAt` is today.
+5. Open https://homecomings.vercel.app/health.json and confirm `enrichedAt` is today.
 
 ### 6. Log and report
 
