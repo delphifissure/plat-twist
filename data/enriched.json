@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T22:23:42.726Z",
+ "generatedAt": "2026-12-07T22:09:56.109Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -3303,7 +3303,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2027-05-06",
     "overdue": false,
     "basis": "Stage \"Plat filed\" dated 2025-11-06. Rule of thumb: 6 to 18 months from this stage to first sales."
@@ -4159,7 +4159,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2027-05-12",
     "overdue": false,
     "basis": "Stage \"Coming soon\" with no stage date, so counted from 2026-11-12. Rule of thumb: 0 to 6 months from this stage to first sales."
@@ -9215,7 +9215,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2028-06-10",
     "overdue": false,
     "basis": "Stage \"Preliminary plan filed\" dated 2024-06-10. Rule of thumb: 24 to 48 months from this stage to first sales."
@@ -10163,8 +10163,8 @@
     }
    },
    "timing": {
-    "start": "2026-12-06",
-    "end": "2027-06-06",
+    "start": "2026-12-07",
+    "end": "2027-06-07",
     "overdue": true,
     "basis": "Stage \"Preliminary plan approved\" dated 2023-04-12. Rule of thumb: 18 to 36 months from this stage to first sales. That window has already passed, so it may be close or stalled."
    },
@@ -15821,7 +15821,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2028-04-22",
     "overdue": false,
     "basis": "Stage \"Preliminary plan filed\" dated 2024-04-22. Rule of thumb: 24 to 48 months from this stage to first sales."
@@ -25808,7 +25808,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2026-12-08",
     "overdue": false,
     "basis": "Stage \"Site work started\" dated 2025-12-08. Rule of thumb: 4 to 12 months from this stage to first sales."
@@ -27332,7 +27332,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-06",
+    "start": "2026-12-07",
     "end": "2027-09-12",
     "overdue": false,
     "basis": "Stage \"Plat filed\" dated 2026-03-12. Rule of thumb: 6 to 18 months from this stage to first sales."
@@ -34346,8 +34346,8 @@
    "pendingMove": {
     "lat": 39.38348,
     "lon": -77.23098,
-    "count": 1,
-    "date": "2026-12-06"
+    "count": 2,
+    "date": "2026-12-07"
    },
    "fit": {
     "score": 56,
@@ -42843,8 +42843,8 @@
    "pendingMove": {
     "lat": 39.38348,
     "lon": -77.23098,
-    "count": 1,
-    "date": "2026-12-06"
+    "count": 2,
+    "date": "2026-12-07"
    },
    "fit": {
     "score": 56,
