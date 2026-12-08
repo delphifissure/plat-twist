@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-08T04:25:01.467Z",
+ "ranAt": "2026-12-08T20:54:45.617Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -261,7 +261,7 @@
     "status": 200,
     "type": "image/jpeg",
     "allowOrigin": "https://homecomings.vercel.app",
-    "bytes": 7795
+    "bytes": 118949
    }
   },
   "mdServices": {
@@ -1074,7 +1074,9 @@
    ]
   }
  },
- "heldPins": [],
+ "heldPins": [
+  "L-046: the pin would move 2043 m with no change to its inputs. Kept the old pin. Seen on 1 of 3 days."
+ ],
  "keptOldPins": [],
  "summary": {
   "leads": 53,

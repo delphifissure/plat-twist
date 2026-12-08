@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T04:25:01.467Z",
+ "generatedAt": "2026-12-08T20:54:45.617Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -34343,6 +34343,12 @@
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
    "locKey": "||||Jesse Smith Rd, Frederick, MD|Frederick",
+   "pendingMove": {
+    "lat": 39.39464,
+    "lon": -77.2121,
+    "count": 1,
+    "date": "2026-12-08"
+   },
    "fit": {
     "score": 56,
     "parts": {
