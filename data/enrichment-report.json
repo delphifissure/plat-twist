@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-09T23:43:28.113Z",
+ "ranAt": "2026-12-10T05:43:35.144Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -1074,9 +1074,7 @@
    ]
   }
  },
- "heldPins": [
-  "L-046: the pin would move 2043 m with no change to its inputs. Kept the old pin. Seen on 2 of 3 days."
- ],
+ "heldPins": [],
  "keptOldPins": [],
  "summary": {
   "leads": 53,
