@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:38:28.406Z",
+ "generatedAt": "2026-12-12T01:57:17.836Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -3303,7 +3303,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2027-05-06",
     "overdue": false,
     "basis": "Stage \"Plat filed\" dated 2025-11-06. Rule of thumb: 6 to 18 months from this stage to first sales."
@@ -4159,7 +4159,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2027-05-12",
     "overdue": false,
     "basis": "Stage \"Coming soon\" with no stage date, so counted from 2026-11-12. Rule of thumb: 0 to 6 months from this stage to first sales."
@@ -9215,7 +9215,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2028-06-10",
     "overdue": false,
     "basis": "Stage \"Preliminary plan filed\" dated 2024-06-10. Rule of thumb: 24 to 48 months from this stage to first sales."
@@ -10163,8 +10163,8 @@
     }
    },
    "timing": {
-    "start": "2026-12-11",
-    "end": "2027-06-11",
+    "start": "2026-12-12",
+    "end": "2027-06-12",
     "overdue": true,
     "basis": "Stage \"Preliminary plan approved\" dated 2023-04-12. Rule of thumb: 18 to 36 months from this stage to first sales. That window has already passed, so it may be close or stalled."
    },
@@ -15821,7 +15821,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2028-04-22",
     "overdue": false,
     "basis": "Stage \"Preliminary plan filed\" dated 2024-04-22. Rule of thumb: 24 to 48 months from this stage to first sales."
@@ -25808,8 +25808,8 @@
     }
    },
    "timing": {
-    "start": "2026-12-11",
-    "end": "2027-06-11",
+    "start": "2026-12-12",
+    "end": "2027-06-12",
     "overdue": true,
     "basis": "Stage \"Site work started\" dated 2025-12-08. Rule of thumb: 4 to 12 months from this stage to first sales. That window has already passed, so it may be close or stalled."
    },
@@ -27332,7 +27332,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-11",
+    "start": "2026-12-12",
     "end": "2027-09-12",
     "overdue": false,
     "basis": "Stage \"Plat filed\" dated 2026-03-12. Rule of thumb: 6 to 18 months from this stage to first sales."
@@ -31403,64 +31403,68 @@
    "id": "L-041",
    "name": "Marks Manor",
    "lat": 39.27138,
-   "lon": -77.47346,
+   "lon": -77.4735,
    "precision": "Street address",
-   "locatedBy": "OpenStreetMap Nominatim: 1261 New Design Rd, Adamstown, MD 21710",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 1261 New Design Rd, Adamstown, MD 21710",
    "locKey": "||||1261 New Design Rd, Adamstown, MD 21710|Adamstown",
    "outline": {
     "rings": [
      [
       [
-       -77.47217,
-       39.27087
+       -77.4738,
+       39.2703
       ],
       [
-       -77.4736,
-       39.27094
+       -77.47426,
+       39.26886
       ],
       [
-       -77.47326,
-       39.27202
+       -77.47433,
+       39.26886
       ],
       [
-       -77.47187,
-       39.27179
+       -77.47119,
+       39.27884
       ],
       [
-       -77.47217,
-       39.27087
+       -77.47112,
+       39.27883
+      ],
+      [
+       -77.4738,
+       39.2703
       ]
      ]
     ],
-    "acres": 3.459
+    "acres": 1.912
    },
    "terrain": {
-    "elevFt": 300,
-    "heightAboveFt": 6,
-    "slopePct": 2,
+    "elevFt": 299,
+    "heightAboveFt": 5,
+    "slopePct": 1.8,
     "faces": "NW",
     "dropFt": 25,
     "dropDir": "NW",
-    "gradePct": 2.6,
+    "gradePct": 2.5,
     "steepPct": 0,
     "openPct": 5.8,
     "sectors": [
-     0.056,
+     0.055,
      0.006,
      0.004,
-     0.006,
-     0.053,
      0.007,
-     0.001,
+     0.054,
+     0.008,
+     0.002,
      0.01,
      0.01,
      0.007,
      0.074,
-     0.147,
+     0.146,
      0.052,
      0.083,
-     0.199,
-     0.221
+     0.198,
+     0.22
     ],
     "sectorFarMi": [
      6.2,
@@ -31480,7 +31484,7 @@
      4.9,
      6.2
     ],
-    "protectedPct": 28,
+    "protectedPct": 27,
     "landmarks": [
      {
       "name": "Sugarloaf Mountain",
@@ -31504,7 +31508,7 @@
     "score": 64,
     "scoreParts": {
      "base": 50,
-     "dropOff": 7.8,
+     "dropOff": 7.5,
      "downslopeGrade": 1,
      "protectedInView": 5.5,
      "steepForeground": 0,
@@ -31517,7 +31521,7 @@
     "canopyViewClearedPct": 0,
     "viewOnParcelPct": 0,
     "canopyOnParcelPct": 0,
-    "elevM": 91.4,
+    "elevM": 91.1,
     "viewAz": 337.5,
     "dropAz": 315,
     "horizon": [
@@ -31541,7 +31545,7 @@
       0.5,
       0.6,
       0.5,
-      0.4,
+      0.5,
       0.4,
       0.3,
       0.2,
@@ -31552,13 +31556,13 @@
       0.5,
       0.5,
       0.6,
-      0.7,
+      0.6,
       0.7,
       0.8,
       0.8,
       0.9,
       0.9,
-      1,
+      0.9,
       1,
       1,
       1,
@@ -31595,7 +31599,7 @@
       0.6,
       0.6,
       0.5,
-      0.5,
+      0.4,
       0.4,
       0.4,
       0.3,
@@ -31604,13 +31608,13 @@
       0.5,
       0.5,
       0.6,
-      0.6,
+      0.7,
       0.7,
       0.8,
       0.9,
       0.9,
       1.1,
-      1.2,
+      1.3,
       1.4,
       1.4,
       1.4,
@@ -31659,8 +31663,8 @@
       -0.1,
       -0.1,
       -0.1,
+      -0.1,
       0,
-      0,
       -0.1,
       -0.1,
       -0.1,
@@ -31671,7 +31675,7 @@
       -0.2,
       -0.2,
       -0.2,
-      -0.3,
+      -0.2,
       -0.3,
       -0.4,
       -0.4,
@@ -31692,16 +31696,16 @@
       -0.2,
       -0.2,
       -0.2,
-      0,
+      -0.1,
       0.1,
       0.1,
       0,
       0,
       0,
       0,
+      0,
       0.1,
-      0.1,
-      0.1
+      0.2
      ],
      [
       0.1,
@@ -31789,10 +31793,10 @@
       0.8,
       0.9,
       0.9,
-      0.9,
+      1,
       1,
       1.1,
-      1.2,
+      1.3,
       1.4,
       1.5,
       1.4,
@@ -31803,9 +31807,9 @@
       0.5,
       0.3,
       0.3,
+      0.5,
       0.4,
-      0.4,
-      0.3,
+      0.2,
       0.2,
       0.4,
       0.5,
@@ -31827,7 +31831,7 @@
       0.1,
       0,
       0,
-      0,
+      0.1,
       0,
       0,
       0.1,
@@ -31939,7 +31943,7 @@
       1.8,
       1.4,
       1,
-      0.8,
+      0.9,
       1,
       0.8,
       0.9,
@@ -31992,10 +31996,10 @@
       0.1,
       0.1,
       0.2,
-      0.3,
+      0.2,
       0.2,
       0.3,
-      0.3,
+      0.4,
       0.5,
       0.6,
       0.7,
@@ -32072,7 +32076,7 @@
    "site": {
     "waterType": null,
     "sewerType": null,
-    "roadFt": 30,
+    "roadFt": 19,
     "cost": {
      "total": 20111,
      "items": [
@@ -32085,7 +32089,7 @@
      "missing": [
       "Well",
       "Septic system",
-      "Driveway, 30 ft to the nearest road",
+      "Driveway, 19 ft to the nearest road",
       "Power line from the road"
      ],
      "complete": false
@@ -32115,12 +32119,6 @@
    "precision": "Street address",
    "locatedBy": "US Census geocoder (position along the street, not the house site): 3130 Bidle Rd, Middletown, MD 21769",
    "locKey": "||||3130 Bidle Rd, Middletown, MD 21769|Middletown",
-   "pendingMove": {
-    "lat": 39.43924,
-    "lon": -77.55478,
-    "count": 1,
-    "date": "2026-12-11"
-   },
    "outline": {
     "rings": [
      [
@@ -34345,12 +34343,6 @@
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
    "locKey": "||||Jesse Smith Rd, Frederick, MD|Frederick",
-   "pendingMove": {
-    "lat": 39.38348,
-    "lon": -77.23098,
-    "count": 1,
-    "date": "2026-12-11"
-   },
    "fit": {
     "score": 56,
     "parts": {
@@ -35117,12 +35109,6 @@
    "precision": "Street address",
    "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "locKey": "||||10242 Daysville Rd, Walkersville, MD 21793|Walkersville",
-   "pendingMove": {
-    "lat": 39.48848,
-    "lon": -77.34494,
-    "count": 1,
-    "date": "2026-12-11"
-   },
    "outline": {
     "rings": [
      [
@@ -39876,12 +39862,6 @@
    "precision": "Street address",
    "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "locKey": "||10242 Daysville Rd, Walkersville, MD 21793|Daysville View Estates",
-   "pendingMove": {
-    "lat": 39.49356,
-    "lon": -77.31112,
-    "count": 1,
-    "date": "2026-12-11"
-   },
    "outline": {
     "rings": [
      [
@@ -42854,12 +42834,6 @@
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
    "locKey": "||Jesse Smith Rd, Frederick, MD|Jesse Smith Rd",
-   "pendingMove": {
-    "lat": 39.38348,
-    "lon": -77.23098,
-    "count": 1,
-    "date": "2026-12-11"
-   },
    "fit": {
     "score": 56,
     "parts": {

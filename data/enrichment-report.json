@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-11T07:38:28.406Z",
+ "ranAt": "2026-12-12T01:57:17.836Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -379,31 +379,22 @@
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2521425257'%20AND%20JURSCODE%20%3D%20'FRED'",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'1261%20NEW%2",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'1261%20NEW%",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'3130%20BIDLE",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3130%20BIDL",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10242%20DAYS",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10242%20DAY",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'7155%20METAC",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'7155%20META",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'2721%20PAVIL",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'2721%20PAVI",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10242%20DAYS",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10242%20DAY",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'3%20STROUP%2",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3%20STROUP%",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
-  "Unexpected token '<', \"<html><hea\"... is not valid JSON",
   "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
@@ -449,7 +440,7 @@
   "L-038": "Travelers Rest Farm (agricultural cluster): Parcel record via MD iMAP Maryland Property Data, tax account 19-390888",
   "L-039": "Meadowridge Knoll Section II: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
   "L-040": "The Farm at McKaig: Town center (approximate) via Exact site not found. Placed near the center of New Market.",
-  "L-041": "Marks Manor: Street address via OpenStreetMap Nominatim: 1261 New Design Rd, Adamstown, MD 21710",
+  "L-041": "Marks Manor: Street address via US Census geocoder (position along the street, not the house site): 1261 New Design Rd, Adamstown, MD 21710",
   "L-042": "Heritage Oak Estates: Street address via US Census geocoder (position along the street, not the house site): 3130 Bidle Rd, Middletown, MD 21769",
   "L-043": "9702 Mount Tabor Rd, Lot 11: Parcel record via MD iMAP Maryland Property Data, parcel with the address 9702 MOUNT TABOR RD: 9702 Mount Tabor Rd, Middletown, MD 21769",
   "L-044": "12417 Pleasant Walk Rd: Parcel record via MD iMAP Maryland Property Data, parcel with the address 12417 PLEASANT WALK RD: 12417 Pleasant Walk Rd, Myersville, MD 21773",
@@ -1083,13 +1074,7 @@
    ]
   }
  },
- "heldPins": [
-  "L-042: the pin would fall back to a rougher location with no change to its inputs. Kept the old pin. Seen on 1 of 3 days.",
-  "L-046: the pin would move 2043 m with no change to its inputs. Kept the old pin. Seen on 1 of 3 days.",
-  "L-053: the pin would fall back to a rougher location with no change to its inputs. Kept the old pin. Seen on 1 of 3 days.",
-  "FL-007: the pin would fall back to a rougher location with no change to its inputs. Kept the old pin. Seen on 1 of 3 days.",
-  "FL-012: the pin would move 2043 m with no change to its inputs. Kept the old pin. Seen on 1 of 3 days."
- ],
+ "heldPins": [],
  "keptOldPins": [],
  "summary": {
   "leads": 53,
