@@ -1,8 +1,8 @@
 {
- "ranAt": "2026-12-13T00:35:57.116Z",
+ "ranAt": "2026-12-13T05:58:29.383Z",
  "steps": {
   "pipeline": {
-   "features": 77,
+   "features": 89,
    "layers": [
     {
      "service": "ResidentialDevelopmentPipeline",
@@ -30,8 +30,22 @@
      "service": "ResidentialDevelopmentPipeline",
      "layer": "Residential Development Pipeline- Eaglehead",
      "id": 1,
-     "features": 0,
-     "fields": null
+     "features": 12,
+     "fields": [
+      "OBJECTID",
+      "Subdivision",
+      "SUBDIVID",
+      "Planning_Region",
+      "Municipality",
+      "A_ApprovedUnits",
+      "B_RecordedLots",
+      "C_DevelopedOrPermittedUnits",
+      "D_AMinusC_AvailablePipeline",
+      "LabelText",
+      "GlobalID",
+      "Shape.STArea()",
+      "Shape.STLength()"
+     ]
     }
    ]
   },
@@ -210,7 +224,7 @@
    "shareOfRegion": 0.26
   },
   "site": {
-   "withSiteFacts": 7
+   "withSiteFacts": 55
   },
   "tileServers": {
    "usgsImagery": {
@@ -359,7 +373,6 @@
   }
  },
  "errors": [
-  "{\"code\":400,\"message\":\"Pagination is not supported.\",\"details\":[]} for https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/ResidentialDevelopmentPipeline/MapServer/1/query?where=1%3D1&outFields=*&retu",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1108217033'&outFields=*&returnGeometry=true&o",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2508217033'%20AND%20JURSCODE%20%3D%20'FRED'",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20%3D%20'1121425257'&outFields=*&returnGeometry=true&o",
@@ -382,10 +395,6 @@
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3%20STROUP%",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
-  "{\"code\":400,\"message\":\"Failed to execute query.\",\"details\":[]} for https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/WaterSewerServiceAreas/MapServer/0/query?geometry=-77.45104%2C39.46562&geomet",
-  "{\"code\":400,\"message\":\"Failed to execute query.\",\"details\":[]} for https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/WaterSewerServiceAreas/MapServer/3/query?geometry=-77.45104%2C39.46562&geomet",
-  "{\"code\":400,\"message\":\"Failed to execute query.\",\"details\":[]} for https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/WaterSewerServiceAreas/MapServer/0/query?geometry=-77.57539%2C39.50616&geomet",
-  "{\"code\":400,\"message\":\"Failed to execute query.\",\"details\":[]} for https://fcgis.frederickcountymd.gov/server_pub/rest/services/PlanningAndPermitting/WaterSewerServiceAreas/MapServer/1/query?geometry=-77.45189%2C39.44328&geomet",
   "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
@@ -394,7 +403,7 @@
   "L-001": "Rosehaven: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
   "L-002": "Kellerton Estates and Neo-Traditional: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
   "L-003": "Lake Linganore Westridge: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
-  "L-004": "Lake Linganore Creekside (Hamptons East): Parcel record via MD iMAP Maryland Property Data, tax account 27-591657",
+  "L-004": "Lake Linganore Creekside (Hamptons East): County pipeline map via Frederick County Residential Development Pipeline map layer, matched by name",
   "L-005": "Quail Run: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
   "L-006": "Summervale (Summers Farm): County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
   "L-007": "Sycamore Springs: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
@@ -496,20 +505,39 @@
   },
   "L-003": {
    "name": "Lake Linganore Westridge",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "Subdivision": "Westridge",
+     "SUBDIVID": "S-829W",
+     "Planning_Region": "NM",
+     "Municipality": "N",
+     "A_ApprovedUnits": 400,
+     "B_RecordedLots": 0,
+     "C_DevelopedOrPermittedUnits": 186,
+     "D_AMinusC_AvailablePipeline": 214,
+     "LabelText": "Westridge"
+    }
+   ]
+  },
+  "L-004": {
+   "name": "Lake Linganore Creekside (Hamptons East)",
    "how": "name",
    "hits": 1,
    "spreadM": 0,
    "matched": [
     {
-     "A_ApprovedUnits": 119,
-     "C_DevelopedOrPermittedUnits": 0,
-     "D_AMinusC_AvailablePipeline": 119,
-     "Label": "32",
-     "LabelInt": 32,
-     "Municipality": "Y",
-     "Planning_Region": "FR",
-     "SUBDIVID": "MUN-FR41",
-     "Subdivision": "Westridge Square"
+     "Subdivision": "Hamptons East (Creekside)",
+     "SUBDIVID": "S-829N",
+     "Planning_Region": "NM",
+     "Municipality": "N",
+     "A_ApprovedUnits": 435,
+     "B_RecordedLots": 0,
+     "C_DevelopedOrPermittedUnits": 13,
+     "D_AMinusC_AvailablePipeline": 422,
+     "LabelText": "Hamptons East"
     }
    ]
   },
@@ -681,6 +709,25 @@
      "Planning_Region": "NM",
      "SUBDIVID": "MUN-NM1",
      "Subdivision": "Calumet"
+    }
+   ]
+  },
+  "L-014": {
+   "name": "Lake Linganore Alpine",
+   "how": "file number",
+   "hits": 1,
+   "spreadM": 0,
+   "matched": [
+    {
+     "Subdivision": "Alpine",
+     "SUBDIVID": "S-829I",
+     "Planning_Region": "NM",
+     "Municipality": "N",
+     "A_ApprovedUnits": 83,
+     "B_RecordedLots": 0,
+     "C_DevelopedOrPermittedUnits": 0,
+     "D_AMinusC_AvailablePipeline": 83,
+     "LabelText": "Alpine"
     }
    ]
   },
@@ -1028,8 +1075,7 @@
   }
  },
  "heldPins": [
-  "L-003: the pin would move 9023 m with no change to its inputs. Kept the old pin. Seen on 1 of 3 days.",
-  "L-014: the pin would fall back to a rougher location with no change to its inputs. Kept the old pin. Seen on 1 of 3 days."
+  "L-046: the pin would move 2043 m with no change to its inputs. Kept the old pin. Seen on 1 of 3 days."
  ],
  "keptOldPins": [],
  "summary": {
@@ -1052,9 +1098,9 @@
   "withPrice": 25,
   "withFit": 63,
   "byPrecision": {
-   "County pipeline map": 31,
-   "Parcel record": 17,
+   "County pipeline map": 32,
    "Town center (approximate)": 5,
+   "Parcel record": 16,
    "Street address": 5,
    "Street (approximate)": 3,
    "No location (builder)": 5,

@@ -1230,5 +1230,197 @@
   },
   "lat": 39.33047,
   "lon": -77.35459
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Balmoral ",
+   "SUBDIVID": "S-829E",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 78,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 73,
+   "D_AMinusC_AvailablePipeline": 5,
+   "LabelText": "Balmoral"
+  },
+  "lat": 39.41931,
+  "lon": -77.3014
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Pinehurst",
+   "SUBDIVID": "S-829B",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 731,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 678,
+   "D_AMinusC_AvailablePipeline": 53,
+   "LabelText": "Pinehurst"
+  },
+  "lat": 39.41583,
+  "lon": -77.28863
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Coldstream",
+   "SUBDIVID": "S-829F",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 235,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 226,
+   "D_AMinusC_AvailablePipeline": 9,
+   "LabelText": "Coldstream"
+  },
+  "lat": 39.41835,
+  "lon": -77.30906
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Aspen North",
+   "SUBDIVID": "S-829H",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 117,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 108,
+   "D_AMinusC_AvailablePipeline": 9,
+   "LabelText": "Aspen North"
+  },
+  "lat": 39.4223,
+  "lon": -77.31976
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Alpine",
+   "SUBDIVID": "S-829I",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 83,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 83,
+   "LabelText": "Alpine"
+  },
+  "lat": 39.41257,
+  "lon": -77.323
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Town Center",
+   "SUBDIVID": "S-829T",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 1185,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 1098,
+   "D_AMinusC_AvailablePipeline": 87,
+   "LabelText": "Town Center"
+  },
+  "lat": 39.39856,
+  "lon": -77.31023
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Westridge",
+   "SUBDIVID": "S-829W",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 400,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 186,
+   "D_AMinusC_AvailablePipeline": 214,
+   "LabelText": "Westridge"
+  },
+  "lat": 39.42668,
+  "lon": -77.34054
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Lake Anita Louise",
+   "SUBDIVID": "S-829R",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 128,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 122,
+   "D_AMinusC_AvailablePipeline": 6,
+   "LabelText": "Lake Anita Louise"
+  },
+  "lat": 39.41557,
+  "lon": -77.29485
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Hamptons East (Creekside)",
+   "SUBDIVID": "S-829N",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 435,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 13,
+   "D_AMinusC_AvailablePipeline": 422,
+   "LabelText": "Hamptons East"
+  },
+  "lat": 39.42926,
+  "lon": -77.27317
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Nightingale",
+   "SUBDIVID": "S-829J",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 34,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 22,
+   "D_AMinusC_AvailablePipeline": 12,
+   "LabelText": "Nightingale"
+  },
+  "lat": 39.40924,
+  "lon": -77.30194
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Bell Farm (Age Restricted)*",
+   "SUBDIVID": "S-829Q",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 248,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 0,
+   "D_AMinusC_AvailablePipeline": 248,
+   "LabelText": "Resco"
+  },
+  "lat": 39.40527,
+  "lon": -77.30519
+ },
+ {
+  "layer": "Residential Development Pipeline- Eaglehead",
+  "attrs": {
+   "Subdivision": "Aspen",
+   "SUBDIVID": "S-829G",
+   "Planning_Region": "NM",
+   "Municipality": "N",
+   "A_ApprovedUnits": 243,
+   "B_RecordedLots": 0,
+   "C_DevelopedOrPermittedUnits": 146,
+   "D_AMinusC_AvailablePipeline": 97,
+   "LabelText": "Aspen"
+  },
+  "lat": 39.41913,
+  "lon": -77.31862
  }
 ]

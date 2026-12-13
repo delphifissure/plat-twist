@@ -82,5 +82,113 @@
   "name": "Aspen",
   "id": "S-829G",
   "detail": "Often means it is built out."
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Balmoral",
+  "id": "S-829E",
+  "detail": "78 approved units, NM",
+  "lat": 39.41931160493851,
+  "lon": -77.30139552071121
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Pinehurst",
+  "id": "S-829B",
+  "detail": "731 approved units, NM",
+  "lat": 39.41583460262396,
+  "lon": -77.2886258513599
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Coldstream",
+  "id": "S-829F",
+  "detail": "235 approved units, NM",
+  "lat": 39.418351063994834,
+  "lon": -77.3090584864213
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Aspen North",
+  "id": "S-829H",
+  "detail": "117 approved units, NM",
+  "lat": 39.42230314619885,
+  "lon": -77.31975504150697
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Alpine",
+  "id": "S-829I",
+  "detail": "83 approved units, NM",
+  "lat": 39.41256963212779,
+  "lon": -77.32300412361978
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Town Center",
+  "id": "S-829T",
+  "detail": "1185 approved units, NM",
+  "lat": 39.39855552165179,
+  "lon": -77.31023052982316
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Westridge",
+  "id": "S-829W",
+  "detail": "400 approved units, NM",
+  "lat": 39.42668436561322,
+  "lon": -77.34054002605014
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Lake Anita Louise",
+  "id": "S-829R",
+  "detail": "128 approved units, NM",
+  "lat": 39.415571005632415,
+  "lon": -77.29484684702621
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Hamptons East (Creekside)",
+  "id": "S-829N",
+  "detail": "435 approved units, NM",
+  "lat": 39.42925990232576,
+  "lon": -77.27316592779314
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Nightingale",
+  "id": "S-829J",
+  "detail": "34 approved units, NM",
+  "lat": 39.40924149334961,
+  "lon": -77.3019395346949
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Bell Farm (Age Restricted)*",
+  "id": "S-829Q",
+  "detail": "248 approved units, NM",
+  "lat": 39.40526812569899,
+  "lon": -77.30519061914552
+ },
+ {
+  "date": "2026-12-13",
+  "kind": "New project on the county pipeline map",
+  "name": "Aspen",
+  "id": "S-829G",
+  "detail": "243 approved units, NM",
+  "lat": 39.41912526849847,
+  "lon": -77.31861911585816
  }
 ]
