@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:44:07.901Z",
+ "generatedAt": "2026-12-13T00:35:57.116Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -1471,6 +1471,12 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-829W;Westridge|13-301247|7325 Dolomite Rd, Frederick, MD 21701|Lake Linganore",
+   "pendingMove": {
+    "lat": 39.41902,
+    "lon": -77.44512,
+    "count": 1,
+    "date": "2026-12-13"
+   },
    "ownership": {
     "saleDate": "2024-02-05",
     "salePrice": null,
@@ -2202,10 +2208,10 @@
     "address": "NEW MARKET",
     "landUse": "Residential"
    },
-   "lat": 39.42926,
-   "lon": -77.27317,
-   "precision": "County pipeline map",
-   "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by name",
+   "lat": 39.4285,
+   "lon": -77.2728,
+   "precision": "Parcel record",
+   "locatedBy": "MD iMAP Maryland Property Data, tax account 27-591657",
    "locKey": "||Hamptons East;Creekside|27-591657||Lake Linganore",
    "ownership": {
     "saleDate": null,
@@ -2649,505 +2655,493 @@
     "acres": 165.971
    },
    "terrain": {
-    "elevFt": 415,
-    "heightAboveFt": -36,
-    "slopePct": 9.5,
-    "faces": "S",
-    "dropFt": 46,
-    "dropDir": "SW",
-    "gradePct": 3.8,
-    "steepPct": 4,
-    "openPct": 0.4,
+    "elevFt": 388,
+    "heightAboveFt": -61,
+    "slopePct": 5.3,
+    "faces": "SSW",
+    "dropFt": 14,
+    "dropDir": "WSW",
+    "gradePct": 1.4,
+    "steepPct": 2,
+    "openPct": 0.2,
     "sectors": [
+     0.001,
+     0.001,
      0,
+     0.002,
+     0.002,
      0.001,
      0.002,
-     0.002,
-     0.005,
-     0.003,
-     0.002,
-     0.003,
-     0.002,
-     0.002,
-     0.004,
-     0.029,
-     0.005,
+     0.001,
+     0.001,
      0,
-     0,
-     0
+     0.001,
+     0.006,
+     0.007,
+     0.001,
+     0.001,
+     0.001
     ],
     "sectorFarMi": [
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.5,
      0.1,
      0.2,
+     0.2,
+     0.2,
+     0.1,
      0.4,
-     0.5,
-     0.5,
-     0.5,
-     0.3,
-     0.4,
-     0.4,
-     0.3,
-     0.4,
-     3.2,
+     2.6,
      1.4,
-     0.1,
-     0.1,
-     0.1
+     0.2,
+     0.2,
+     0.2
     ],
-    "protectedPct": 10,
+    "protectedPct": 11,
     "landmarks": [],
     "viewTypes": [
      "Enclosed",
      "Wooded lot"
     ],
-    "pipelineInView": [
-     "Lake Linganore Alpine"
-    ],
+    "pipelineInView": [],
     "score": 58,
     "scoreParts": {
      "base": 50,
-     "dropOff": 14.1,
-     "downslopeGrade": 1.5,
-     "protectedInView": 1.9,
-     "steepForeground": 0.6,
-     "pipelineInView": -10,
+     "dropOff": 4.4,
+     "downslopeGrade": 0.6,
+     "protectedInView": 2.3,
+     "steepForeground": 0.3,
+     "pipelineInView": 0,
      "treeCover": 0
     },
     "groundSource": "Maryland 1 m LiDAR",
-    "canopyPct": 63,
-    "canopyViewPct": 89,
+    "canopyPct": 60,
+    "canopyViewPct": 96,
     "canopyViewClearedPct": 0,
     "viewOnParcelPct": 100,
     "canopyOnParcelPct": 75,
-    "elevM": 126.6,
-    "viewAz": 247.5,
-    "dropAz": 225,
+    "elevM": 118.4,
+    "viewAz": 270,
+    "dropAz": 247.5,
     "horizon": [
      [
-      8.1,
-      8,
-      7.9,
-      7.9,
-      7.8,
-      7.6,
-      7.5,
-      7.4,
-      7.4,
-      7.3,
       7.2,
-      6.9,
+      7.2,
+      7.1,
+      7.1,
+      7,
+      7,
+      6.8,
       6.7,
       6.5,
-      6.1,
-      5.8,
+      6.3,
+      6,
+      5.7,
+      5.6,
       5.4,
       5.1,
+      4.9,
+      4.9,
+      4.9,
+      5,
+      4.9,
+      4.9,
       4.8,
+      4.7,
+      4.6,
+      4.4,
+      4.3,
+      4.2,
+      4.1,
+      3.9,
+      3.9,
+      3.8,
+      3.7,
+      3.7,
+      3.5,
+      3.3,
+      3,
+      3,
+      3,
+      3.1,
+      3.1,
+      3.2,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.4,
+      3.4,
+      3.5,
+      3.8,
+      4.1,
+      4.3,
+      4.4,
+      4.5,
+      4.6,
+      4.5,
+      4.4,
       4.3,
       4.1,
       3.9,
       3.7,
-      3.4,
-      3.2,
-      3.3,
+      3.6,
       3.4,
       3.4,
-      3.4,
-      3.4,
-      3.4,
-      3.3,
-      3.2,
-      3.2,
-      3.1,
-      3,
-      2.9,
-      2.8,
-      2.6,
-      2.4,
-      2.4,
-      2.4,
-      2.4,
-      2.5,
-      2.6,
-      2.6,
-      2.6,
-      2.6,
-      2.6,
-      2.6,
-      2.6,
-      2.5,
-      2.1,
-      1.7,
-      1.6,
-      1.7,
-      1.7,
-      1.6,
-      1.8,
-      2,
-      2.1,
-      2,
-      1.9,
-      1.8,
-      1.8,
-      1.8,
-      1.8,
-      1.9,
-      2,
-      2.1,
-      2.1,
-      2.1,
-      2.1,
-      2.1,
-      2.1,
-      2.1,
-      2.1,
-      2.1,
-      2,
-      2,
-      2,
-      2,
-      2,
-      1.9,
-      1.9,
-      2,
-      2.1,
-      2.1,
-      2.1,
-      2,
-      2,
-      1.8,
-      1.8,
-      1.7,
-      1.6,
-      1.5,
-      1.6,
-      1.6,
-      1.7,
-      1.7,
-      1.8,
-      1.9,
-      1.9,
-      1.9,
-      2,
-      2,
-      2,
-      2,
-      1.9,
-      1.7,
-      1.6,
-      1.6,
-      1.6,
-      1.7,
-      1.7,
-      1.7,
-      1.7,
-      1.5,
-      1.1,
-      0.7,
-      0.5,
-      0.4,
-      0.1,
-      -0.2,
-      -0.6,
-      -1.1,
-      -1,
-      -0.9,
-      -0.7,
-      -0.6,
-      -0.4,
-      -0.2,
-      0.1,
-      0.5,
-      0.8,
-      1.1,
-      1.5,
-      1.8,
-      2.1,
-      2.4,
-      2.7,
-      3,
-      3.2,
+      3.5,
       3.5,
       3.7,
+      3.7,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
       3.8,
       4,
       4.2,
+      4.3,
       4.4,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.5,
+      4.4,
+      4.3,
+      4.2,
+      4.1,
+      4.2,
+      4.2,
+      4.2,
+      4.1,
+      4.2,
+      4.3,
+      4.4,
+      4.4,
+      4.5,
+      4.5,
+      4.3,
+      4.2,
+      4.1,
+      4.1,
+      4.1,
+      3.8,
+      3.3,
+      3,
+      2.7,
+      2.5,
+      2.6,
+      2.7,
+      2.7,
+      2.6,
+      2.4,
+      2.1,
+      1.9,
+      1.7,
+      1.4,
+      1.1,
+      0.8,
+      0.4,
+      -0.1,
+      -0.6,
+      -0.4,
+      0,
+      0.4,
+      0.6,
+      0.8,
+      1,
+      1.1,
+      1.2,
+      1.3,
+      1.6,
+      1.9,
+      2.2,
+      2.5,
+      2.8,
+      3.1,
+      3.4,
+      3.7,
+      4.1,
+      4.2,
+      4.3,
       4.5,
       4.7,
       4.8,
       4.9,
       5,
-      5.1,
       5.2,
+      5.3,
+      5.3,
       5.4,
       5.5,
-      5.7,
+      5.5,
+      5.5,
+      5.6,
       5.8,
       5.9,
       6.1,
       6.2,
-      6.4,
+      6.2,
+      6.3,
+      6.5,
       6.6,
-      6.7,
-      6.8,
       6.8,
       6.9,
-      6.9,
+      7,
       7.1,
-      7.2,
-      7.4,
-      7.5,
-      7.6,
-      7.7,
-      7.8,
-      7.9,
-      8,
-      8
+      7.3,
+      7.3,
+      7.3,
+      7.3
      ],
      [
-      0.8,
-      0.7,
-      0.6,
-      0.6,
-      0.4,
-      0.4,
-      0.5,
-      0.5,
-      0.5,
-      0.4,
-      0.7,
       0.9,
-      1.1,
-      1.3,
-      1.5,
-      1.5,
+      0.7,
+      0.7,
+      0.7,
+      0.5,
+      0.7,
+      1,
+      1.4,
       1.6,
       1.7,
       1.7,
       1.8,
+      1.7,
+      1.8,
       1.9,
+      2,
       2.1,
+      2.2,
+      2.4,
+      2.6,
+      2.7,
+      2.7,
+      2.7,
+      2.7,
+      2.6,
+      2.5,
+      2.5,
+      2.5,
+      2.6,
+      2.6,
+      2.5,
+      2.3,
+      2.2,
       2.1,
       2,
       1.9,
-      2,
-      2,
       1.8,
-      1.8,
-      1.9,
-      2,
-      2,
-      2,
-      1.9,
-      1.8,
+      1.7,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.5,
+      1.5,
+      1.5,
+      1.6,
+      1.6,
       1.6,
       1.5,
       1.4,
-      1.4,
-      1.4,
-      1.3,
       1.3,
       1.2,
-      1.2,
       1.1,
-      1.1,
-      1.1,
-      1.1,
-      1.2,
-      1.2,
-      1.1,
+      1,
       0.9,
       0.8,
+      0.9,
       0.7,
       0.6,
+      0.6,
       0.5,
-      0.3,
-      0.5,
-      0.4,
-      0.4,
-      0.5,
-      0.4,
-      0.5,
-      0.7,
-      0.9,
-      1.2,
-      1.3,
+      0.6,
+      0.8,
+      1,
       1.5,
-      1.4,
-      1.4,
-      1,
-      1,
-      0.9,
-      1,
-      1,
-      1,
-      1.2,
-      1.3,
-      1.4,
-      1.4,
-      1.2,
-      0.9,
-      0.9,
-      0.9,
-      0.7,
-      0.6,
-      0.5,
-      0.6,
-      0.5,
-      0.4,
-      0.6,
-      0.7,
-      0.7,
-      0.9,
-      1.1,
-      1.2,
-      1.2,
-      1.2,
-      1.2,
-      1.2,
-      1.3,
-      1.2,
-      1.1,
-      1.1,
-      1.1,
-      1,
-      0.8,
-      0.6,
-      0.4,
-      0.6,
-      0.8,
-      1,
-      1,
-      0.9,
-      0.9,
-      0.8,
-      0.7,
-      0.6,
-      0.4,
-      0.4,
-      0.5,
-      0.8,
-      0.8,
-      0.7,
-      0.5,
-      0.3,
-      0.8,
-      0.7,
-      0.7,
-      0.7,
-      0.8,
-      0.8,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1.2,
+      1.6,
+      1.8,
+      1.8,
+      1.8,
+      1.5,
       1.3,
       1.3,
       1.2,
       1.2,
       1.3,
       1.4,
-      1.4,
+      1.5,
+      1.7,
+      1.8,
+      1.7,
+      1.5,
+      1.2,
+      1.2,
       1.2,
       1.1,
-      1,
-      1.1,
+      0.9,
+      0.8,
+      0.9,
+      0.8,
+      0.8,
+      0.7,
+      0.8,
+      0.9,
+      1.2,
       1.4,
       1.6,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.6,
+      1.7,
+      1.7,
+      1.7,
       1.5,
+      1.5,
+      1.5,
+      1.4,
       1.2,
-      1,
-      1.1,
-      1.1,
-      1,
       0.9,
-      0.8,
-      0.8,
       0.9,
-      0.8,
-      0.8,
-      0.8,
+      1,
+      1.2,
+      1.2,
+      1.2,
+      1.1,
+      1.2,
+      1.2,
+      1.1,
+      0.9,
+      0.7,
+      0.7,
+      1,
       0.8,
       0.7,
-      0.8,
-      0.8,
+      0.4,
+      0.5,
+      0.9,
       0.8,
       0.8,
       0.9,
-      0.8,
+      1,
+      1,
+      1.2,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.5,
+      1.5,
+      1.6,
+      1.6,
+      1.6,
+      1.4,
+      1.3,
+      1.2,
+      1.3,
+      1.6,
+      1.8,
+      1.8,
+      1.4,
+      1.2,
+      1.2,
+      1.1,
+      1,
       0.9,
+      0.9,
+      1,
       0.9,
       0.9,
       1,
       1,
       1,
-      1
+      1,
+      1,
+      1,
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.1,
+      1.1
      ],
      [
+      0.7,
+      0.7,
+      0.7,
+      0.8,
       0.6,
       0.6,
-      0.6,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.4,
+      0.4,
+      0.7,
+      0.5,
+      0.4,
+      0.4,
+      0.5,
+      0.4,
+      0.4,
+      9.6,
+      0.4,
+      0.4,
+      0.5,
+      0.4,
+      0.4,
+      0.5,
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.4,
+      0.3,
+      0.4,
+      0.4,
+      0.5,
+      0.7,
       0.7,
       0.6,
       0.5,
-      0.5,
-      0.4,
-      0.4,
-      0.4,
-      0.4,
-      0.3,
-      0.3,
+      0.6,
       0.5,
       0.6,
-      0.3,
-      0.3,
-      0.4,
-      0.3,
-      0.3,
-      0.5,
-      0.3,
-      0.3,
-      0.3,
-      0.4,
-      0.3,
-      0.4,
-      0.4,
-      0.3,
-      0.4,
-      0.4,
-      0.3,
-      0.3,
-      0.4,
-      0.4,
-      0.4,
-      0.5,
       0.6,
+      0.5,
       0.6,
       0.5,
       0.5,
       0.5,
       0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.4,
-      0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.5,
-      0.6,
-      0.7,
-      0.6,
       0.6,
       0.6,
       0.6,
@@ -3157,64 +3151,74 @@
       0.6,
       0.7,
       0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
+      0.7,
       0.6,
-      0.6,
-      0.6,
-      0.6,
-      0.6,
-      0.6,
+      0.7,
+      0.7,
       0.6,
       0.6,
       0.6,
       0.5,
       0.5,
       0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.4,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
       0.4,
       0.4,
       0.4,
       0.4,
+      0.5,
+      0.5,
       0.4,
-      0.4,
-      0.4,
-      0.4,
-      0.4,
-      0.4,
-      0.4,
-      0.4,
-      0.3,
-      0.3,
-      0.3,
-      0.4,
-      0.4,
-      0.4,
-      0.3,
       0.5,
       0.7,
+      0.6,
+      0.6,
+      0.6,
       0.5,
       0.5,
+      0.6,
+      0.5,
+      0.5,
+      0.4,
+      0.4,
+      0.3,
+      0.4,
       0.5,
       0.4,
       0.4,
       0.5,
-      0.4,
-      0.4,
-      0.3,
-      0.3,
-      0.3,
-      0.3,
-      0.4,
-      0.3,
-      0.4,
-      0.4,
-      0.4,
+      0.5,
       0.5,
       0.7,
       0.9,
-      0.7,
+      0.9,
+      0.6,
       0.3,
-      0.2,
-      0.2,
-      0.2,
+      0.3,
+      0.3,
       0.2,
       0.3,
       0.3,
@@ -3222,8 +3226,8 @@
       0.3,
       0.3,
       0.4,
-      0.3,
-      0.5,
+      0.4,
+      0.6,
       0.7,
       0.5,
       0.6,
@@ -3231,50 +3235,50 @@
       0.8,
       0.9,
       1,
+      1,
+      1,
+      1,
+      1,
+      1,
       0.9,
       1,
-      1,
-      1,
       0.9,
       0.9,
-      1,
+      0.9,
+      0.9,
+      0.9,
       0.9,
       0.9,
       0.8,
-      0.9,
-      0.9,
-      0.9,
-      0.9,
       0.8,
       0.7,
+      0.9,
       0.7,
-      0.8,
-      0.7,
+      0.5,
       0.4,
-      0.4,
-      0.2,
       0.3,
-      0.3,
-      0.2,
-      0.3,
+      0.5,
       0.3,
       0.2,
       0.4,
+      0.4,
       0.3,
-      0.4,
-      0.5,
-      0.5,
-      0.5,
       0.5,
       0.4,
-      0.5
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6,
+      0.6
      ]
     ]
    },
    "site": {
     "waterType": "W-3 DEV",
     "sewerType": "S-3 DEV",
-    "roadFt": 425,
+    "roadFt": 154,
     "cost": {
      "total": 37355,
      "items": [
@@ -3295,7 +3299,7 @@
       }
      ],
      "missing": [
-      "Driveway, 425 ft to the nearest road",
+      "Driveway, 154 ft to the nearest road",
       "Power line from the road",
       "Clearing trees for a one-acre house site"
      ],
@@ -3303,7 +3307,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2027-05-06",
     "overdue": false,
     "basis": "Stage \"Plat filed\" dated 2025-11-06. Rule of thumb: 6 to 18 months from this stage to first sales."
@@ -4159,7 +4163,7 @@
     }
    },
    "timing": {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2027-05-12",
     "overdue": false,
     "basis": "Stage \"Coming soon\" with no stage date, so counted from 2026-11-12. Rule of thumb: 0 to 6 months from this stage to first sales."
@@ -6476,37 +6480,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 213,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 213 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 0,
     "parts": {},
@@ -7188,37 +7161,6 @@
       1
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-3 DEV",
-    "roadFt": 55,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 55 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "fit": {
     "score": 61,
@@ -8436,37 +8378,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 477,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 477 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 59,
     "parts": {
@@ -9191,31 +9102,8 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "PS",
-    "sewerType": "PS",
-    "roadFt": 786,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 786 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2028-06-10",
     "overdue": false,
     "basis": "Stage \"Preliminary plan filed\" dated 2024-06-10. Rule of thumb: 24 to 48 months from this stage to first sales."
@@ -9228,7 +9116,7 @@
       "name": "Lake Linganore Creekside (Hamptons East)",
       "low": 849990,
       "high": 849990,
-      "miles": 1.5
+      "miles": 1.4
      },
      {
       "name": "Lake Linganore Westridge",
@@ -10131,40 +10019,9 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 1453,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 1453 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
-    "start": "2026-12-12",
-    "end": "2027-06-12",
+    "start": "2026-12-13",
+    "end": "2027-06-13",
     "overdue": true,
     "basis": "Stage \"Preliminary plan approved\" dated 2023-04-12. Rule of thumb: 18 to 36 months from this stage to first sales. That window has already passed, so it may be close or stalled."
    },
@@ -10176,7 +10033,7 @@
       "name": "Lake Linganore Creekside (Hamptons East)",
       "low": 849990,
       "high": 849990,
-      "miles": 1.6
+      "miles": 1.5
      },
      {
       "name": "Lake Linganore Westridge",
@@ -10994,37 +10851,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 806,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 806 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2029-05-12",
     "end": "2031-11-12",
@@ -11039,7 +10865,7 @@
       "name": "Lake Linganore Creekside (Hamptons East)",
       "low": 849990,
       "high": 849990,
-      "miles": 2.6
+      "miles": 2.5
      },
      {
       "name": "Lake Linganore Westridge",
@@ -11080,6 +10906,12 @@
    "precision": "County pipeline map",
    "locatedBy": "Frederick County Residential Development Pipeline map layer, matched by file number",
    "locKey": "||S-829I;Alpine|||Lake Linganore",
+   "pendingMove": {
+    "lat": 39.41428,
+    "lon": -77.30304,
+    "count": 1,
+    "date": "2026-12-13"
+   },
    "outline": {
     "rings": [
      [
@@ -11980,17 +11812,16 @@
      "Wooded lot"
     ],
     "pipelineInView": [
-     "Lake Linganore Westridge",
-     "Lake Linganore Creekside (Hamptons East)"
+     "Lake Linganore Westridge"
     ],
-    "score": 62,
+    "score": 72,
     "scoreParts": {
      "base": 50,
      "dropOff": 15,
      "downslopeGrade": 10,
      "protectedInView": 2.3,
      "steepForeground": 6,
-     "pipelineInView": -20,
+     "pipelineInView": -10,
      "treeCover": -1.6
     },
     "groundSource": "Maryland 1 m LiDAR",
@@ -12551,37 +12382,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 122,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 122 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -12614,16 +12414,16 @@
     "basis": "Range of today's new single-family prices at the 3 nearest priced communities. Not adjusted for lot size, home size or future price changes."
    },
    "fit": {
-    "score": 78,
+    "score": 90,
     "parts": {
      "price": 30,
-     "view": 23,
+     "view": 35,
      "kind": 15,
      "area": 10
     },
     "basis": [
      "The estimated price range $780K to $1.03M includes homes near the $1M target.",
-     "View score 62, measured on bare ground.",
+     "View score 72, measured on bare ground.",
      "Not selling yet, so the first homes and the best lots are still open.",
      "In Frederick County. No preferred areas are set."
     ]
@@ -13371,29 +13171,6 @@
       0
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-4 DEV",
-    "sewerType": "S-4 DEV",
-    "roadFt": 42,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 42 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2028-03-05",
@@ -14203,29 +13980,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 728,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 728 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2027-03-05",
     "end": "2029-09-05",
@@ -14980,29 +14734,6 @@
       1
      ]
     ]
-   },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 774,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 774 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2027-03-05",
@@ -15789,39 +15520,8 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 254,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 254 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2028-04-22",
     "overdue": false,
     "basis": "Stage \"Preliminary plan filed\" dated 2024-04-22. Rule of thumb: 24 to 48 months from this stage to first sales."
@@ -16561,37 +16261,6 @@
       0.3
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 140,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 140 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2027-11-12",
@@ -17344,29 +17013,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "PS",
-    "sewerType": "PS",
-    "roadFt": 870,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 870 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2029-05-12",
     "end": "2031-11-12",
@@ -17387,7 +17033,7 @@
       "name": "Lake Linganore Creekside (Hamptons East)",
       "low": 849990,
       "high": 849990,
-      "miles": 3.8
+      "miles": 3.9
      },
      {
       "name": "Lake Linganore Westridge",
@@ -18104,37 +17750,6 @@
       0.8
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 323,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 323 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2027-11-12",
@@ -18855,37 +18470,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 139,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 139 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -19604,37 +19188,6 @@
       2.1
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 70,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 70 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2027-11-12",
@@ -20469,37 +20022,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 30,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 30 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "price": {
     "low": 629990,
     "high": 912000,
@@ -21255,29 +20777,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "PS",
-    "sewerType": "PS",
-    "roadFt": 330,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 330 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -21980,37 +21479,6 @@
       1.6
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 691,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 691 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2027-11-12",
@@ -22731,37 +22199,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 337,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 337 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -23469,37 +22906,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 85,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 85 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2027-11-12",
     "end": "2030-11-12",
@@ -24203,37 +23609,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 71,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 71 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2028-05-13",
     "end": "2030-05-13",
@@ -24248,7 +23623,7 @@
       "name": "Lake Linganore Creekside (Hamptons East)",
       "low": 849990,
       "high": 849990,
-      "miles": 1.9
+      "miles": 1.8
      },
      {
       "name": "Lake Linganore Westridge",
@@ -24985,33 +24360,6 @@
       0.9
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-5 DEV",
-    "sewerType": "S-1",
-    "roadFt": 232,
-    "cost": {
-     "total": 29866,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Driveway, 232 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2028-06-26",
@@ -25776,40 +25124,9 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 632,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 632 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
-    "start": "2026-12-12",
-    "end": "2027-06-12",
+    "start": "2026-12-13",
+    "end": "2027-06-13",
     "overdue": true,
     "basis": "Stage \"Site work started\" dated 2025-12-08. Rule of thumb: 4 to 12 months from this stage to first sales. That window has already passed, so it may be close or stalled."
    },
@@ -25821,7 +25138,7 @@
       "name": "Lake Linganore Creekside (Hamptons East)",
       "low": 849990,
       "high": 849990,
-      "miles": 7.2
+      "miles": 7.1
      }
     ],
     "basis": "Range of today's new single-family prices at the 1 nearest priced communities. Not adjusted for lot size, home size or future price changes."
@@ -26551,29 +25868,6 @@
       1.5
      ]
     ]
-   },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 619,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 619 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2027-05-12",
@@ -27308,31 +26602,8 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 407,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 407 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
-    "start": "2026-12-12",
+    "start": "2026-12-13",
     "end": "2027-09-12",
     "overdue": false,
     "basis": "Stage \"Plat filed\" dated 2026-03-12. Rule of thumb: 6 to 18 months from this stage to first sales."
@@ -28209,29 +27480,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 1207,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 1207 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2027-05-12",
     "end": "2028-05-12",
@@ -28971,29 +28219,6 @@
       -0.2
      ]
     ]
-   },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 233,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 233 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2027-05-12",
@@ -29774,29 +28999,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 448,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 448 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "timing": {
     "start": "2028-11-12",
     "end": "2030-11-12",
@@ -30549,29 +29751,6 @@
       0.1
      ]
     ]
-   },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 1498,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 1498 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "timing": {
     "start": "2028-06-09",
@@ -31328,37 +30507,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 14,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 14 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 61,
     "parts": {
@@ -32073,28 +31221,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 19,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 19 ft to the nearest road",
-      "Power line from the road"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 64,
     "parts": {
@@ -32785,29 +31911,6 @@
       1
      ]
     ]
-   },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 22,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 22 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "price": {
     "low": 629990,
@@ -33578,29 +32681,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 1018,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 1018 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 77,
     "parts": {
@@ -34272,29 +33352,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 130,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 130 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 71,
     "parts": {
@@ -34343,12 +33400,6 @@
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
    "locKey": "||||Jesse Smith Rd, Frederick, MD|Frederick",
-   "pendingMove": {
-    "lat": 39.38348,
-    "lon": -77.23098,
-    "count": 1,
-    "date": "2026-12-12"
-   },
    "fit": {
     "score": 56,
     "parts": {
@@ -35038,33 +34089,6 @@
       0.8
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": null,
-    "roadFt": 174,
-    "cost": {
-     "total": 27600,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Septic system",
-      "Driveway, 174 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "fit": {
     "score": 77,
@@ -35852,29 +34876,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 25,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 25 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 74,
     "parts": {
@@ -36554,37 +35555,6 @@
       0
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 82,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 82 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "fit": {
     "score": 65,
@@ -37278,37 +36248,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 70,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 70 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 51,
     "parts": {
@@ -37988,36 +36927,6 @@
       0.9
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-1",
-    "roadFt": 60,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 60 ft to the nearest road",
-      "Power line from the road"
-     ],
-     "complete": false
-    }
    },
    "fit": {
     "score": 54,
@@ -38710,37 +37619,6 @@
       2.1
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": "S-1",
-    "roadFt": 105,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Driveway, 105 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "fit": {
     "score": 33,
@@ -39787,37 +38665,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-3 DEV",
-    "sewerType": "S-3 DEV",
-    "roadFt": 84,
-    "cost": {
-     "total": 37355,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is planned within 3 years (category 3)."
-      },
-      {
-       "label": "Public sewer connection",
-       "amount": 9755,
-       "basis": "Public sewer is planned within 3 years (category 3)."
-      }
-     ],
-     "missing": [
-      "Driveway, 84 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 66,
     "parts": {
@@ -40605,29 +39452,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 25,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 25 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 65,
     "parts": {
@@ -41340,29 +40164,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 70,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 70 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 74,
     "parts": {
@@ -42072,29 +40873,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": "W-4 DEV",
-    "sewerType": "S-4 DEV",
-    "roadFt": 320,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 320 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 61,
     "parts": {
@@ -42767,29 +41545,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 130,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 130 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 71,
     "parts": {
@@ -42840,12 +41595,6 @@
    "precision": "Street (approximate)",
    "locatedBy": "OpenStreetMap Nominatim: Jesse Smith Rd, Frederick, MD",
    "locKey": "||Jesse Smith Rd, Frederick, MD|Jesse Smith Rd",
-   "pendingMove": {
-    "lat": 39.38348,
-    "lon": -77.23098,
-    "count": 1,
-    "date": "2026-12-12"
-   },
    "fit": {
     "score": 56,
     "parts": {
@@ -43591,29 +42340,6 @@
      ]
     ]
    },
-   "site": {
-    "waterType": null,
-    "sewerType": null,
-    "roadFt": 1018,
-    "cost": {
-     "total": 20111,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      }
-     ],
-     "missing": [
-      "Well",
-      "Septic system",
-      "Driveway, 1018 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
-   },
    "fit": {
     "score": 77,
     "parts": {
@@ -44304,33 +43030,6 @@
       0.8
      ]
     ]
-   },
-   "site": {
-    "waterType": "W-1",
-    "sewerType": null,
-    "roadFt": 174,
-    "cost": {
-     "total": 27600,
-     "items": [
-      {
-       "label": "County impact fee for a single-family home",
-       "amount": 20111,
-       "basis": "Schools and libraries. Owed for every new home."
-      },
-      {
-       "label": "Public water connection",
-       "amount": 7489,
-       "basis": "Public water is connected now (category 1)."
-      }
-     ],
-     "missing": [
-      "Septic system",
-      "Driveway, 174 ft to the nearest road",
-      "Power line from the road",
-      "Clearing trees for a one-acre house site"
-     ],
-     "complete": false
-    }
    },
    "fit": {
     "score": 83,
