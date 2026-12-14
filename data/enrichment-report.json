@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-14T00:11:28.102Z",
+ "ranAt": "2026-12-14T05:41:59.356Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -255,7 +255,7 @@
     "status": 200,
     "type": "image/jpeg",
     "allowOrigin": "https://homecomings.vercel.app",
-    "bytes": 130
+    "bytes": 77869
    },
    "mdSixInchMapServer": {
     "status": 200,
@@ -395,9 +395,6 @@
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3%20STROUP%",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
-  "HTTP 200 {\"code\":400,\"extendedCode\":-2147024809,\"message\":\"Invalid or missing input parameters.\",\"details\":[\"General function fai for https://mdgeodata.md.gov/lidar/rest/services/Frederick/MD_frederick_dem_m/ImageServer",
-  "HTTP 200 {\"code\":400,\"extendedCode\":-2147024809,\"message\":\"Invalid or missing input parameters.\",\"details\":[\"General function fai for https://mdgeodata.md.gov/lidar/rest/services/Frederick/MD_frederick_dem_m/ImageServer",
-  "HTTP 200 {\"code\":400,\"extendedCode\":-2147024809,\"message\":\"Invalid or missing input parameters.\",\"details\":[\"General function fai for https://mdgeodata.md.gov/lidar/rest/services/Frederick/MD_frederick_dem_m/ImageServer",
   "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
@@ -1093,8 +1090,8 @@
    "Laine Street Homes"
   ],
   "withTerrain": 55,
-  "withLidar": 0,
-  "withCanopy": 3,
+  "withLidar": 55,
+  "withCanopy": 55,
   "withTiming": 29,
   "withPrice": 25,
   "withFit": 63,
