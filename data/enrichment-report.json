@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-18T19:46:30.664Z",
+ "ranAt": "2026-12-19T14:42:45.494Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -261,7 +261,7 @@
     "status": 200,
     "type": "image/jpeg",
     "allowOrigin": "https://homecomings.vercel.app",
-    "bytes": 7795
+    "bytes": 118949
    }
   },
   "mdServices": {
@@ -379,22 +379,31 @@
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=ACCTID%20LIKE%20'%2521425257'%20AND%20JURSCODE%20%3D%20'FRED'",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10115%20Pendry%20Place%2C%20New%20Market%2C%20MD%2021774&benchmark=Public_AR_Current&",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'1261%20NEW%2",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'1261%20NEW%",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1261%20New%20Design%20Rd%2C%20Adamstown%2C%20MD%2021710&benchmark=Public_AR_Current&f",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'3130%20BIDLE",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3130%20BIDL",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3130%20Bidle%20Rd%2C%20Middletown%2C%20MD%2021769&benchmark=Public_AR_Current&format=",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10242%20DAYS",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10242%20DAY",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10242%20Daysville%20Rd%2C%20Walkersville%2C%20MD%2021793&benchmark=Public_AR_Current&",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'7155%20METAC",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'7155%20META",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=7155%20Metacomet%20Rd%2C%20Frederick%2C%20MD%2021701&benchmark=Public_AR_Current&form",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'2721%20PAVIL",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'2721%20PAVI",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=2721%20Pavilion%20Ln%2C%20Adamstown%2C%20MD%2021710&benchmark=Public_AR_Current&forma",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10242%20DAYS",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10242%20DAY",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10242%20Daysville%20Rd%2C%20Walkersville%2C%20MD%2021793&benchmark=Public_AR_Current&",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'3%20STROUP%2",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'3%20STROUP%",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=3%20Stroup%20Ct%2C%20Myersville%2C%20MD%2021773&benchmark=Public_AR_Current&format=js",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20%3D%20'10115%20PEND",
   "Error: HTTP 503 for https://geodata.md.gov/imap/rest/services/PlanningCadastre/MD_PropertyData/MapServer/0/query?where=JURSCODE%20%3D%20'FRED'%20AND%20ADDRESS%20LIKE%20'10115%20PEN",
+  "TypeError: fetch failed for https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=10115%20Pendry%20Place%2C%20New%20Market%2C%20MD%2021774&benchmark=Public_AR_Current&",
   "Error: HTTP 503 for https://geodata.md.gov/imagery/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/imap/rest/services?f=json",
   "Error: HTTP 503 for https://lidar.geodata.md.gov/arcgis/rest/services?f=json"
@@ -440,7 +449,7 @@
   "L-038": "Travelers Rest Farm (agricultural cluster): Parcel record via MD iMAP Maryland Property Data, tax account 19-390888",
   "L-039": "Meadowridge Knoll Section II: County pipeline map via Frederick County Residential Development Pipeline map layer, matched by file number",
   "L-040": "The Farm at McKaig: Town center (approximate) via Exact site not found. Placed near the center of New Market.",
-  "L-041": "Marks Manor: Street address via US Census geocoder (position along the street, not the house site): 1261 New Design Rd, Adamstown, MD 21710",
+  "L-041": "Marks Manor: Street address via OpenStreetMap Nominatim: 1261 New Design Rd, Adamstown, MD 21710",
   "L-042": "Heritage Oak Estates: Street address via US Census geocoder (position along the street, not the house site): 3130 Bidle Rd, Middletown, MD 21769",
   "L-043": "9702 Mount Tabor Rd, Lot 11: Parcel record via MD iMAP Maryland Property Data, parcel with the address 9702 MOUNT TABOR RD: 9702 Mount Tabor Rd, Middletown, MD 21769",
   "L-044": "12417 Pleasant Walk Rd: Parcel record via MD iMAP Maryland Property Data, parcel with the address 12417 PLEASANT WALK RD: 12417 Pleasant Walk Rd, Myersville, MD 21773",
@@ -1074,7 +1083,11 @@
    ]
   }
  },
- "heldPins": [],
+ "heldPins": [
+  "L-042: the pin would fall back to a rougher location with no change to its inputs. Kept the old pin. Seen on 1 of 3 days.",
+  "L-053: the pin would fall back to a rougher location with no change to its inputs. Kept the old pin. Seen on 1 of 3 days.",
+  "FL-007: the pin would fall back to a rougher location with no change to its inputs. Kept the old pin. Seen on 1 of 3 days."
+ ],
  "keptOldPins": [],
  "summary": {
   "leads": 53,
