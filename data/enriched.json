@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:42:45.494Z",
+ "generatedAt": "2026-12-19T19:07:51.580Z",
  "elevationSource": "AWS Terrain Tiles (Mapzen terrarium, zoom 12, about 30 m per pixel, from USGS 3DEP)",
  "protectedLandSource": "MD iMAP Maryland Protected Lands",
  "places": {
@@ -31403,9 +31403,9 @@
    "id": "L-041",
    "name": "Marks Manor",
    "lat": 39.27138,
-   "lon": -77.47347,
+   "lon": -77.4735,
    "precision": "Street address",
-   "locatedBy": "OpenStreetMap Nominatim: 1261 New Design Rd, Adamstown, MD 21710",
+   "locatedBy": "US Census geocoder (position along the street, not the house site): 1261 New Design Rd, Adamstown, MD 21710",
    "locKey": "||||1261 New Design Rd, Adamstown, MD 21710|Adamstown",
    "outline": {
     "rings": [
@@ -31439,21 +31439,21 @@
     "acres": 1.912
    },
    "terrain": {
-    "elevFt": 300,
-    "heightAboveFt": 6,
-    "slopePct": 2,
+    "elevFt": 299,
+    "heightAboveFt": 5,
+    "slopePct": 1.8,
     "faces": "NW",
     "dropFt": 25,
     "dropDir": "NW",
-    "gradePct": 2.6,
+    "gradePct": 2.5,
     "steepPct": 0,
-    "openPct": 5.9,
+    "openPct": 5.8,
     "sectors": [
      0.055,
      0.006,
      0.004,
-     0.006,
-     0.053,
+     0.007,
+     0.054,
      0.008,
      0.002,
      0.01,
@@ -31463,8 +31463,8 @@
      0.146,
      0.052,
      0.083,
-     0.199,
-     0.222
+     0.198,
+     0.22
     ],
     "sectorFarMi": [
      6.2,
@@ -31508,7 +31508,7 @@
     "score": 64,
     "scoreParts": {
      "base": 50,
-     "dropOff": 7.7,
+     "dropOff": 7.5,
      "downslopeGrade": 1,
      "protectedInView": 5.5,
      "steepForeground": 0,
@@ -31521,7 +31521,7 @@
     "canopyViewClearedPct": 0,
     "viewOnParcelPct": 0,
     "canopyOnParcelPct": 0,
-    "elevM": 91.3,
+    "elevM": 91.1,
     "viewAz": 337.5,
     "dropAz": 315,
     "horizon": [
@@ -31556,13 +31556,13 @@
       0.5,
       0.5,
       0.6,
-      0.7,
+      0.6,
       0.7,
       0.8,
       0.8,
       0.9,
       0.9,
-      1,
+      0.9,
       1,
       1,
       1,
@@ -31599,7 +31599,7 @@
       0.6,
       0.6,
       0.5,
-      0.5,
+      0.4,
       0.4,
       0.4,
       0.3,
@@ -31608,13 +31608,13 @@
       0.5,
       0.5,
       0.6,
-      0.6,
+      0.7,
       0.7,
       0.8,
       0.9,
       0.9,
       1.1,
-      1.2,
+      1.3,
       1.4,
       1.4,
       1.4,
@@ -31660,7 +31660,7 @@
       -0.2,
       -0.2,
       -0.2,
-      -0.2,
+      -0.1,
       -0.1,
       -0.1,
       -0.1,
@@ -31675,7 +31675,7 @@
       -0.2,
       -0.2,
       -0.2,
-      -0.3,
+      -0.2,
       -0.3,
       -0.4,
       -0.4,
@@ -31696,7 +31696,7 @@
       -0.2,
       -0.2,
       -0.2,
-      0,
+      -0.1,
       0.1,
       0.1,
       0,
@@ -31705,7 +31705,7 @@
       0,
       0,
       0.1,
-      0.1
+      0.2
      ],
      [
       0.1,
@@ -31793,10 +31793,10 @@
       0.8,
       0.9,
       0.9,
-      0.9,
+      1,
       1,
       1.1,
-      1.2,
+      1.3,
       1.4,
       1.5,
       1.4,
@@ -31807,9 +31807,9 @@
       0.5,
       0.3,
       0.3,
+      0.5,
       0.4,
-      0.4,
-      0.3,
+      0.2,
       0.2,
       0.4,
       0.5,
@@ -31943,7 +31943,7 @@
       1.8,
       1.4,
       1,
-      0.8,
+      0.9,
       1,
       0.8,
       0.9,
@@ -31996,10 +31996,10 @@
       0.1,
       0.1,
       0.2,
-      0.3,
+      0.2,
       0.2,
       0.3,
-      0.3,
+      0.4,
       0.5,
       0.6,
       0.7,
@@ -32076,7 +32076,7 @@
    "site": {
     "waterType": null,
     "sewerType": null,
-    "roadFt": 27,
+    "roadFt": 19,
     "cost": {
      "total": 20111,
      "items": [
@@ -32089,7 +32089,7 @@
      "missing": [
       "Well",
       "Septic system",
-      "Driveway, 27 ft to the nearest road",
+      "Driveway, 19 ft to the nearest road",
       "Power line from the road"
      ],
      "complete": false
@@ -32119,12 +32119,6 @@
    "precision": "Street address",
    "locatedBy": "US Census geocoder (position along the street, not the house site): 3130 Bidle Rd, Middletown, MD 21769",
    "locKey": "||||3130 Bidle Rd, Middletown, MD 21769|Middletown",
-   "pendingMove": {
-    "lat": 39.43924,
-    "lon": -77.55478,
-    "count": 1,
-    "date": "2026-12-19"
-   },
    "outline": {
     "rings": [
      [
@@ -35115,12 +35109,6 @@
    "precision": "Street address",
    "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "locKey": "||||10242 Daysville Rd, Walkersville, MD 21793|Walkersville",
-   "pendingMove": {
-    "lat": 39.48848,
-    "lon": -77.34494,
-    "count": 1,
-    "date": "2026-12-19"
-   },
    "outline": {
     "rings": [
      [
@@ -39874,12 +39862,6 @@
    "precision": "Street address",
    "locatedBy": "US Census geocoder (position along the street, not the house site): 10242 Daysville Rd, Walkersville, MD 21793",
    "locKey": "||10242 Daysville Rd, Walkersville, MD 21793|Daysville View Estates",
-   "pendingMove": {
-    "lat": 39.49356,
-    "lon": -77.31112,
-    "count": 1,
-    "date": "2026-12-19"
-   },
    "outline": {
     "rings": [
      [
