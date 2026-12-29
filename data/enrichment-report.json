@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-29T00:13:14.829Z",
+ "ranAt": "2026-12-29T16:48:15.557Z",
  "steps": {
   "pipeline": {
    "features": 89,
@@ -261,7 +261,7 @@
     "status": 200,
     "type": "image/jpeg",
     "allowOrigin": "https://homecomings.vercel.app",
-    "bytes": 118949
+    "bytes": 7795
    }
   },
   "mdServices": {
